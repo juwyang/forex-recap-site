@@ -1,0 +1,2389 @@
+{
+ "meta": {
+  "date": "2026-11-05",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-11-04T18:00:00+00:00",
+  "end_utc": "2026-11-05T18:00:00+00:00",
+  "start_local": "2026-11-04T19:00:00+01:00",
+  "end_local": "2026-11-05T19:00:00+01:00",
+  "fwd_start_utc": "2026-11-05T18:00:00+00:00",
+  "fwd_end_utc": "2026-11-06T18:00:00+00:00",
+  "generated_utc": "2026-11-05T23:33:59.983486+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 69
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-11-04 19:00 CET",
+   "to_local": "2026-11-05 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "JPY",
+    "rank": 1,
+    "strength_pct": 0.436,
+    "intraday_peak": 0.436,
+    "intraday_trough": -0.076,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "CHF/JPY",
+     "sigma": -0.76
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 2,
+    "strength_pct": 0.377,
+    "intraday_peak": 0.377,
+    "intraday_trough": -0.07,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.023%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "CHF/JPY",
+     "sigma": -0.76
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 3,
+    "strength_pct": 0.15,
+    "intraday_peak": 0.15,
+    "intraday_trough": -0.08,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "MPC Official Bank Rate Votes +3 more",
+      "impact": "High",
+      "actual": "9-0-0",
+      "forecast": "7-0-2",
+      "polarity": "normal",
+      "note": "beat surprise -> GBP stronger 0.152%"
+     },
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.027%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "MPC Official Bank Rate Votes +3 more",
+     "instrument": "EUR/GBP",
+     "sigma": -9.33
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 4,
+    "strength_pct": 0.105,
+    "intraday_peak": 0.105,
+    "intraday_trough": -0.071,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "MPC Official Bank Rate Votes +3 more",
+     "instrument": "EUR/GBP",
+     "sigma": -9.33
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 5,
+    "strength_pct": 0.067,
+    "intraday_peak": 0.171,
+    "intraday_trough": -0.202,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.20%, recovered 72%",
+    "own_releases": [
+     {
+      "title": "Unemployment Claims",
+      "impact": "Medium",
+      "actual": "189K",
+      "forecast": "197K",
+      "polarity": "muted",
+      "note": "basket moved 0.005%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "MPC Official Bank Rate Votes +3 more",
+     "instrument": "GBP/USD",
+     "sigma": 6.86
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 6,
+    "strength_pct": -0.08,
+    "intraday_peak": 0.084,
+    "intraday_trough": -0.098,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.08%, gave back 90%",
+    "own_releases": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.001%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "USD/CAD",
+     "sigma": 3.04
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 7,
+    "strength_pct": -0.198,
+    "intraday_peak": 0.248,
+    "intraday_trough": -0.209,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.25%, gave back 98%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "NZD/USD",
+     "sigma": -2.83
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 8,
+    "strength_pct": -0.857,
+    "intraday_peak": -0.007,
+    "intraday_trough": -0.857,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "AUD/NZD",
+     "sigma": 2.48
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": 0.037,
+    "from_EUR": 0.105,
+    "from_USD": -0.067,
+    "base_share": 0.61
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": 0.083,
+    "from_GBP": 0.15,
+    "from_USD": -0.067,
+    "base_share": 0.69
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": -0.924,
+    "from_AUD": -0.857,
+    "from_USD": -0.067,
+    "base_share": 0.93
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": -0.266,
+    "from_NZD": -0.198,
+    "from_USD": -0.067,
+    "base_share": 0.75
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": -0.369,
+    "from_USD": 0.067,
+    "from_JPY": -0.436,
+    "base_share": 0.13
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": -0.31,
+    "from_USD": 0.067,
+    "from_CHF": -0.377,
+    "base_share": 0.15
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.148,
+    "from_USD": 0.067,
+    "from_CAD": 0.08,
+    "base_share": 0.46
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": -0.045,
+    "from_EUR": 0.105,
+    "from_GBP": -0.15,
+    "base_share": 0.41
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": -0.331,
+    "from_EUR": 0.105,
+    "from_JPY": -0.436,
+    "base_share": 0.19
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": -0.272,
+    "from_EUR": 0.105,
+    "from_CHF": -0.377,
+    "base_share": 0.22
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": 0.962,
+    "from_EUR": 0.105,
+    "from_AUD": 0.857,
+    "base_share": 0.11
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": 0.185,
+    "from_EUR": 0.105,
+    "from_CAD": 0.08,
+    "base_share": 0.57
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": 0.303,
+    "from_EUR": 0.105,
+    "from_NZD": 0.198,
+    "base_share": 0.35
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": -0.286,
+    "from_GBP": 0.15,
+    "from_JPY": -0.436,
+    "base_share": 0.26
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": -0.227,
+    "from_GBP": 0.15,
+    "from_CHF": -0.377,
+    "base_share": 0.28
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": 1.007,
+    "from_GBP": 0.15,
+    "from_AUD": 0.857,
+    "base_share": 0.15
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": 0.23,
+    "from_GBP": 0.15,
+    "from_CAD": 0.08,
+    "base_share": 0.65
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": 0.349,
+    "from_GBP": 0.15,
+    "from_NZD": 0.198,
+    "base_share": 0.43
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": -1.293,
+    "from_AUD": -0.857,
+    "from_JPY": -0.436,
+    "base_share": 0.66
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": -1.234,
+    "from_AUD": -0.857,
+    "from_CHF": -0.377,
+    "base_share": 0.69
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": -0.776,
+    "from_AUD": -0.857,
+    "from_CAD": 0.08,
+    "base_share": 0.91
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": -0.658,
+    "from_AUD": -0.857,
+    "from_NZD": 0.198,
+    "base_share": 0.81
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": -0.635,
+    "from_NZD": -0.198,
+    "from_JPY": -0.436,
+    "base_share": 0.31
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": -0.575,
+    "from_NZD": -0.198,
+    "from_CHF": -0.377,
+    "base_share": 0.34
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": -0.118,
+    "from_NZD": -0.198,
+    "from_CAD": 0.08,
+    "base_share": 0.71
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": -0.516,
+    "from_CAD": -0.08,
+    "from_JPY": -0.436,
+    "base_share": 0.16
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": -0.457,
+    "from_CAD": -0.08,
+    "from_CHF": -0.377,
+    "base_share": 0.18
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": -0.059,
+    "from_CHF": 0.377,
+    "from_JPY": -0.436,
+    "base_share": 0.46
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": 0.5
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.432
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.172
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.121
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.078
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.091
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.226
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.974
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.12395,
+    "chg_pips": 4.3,
+    "chg_pct": 0.038,
+    "range_pips": 65.0,
+    "close_in_range": 0.56,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.34826,
+    "chg_pips": 11.1,
+    "chg_pct": 0.082,
+    "range_pips": 52.7,
+    "close_in_range": 0.66,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.69511,
+    "chg_pips": -64.4,
+    "chg_pct": -0.918,
+    "range_pips": 76.1,
+    "close_in_range": 0.04,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.56128,
+    "chg_pips": -14.8,
+    "chg_pct": -0.263,
+    "range_pips": 54.9,
+    "close_in_range": 0.18,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 157.699,
+    "chg_pips": -58.4,
+    "chg_pct": -0.369,
+    "range_pips": 91.4,
+    "close_in_range": 0.06,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.81429,
+    "chg_pips": -25.3,
+    "chg_pct": -0.31,
+    "range_pips": 52.6,
+    "close_in_range": 0.2,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.39849,
+    "chg_pips": 21.5,
+    "chg_pct": 0.154,
+    "range_pips": 62.7,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.91522,
+    "chg_pips": -25.0,
+    "chg_pct": -0.272,
+    "range_pips": 48.7,
+    "close_in_range": 0.33,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 193.655,
+    "chg_pips": -11.4,
+    "chg_pct": -0.059,
+    "range_pips": 63.1,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.23835,
+    "chg_pips": -81.9,
+    "chg_pct": -0.657,
+    "range_pips": 87.1,
+    "close_in_range": 0.01,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.8336,
+    "chg_pips": -3.8,
+    "chg_pct": -0.046,
+    "range_pips": 26.1,
+    "close_in_range": 0.52,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56601,
+    "chg_pips": -70.2,
+    "chg_pct": -1.225,
+    "range_pips": 87.4,
+    "close_in_range": 0.07,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.45702,
+    "chg_pips": -26.5,
+    "chg_pct": -0.577,
+    "range_pips": 47.1,
+    "close_in_range": 0.2,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 9.77971,
+    "chg_pips": 553.8,
+    "chg_pct": 0.569,
+    "range_pips": 1161.7,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.28672,
+    "chg_pips": -127.3,
+    "chg_pct": -0.137,
+    "range_pips": 546.9,
+    "close_in_range": 0.54,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 16.45773,
+    "chg_pips": 695.3,
+    "chg_pct": 0.424,
+    "range_pips": 1613.7,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 18.73979,
+    "chg_pips": 1804.1,
+    "chg_pct": 0.972,
+    "range_pips": 2235.3,
+    "close_in_range": 0.9,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 101.255,
+    "chg_pips": -5.1,
+    "chg_pct": -0.05,
+    "range_pips": 50.9,
+    "close_in_range": 0.42,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 23.389,
+    "chg_pips": 582.5,
+    "chg_pct": 33.164,
+    "range_pips": 604.0,
+    "close_in_range": 0.98,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "down",
+    "pips": -18.5,
+    "ret_pct": -0.165,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "19:45",
+    "to": "05:00",
+    "dir": "up",
+    "pips": 49.0,
+    "ret_pct": 0.437,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Kazakhs: Rates need to rise if inflation risks spre… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "05:00",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -56.4,
+    "ret_pct": -0.501,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Factory Orders m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 28.5,
+    "ret_pct": 0.254,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's President Lagarde: Still necessary to apply tools t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "21:00",
+    "dir": "up",
+    "pips": 18.0,
+    "ret_pct": 0.114,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "21:00",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -65.8,
+    "ret_pct": -0.415,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "05:00",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 64.3,
+    "ret_pct": 0.407,
+    "minutes": 615,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -78.4,
+    "ret_pct": -0.495,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "down",
+    "pips": -11.4,
+    "ret_pct": -0.085,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:45",
+    "to": "07:45",
+    "dir": "up",
+    "pips": 34.2,
+    "ret_pct": 0.254,
+    "minutes": 720,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Kazakhs: Rates need to rise if inflation risks spre… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "07:45",
+    "to": "12:45",
+    "dir": "down",
+    "pips": -44.9,
+    "ret_pct": -0.333,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Germany: New orders in the manufacturing sector in Septem…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "12:45",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 30.3,
+    "ret_pct": 0.225,
+    "minutes": 210,
+    "cause": "MPC Official Bank Rate Votes +3 more",
+    "cause_ccy": "GBP",
+    "confidence": "high",
+    "note": "GBP MPC Official Bank Rate Votes +3 more (actual 9-0-0 vs forecast 7-0-2) -- +18.8 in the first 15 min, 62% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "UK bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
+      "ccy": null,
+      "pips": 18.8,
+      "share_of_leg": 0.62
+     },
+     {
+      "title": "UK Monetary Policy Report - November 2026",
+      "ccy": null,
+      "pips": 18.8,
+      "share_of_leg": 0.62
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "16:15",
+    "to": "17:00",
+    "dir": "down",
+    "pips": -16.5,
+    "ret_pct": -0.122,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (-9.7 in 15 min, 59% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": -9.7,
+      "share_of_leg": 0.59
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "17:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 16.3,
+    "ret_pct": 0.121,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bailey: Second Hike More Likely Than Not If War Persists moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 7.3,
+    "ret_pct": 0.089,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "20:30",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -40.3,
+    "ret_pct": -0.493,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "05:00",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 47.0,
+    "ret_pct": 0.578,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -39.3,
+    "ret_pct": -0.48,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Barkin Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -13.3,
+    "ret_pct": -0.19,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "23:45",
+    "to": "08:00",
+    "dir": "up",
+    "pips": 21.5,
+    "ret_pct": 0.307,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Goods Trade Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "08:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -71.7,
+    "ret_pct": -1.021,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "22:45",
+    "dir": "up",
+    "pips": 13.6,
+    "ret_pct": 0.097,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "22:45",
+    "to": "07:45",
+    "dir": "down",
+    "pips": -32.8,
+    "ret_pct": -0.235,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "07:45",
+    "to": "17:00",
+    "dir": "up",
+    "pips": 57.1,
+    "ret_pct": 0.409,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "17:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -16.3,
+    "ret_pct": -0.116,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bailey: Second Hike More Likely Than Not If War Persists moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -9.9,
+    "ret_pct": -0.176,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "23:45",
+    "to": "04:45",
+    "dir": "up",
+    "pips": 35.0,
+    "ret_pct": 0.623,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item AU: International Trade in Goods, September 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "04:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -40.2,
+    "ret_pct": -0.711,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (-6.8 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": -6.8,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "down",
+    "pips": -15.1,
+    "ret_pct": -0.165,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "02:45",
+    "to": "11:15",
+    "dir": "up",
+    "pips": 20.2,
+    "ret_pct": 0.22,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Factory Orders m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "11:15",
+    "to": "16:30",
+    "dir": "down",
+    "pips": -40.6,
+    "ret_pct": -0.442,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "16:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 8.9,
+    "ret_pct": 0.097,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's President Lagarde: Still necessary to apply tools t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 16.3,
+    "ret_pct": 0.084,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "21:45",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -28.4,
+    "ret_pct": -0.146,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:45",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 44.8,
+    "ret_pct": 0.231,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monetary Policy Meeting Minutes, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "02:45",
+    "to": "12:45",
+    "dir": "down",
+    "pips": -51.8,
+    "ret_pct": -0.267,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "12:45",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 30.2,
+    "ret_pct": 0.156,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but UK Monetary Policy Report - November 2026 pushed it along (+9.8 in 15 min, 32% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "UK Monetary Policy Report - November 2026",
+      "ccy": null,
+      "pips": 9.8,
+      "share_of_leg": 0.32
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 6.5,
+      "share_of_leg": 0.22
+     },
+     {
+      "title": "MPC Official Bank Rate Votes +3 more",
+      "ccy": "GBP",
+      "pips": 9.8,
+      "share_of_leg": 0.32
+     }
+    ]
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -26.3,
+    "ret_pct": -0.136,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Gov Macklem Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "04:45",
+    "dir": "down",
+    "pips": -52.7,
+    "ret_pct": -0.423,
+    "minutes": 585,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "04:45",
+    "to": "12:45",
+    "dir": "up",
+    "pips": 47.6,
+    "ret_pct": 0.384,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Germany: New orders in the manufacturing sector in Septem…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "12:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -73.2,
+    "ret_pct": -0.588,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -7.1,
+    "ret_pct": -0.085,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 16.3,
+    "ret_pct": 0.196,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monetary Policy Meeting Minutes, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "05:45",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -19.2,
+    "ret_pct": -0.23,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but MPC Official Bank Rate Votes +3 more pushed it along (-10.2 in 15 min, 53% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "MPC Official Bank Rate Votes +3 more",
+      "ccy": "GBP",
+      "pips": -10.2,
+      "share_of_leg": 0.53
+     },
+     {
+      "title": "UK bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
+      "ccy": null,
+      "pips": -10.2,
+      "share_of_leg": 0.53
+     },
+     {
+      "title": "UK Monetary Policy Report - November 2026",
+      "ccy": null,
+      "pips": -10.2,
+      "share_of_leg": 0.53
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "13:15",
+    "to": "14:00",
+    "dir": "up",
+    "pips": 7.6,
+    "ret_pct": 0.091,
+    "minutes": 45,
+    "cause": "BOE Gov Bailey Speaks",
+    "cause_ccy": "GBP",
+    "confidence": "low",
+    "note": "GBP BOE Gov Bailey Speaks -- +0.7 in the first 15 min, 9% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 5.3,
+      "share_of_leg": 0.7
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "14:00",
+    "to": "15:15",
+    "dir": "down",
+    "pips": -11.1,
+    "ret_pct": -0.133,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item SNB's Chairman Schlegel: Swiss inflation at the moment ma…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 10.4,
+    "ret_pct": 0.125,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Gov Macklem Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -24.8,
+    "ret_pct": -0.433,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "05:00",
+    "to": "12:45",
+    "dir": "up",
+    "pips": 32.4,
+    "ret_pct": 0.568,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "12:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -77.1,
+    "ret_pct": -1.344,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -9.4,
+    "ret_pct": -0.205,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 21.0,
+    "ret_pct": 0.458,
+    "minutes": 675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item AU: International Trade in Goods, September 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "11:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -36.9,
+    "ret_pct": -0.801,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (-5.8 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": -5.8,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 210.8,
+    "ret_pct": 0.217,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "20:30",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -549.3,
+    "ret_pct": -0.564,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "05:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 903.7,
+    "ret_pct": 0.933,
+    "minutes": 825,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 104.2,
+    "ret_pct": 0.112,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "20:30",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -491.0,
+    "ret_pct": -0.528,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "06:15",
+    "dir": "up",
+    "pips": 432.3,
+    "ret_pct": 0.467,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "06:15",
+    "to": "10:45",
+    "dir": "down",
+    "pips": -305.4,
+    "ret_pct": -0.328,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Hauser: Trust, Expectations and Monetary Policy, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "10:45",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 291.6,
+    "ret_pct": 0.315,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOE Gov Bailey Speaks pushed it along (+151.5 in 15 min, 52% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "ccy": "GBP",
+      "pips": 151.5,
+      "share_of_leg": 0.52
+     },
+     {
+      "title": "BoE Gov. Bailey: Pre-existing domestic inflation pressures remain high",
+      "ccy": null,
+      "pips": 151.5,
+      "share_of_leg": 0.52
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "13:45",
+    "to": "16:15",
+    "dir": "down",
+    "pips": -150.0,
+    "ret_pct": -0.161,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoE Gov. Bailey: I do not think we have moved too late, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 9.7,
+    "ret_pct": 0.01,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (+140.6 in 15 min, 1449% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": 140.6,
+      "share_of_leg": 14.49
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 243.9,
+    "ret_pct": 0.149,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Course Of U.S.-Iranian Negotiations Will Become Clear…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "22:15",
+    "to": "04:00",
+    "dir": "down",
+    "pips": -884.9,
+    "ret_pct": -0.539,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "04:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1305.2,
+    "ret_pct": 0.799,
+    "minutes": 885,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "22:45",
+    "dir": "up",
+    "pips": 487.6,
+    "ret_pct": 0.263,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "22:45",
+    "to": "04:15",
+    "dir": "down",
+    "pips": -660.7,
+    "ret_pct": -0.355,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ: Minutes of the Monetary Policy Meeting on September …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "04:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1946.9,
+    "ret_pct": 1.05,
+    "minutes": 870,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (+459.1 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": 459.1,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "05:45",
+    "dir": "down",
+    "pips": -200.2,
+    "ret_pct": -1.841,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "05:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 370.4,
+    "ret_pct": 3.47,
+    "minutes": 780,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "05:30",
+    "dir": "up",
+    "pips": 750.9,
+    "ret_pct": 1.846,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Election: It's largely true that the election lo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "05:30",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -599.1,
+    "ret_pct": -1.446,
+    "minutes": 675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK bank rate increased to 4% - November 2026 Monetary Pol…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 212.5,
+    "ret_pct": 0.521,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bailey: Second Hike More Likely Than Not If War Persists, too weak to own the move.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "13:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "MPC Official Bank Rate Votes +3 more",
+    "actual": "9-0-0",
+    "forecast": "7-0-2",
+    "previous": "3-0-6",
+    "polarity": "normal",
+    "polarity_note": "beat surprise -> GBP stronger 0.152%",
+    "own_ccy_impulse_pct": 0.152,
+    "top_movers": [
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.164,
+      "pips": -13.7,
+      "unit": "pips",
+      "sigma": -9.33
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.161,
+      "pips": 21.7,
+      "unit": "pips",
+      "sigma": 6.86
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": 0.069,
+      "pips": 128.4,
+      "unit": "pips",
+      "sigma": 2.11
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": -0.177,
+      "pips": -73.3,
+      "unit": "pips ($0.10)",
+      "sigma": -1.7
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.042,
+      "pips": 40.7,
+      "unit": "pips",
+      "sigma": 1.32
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.037,
+      "pips": -2.1,
+      "unit": "pips",
+      "sigma": -1.29
+     }
+    ]
+   },
+   {
+    "time": "16:30",
+    "ccy": "CAD",
+    "impact": "Medium",
+    "event": "BOC Gov Macklem Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.001%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.001,
+    "top_movers": [
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.051,
+      "pips": 7.2,
+      "unit": "pips",
+      "sigma": 3.04
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.07,
+      "pips": -9.4,
+      "unit": "pips",
+      "sigma": -2.97
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.082,
+      "pips": -4.6,
+      "unit": "pips",
+      "sigma": -2.83
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.063,
+      "pips": 7.8,
+      "unit": "pips",
+      "sigma": 2.48
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.049,
+      "pips": -5.5,
+      "unit": "pips",
+      "sigma": -2.28
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.081,
+      "pips": 74.8,
+      "unit": "pips",
+      "sigma": 2.18
+     }
+    ]
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Unemployment Claims",
+    "actual": "189K",
+    "forecast": "197K",
+    "previous": "194K",
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.005%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.005,
+    "top_movers": [
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.026,
+      "pips": 25.1,
+      "unit": "pips",
+      "sigma": 0.82
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.019,
+      "pips": 2.4,
+      "unit": "pips",
+      "sigma": 0.76
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.026,
+      "pips": 42.9,
+      "unit": "pips",
+      "sigma": 0.72
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": 0.015,
+      "pips": 2.4,
+      "unit": "pips",
+      "sigma": 0.68
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.113,
+      "pips": 12.5,
+      "unit": "pips ($0.01)",
+      "sigma": 0.65
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": 0.014,
+      "pips": 2.7,
+      "unit": "pips",
+      "sigma": 0.58
+     }
+    ]
+   },
+   {
+    "time": "13:30",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "BOE Gov Bailey Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.027%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.027,
+    "top_movers": [
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.074,
+      "pips": -10.0,
+      "unit": "pips",
+      "sigma": -3.16
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.054,
+      "pips": 4.5,
+      "unit": "pips",
+      "sigma": 3.07
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.108,
+      "pips": 100.6,
+      "unit": "pips",
+      "sigma": 2.94
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.083,
+      "pips": 81.0,
+      "unit": "pips",
+      "sigma": 2.63
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.071,
+      "pips": -4.0,
+      "unit": "pips",
+      "sigma": -2.46
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.057,
+      "pips": -4.0,
+      "unit": "pips",
+      "sigma": -2.15
+     }
+    ]
+   },
+   {
+    "time": "13:40",
+    "ccy": "CHF",
+    "impact": "Medium",
+    "event": "SNB Chairman Schlegel Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.023%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.023,
+    "top_movers": [
+     {
+      "instrument": "USD/ZAR",
+      "pct": -0.05,
+      "pips": -81.9,
+      "unit": "pips",
+      "sigma": -1.38
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.018,
+      "pips": -3.5,
+      "unit": "pips",
+      "sigma": -0.76
+     },
+     {
+      "instrument": "EUR/CHF",
+      "pct": 0.016,
+      "pips": 1.5,
+      "unit": "pips",
+      "sigma": 0.76
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.016,
+      "pips": 1.3,
+      "unit": "pips",
+      "sigma": 0.55
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.017,
+      "pips": 0.8,
+      "unit": "pips",
+      "sigma": 0.54
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.021,
+      "pips": 1.2,
+      "unit": "pips",
+      "sigma": 0.54
+     }
+    ]
+   }
+  ],
+  "headline_count": 32,
+  "top_headlines": [
+   {
+    "time": "13:00",
+    "impact": "high",
+    "title": "UK bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes"
+   },
+   {
+    "time": "13:00",
+    "impact": "high",
+    "title": "UK Monetary Policy Report - November 2026"
+   },
+   {
+    "time": "13:30",
+    "impact": "medium",
+    "title": "BoE Gov. Bailey: Pre-existing domestic inflation pressures remain high"
+   },
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "Trump on Election: It's largely true that the election loss was a result of the Iran war"
+   },
+   {
+    "time": "19:15",
+    "impact": "low",
+    "title": "The Course Of U.S.-Iranian Negotiations Will Become Clearer On Friday, And They Have Made Significant Progress - Al-Jadeed, Citing Arab Sources"
+   },
+   {
+    "time": "19:45",
+    "impact": "low",
+    "title": "ECB's Kazakhs: Rates need to rise if inflation risks spreading"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "BOJ: Minutes of the Monetary Policy Meeting on September 17 and 18"
+   },
+   {
+    "time": "01:30",
+    "impact": "low",
+    "title": "AU: International Trade in Goods, September 2026"
+   },
+   {
+    "time": "04:30",
+    "impact": "low",
+    "title": "Auction Result of 10-Year JGBs on November 5, 2026"
+   },
+   {
+    "time": "07:45",
+    "impact": "low",
+    "title": "RBA Hauser: Trust, Expectations and Monetary Policy"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "Germany: New orders in the manufacturing sector in September 2026: +4.4% compared to the previous month"
+   },
+   {
+    "time": "08:15",
+    "impact": "low",
+    "title": "SNB's Chairman Schlegel: SNB would intervene if price stability were at risk"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "19:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "22:00",
+    "ccy": "CAD",
+    "impact": "Medium",
+    "event": "Annual Budget Release",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Employment Change",
+    "forecast": "14.6K",
+    "previous": "-68.3K"
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Unemployment Rate",
+    "forecast": "6.5%",
+    "previous": "6.5%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Average Hourly Earnings m/m",
+    "forecast": "0.3%",
+    "previous": "0.1%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Non-Farm Employment Change",
+    "forecast": "65K",
+    "previous": "29K"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Unemployment Rate",
+    "forecast": "4.2%",
+    "previous": "4.2%"
+   },
+   {
+    "time": "16:00",
+    "ccy": "CAD",
+    "impact": "Medium",
+    "event": "Ivey PMI",
+    "forecast": "57.7",
+    "previous": "58.2"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Consumer Sentiment",
+    "forecast": "48.1",
+    "previous": "46.3"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Inflation Expectations",
+    "forecast": null,
+    "previous": "4.7%"
+   },
+   {
+    "time": "17:00",
+    "ccy": "JPY",
+    "impact": "High",
+    "event": "BOJ Gov Ueda Speaks",
+    "forecast": null,
+    "previous": null
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The session was dominated by a hawkish BOE: a unanimous 9-0-0 MPC vote against a 7-0-2 forecast drove GBP to close up 0.15%, with EUR/GBP falling 3.8 pips and GBP/USD up 11.1 pips. JPY and CHF led the G10, closing at their best at +0.436% and +0.377%, while AUD was the clear laggard at -0.857% with no catalyst of its own. USD first sold to -0.20% then recovered 72%, finishing only 0.067% stronger despite muted Unemployment Claims. VIX jumped 33.164% to 23.389, keeping risk conditions brittle.",
+  "themes": [
+   {
+    "theme": "Hawkish BOE repricing",
+    "evidence": "MPC 9-0-0 vs 7-0-2; GBP own impulse +0.152%; EUR/GBP sigma -9.33; GBP/USD +11.1 pips.",
+    "currencies": [
+     "GBP"
+    ]
+   },
+   {
+    "theme": "Safe-haven outperformance vs commodity FX",
+    "evidence": "JPY +0.436%, CHF +0.377% both closed at best; AUD -0.857%, NZD -0.198%; VIX +33.164%.",
+    "currencies": [
+     "JPY",
+     "CHF",
+     "AUD",
+     "NZD"
+    ]
+   },
+   {
+    "theme": "US dollar whipsaw without catalyst",
+    "evidence": "USD sold to -0.20%, recovered 72%; Unemployment Claims muted 0.005%; DXY -0.05%.",
+    "currencies": [
+     "USD"
+    ]
+   }
+  ],
+  "currency_drivers": {
+   "USD": "Selling rejected after early -0.20%; no lasting US catalyst, recovered 72% despite muted claims.",
+   "EUR": "No own releases; followed cross flows and recovered with risk appetite, closing at session best.",
+   "JPY": "No own releases; broad safe-haven demand pinned it strongest, closing at its best.",
+   "GBP": "Hawkish 9-0-0 MPC vote against 7-0-2 forecast drove a persistent bid.",
+   "AUD": "No own catalyst; commodity/risk underperformance kept it weakest all day.",
+   "CAD": "Macklem was muted; early strength faded, giving back 90%.",
+   "CHF": "No clearly catalytic domestic news; safe-haven demand produced the second-strongest close.",
+   "NZD": "No own releases; attempt rejected, gave back 98% as risk appetite turned."
+  },
+  "leg_notes": {
+   "EUR/USD": "The pair chopped in a 65-pip range: an early 49.0-pip rally and a 56.4-pip slide had no clear catalyst, leaving only a 4.3-pip net gain."
+  },
+  "polarity_reads": [
+   {
+    "event": "MPC Official Bank Rate Votes +3 more",
+    "read": "A unanimous hawkish vote and GBP +0.152% impulse, EUR/GBP sigma -9.33, reveal heavy short-GBP positioning squeezed by the surprise."
+   },
+   {
+    "event": "BOC Gov Macklem Speaks",
+    "read": "Muted 0.001% own-currency move despite a 3.04 sigma USD/CAD push shows the market assigned no fresh CAD impulse, positioning already flat."
+   },
+   {
+    "event": "Unemployment Claims",
+    "read": "Beat with 189K vs 197K but 0.005% basket move means USD rates/labor data not the driver; positioning indifferent."
+   },
+   {
+    "event": "BOE Gov Bailey Speaks",
+    "read": "Muted 0.027% despite high impact; post-vote remarks added nothing, leaving GBP demand to the initial hawkish vote."
+   },
+   {
+    "event": "SNB Chairman Schlegel Speaks",
+    "read": "Muted 0.023% and weak CHF/JPY sigma -0.76 confirm CHF strength came from safe-haven flow, not the speech."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "Risk-on reversal / USD recovery",
+    "probability": 0.45,
+    "thesis": "Upcoming US NFP and UoM can support the dollar and stabilize risk appetite, allowing commodity FX to rebound from oversold levels while safe havens consolidate.",
+    "triggers": [
+     "US Non-Farm Employment Change prints above 65K forecast",
+     "Average Hourly Earnings m/m meets 0.3% or higher",
+     "VIX drops from 23.389"
+    ],
+    "invalidation": "BOJ Ueda signals an imminent hike or risk assets sell off.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 65.0,
+      "rationale": "USD strength from firm US data reverses EUR/USD toward lower half of its 65.0 range."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 91.4,
+      "rationale": "Risk-on and US yields can lift USD/JPY from its 0.06 close-in-range; BOJ absent."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "up",
+      "magnitude_pips": 76.1,
+      "rationale": "If risk stabilizes, AUD/USD can rebound from 0.04 close-in-range near its 76.1 range."
+     }
+    ]
+   },
+   {
+    "name": "Risk-off continuation / safe-haven bid",
+    "probability": 0.35,
+    "thesis": "VIX remains elevated and BOJ Ueda sounds hawkish, US data disappoints, keeping JPY/CHF supported and AUD/NZD pressured.",
+    "triggers": [
+     "BOJ Gov Ueda Speaks hints at policy normalization",
+     "VIX holds above 23.389",
+     "US NFP misses 65K forecast"
+    ],
+    "invalidation": "Strong US NFP and wages data break the safe-haven bid.",
+    "pair_paths": [
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 91.4,
+      "rationale": "JPY strength from Ueda/risk-off sends it toward lows; close already 0.06 in range."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "down",
+      "magnitude_pips": 76.1,
+      "rationale": "AUD already weakest -0.857%; risk-off extends decline."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 52.6,
+      "rationale": "CHF safe-haven bid extends; USD/CHF closed only 0.2 in range."
+     }
+    ]
+   },
+   {
+    "name": "Rangebound / consolidation before calendar",
+    "probability": 0.2,
+    "thesis": "Markets wait for Lagarde, US NFP and BOJ Ueda; no fresh catalyst until the later window.",
+    "triggers": [
+     "ECB President Lagarde Speaks contains no new policy signal",
+     "US data prints in line with forecasts 65K NFP and 4.2% unemployment",
+     "VIX stays around 23.389"
+    ],
+    "invalidation": "Unexpected NFP or BOJ guidance breaks the range.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "range",
+      "magnitude_pips": 65.0,
+      "rationale": "Choppy two-way and close mid-range; likely to hold 1.12395 area."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "range",
+      "magnitude_pips": 91.4,
+      "rationale": "Low close-in-range 0.06 warns of potential reversal, but no catalyst."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "range",
+      "magnitude_pips": 52.7,
+      "rationale": "GBP vote already digested; consolidation after +11.1 pips."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "US NFP and wages miss/beat",
+    "why_it_matters": "After USD recovered 72% from -0.20%, the 65K NFP forecast vs 29K previous leaves two-way dollar risk.",
+    "watch": "Average Hourly Earnings m/m 0.3% forecast, Unemployment Rate 4.2% forecast."
+   },
+   {
+    "risk": "BOJ Ueda speech late in window",
+    "why_it_matters": "JPY closed at its best at +0.436%; hawkish signal could extend USD/JPY decline from -58.4 pips.",
+    "watch": "BOJ Gov Ueda Speaks at 17:00; USD/JPY close 157.699 near 0.06 range."
+   },
+   {
+    "risk": "Elevated VIX/risk sentiment",
+    "why_it_matters": "VIX rose 33.164% to 23.389, supporting safe-haven CHF/JPY and pressuring AUD/NZD.",
+    "watch": "VIX/USD close 23.389, AUD/USD -64.4 pips, AUD/CHF -70.2 pips."
+   }
+  ],
+  "calendar_ahead_note": "ECB President Lagarde at 19:00, Canadian Annual Budget at 22:00, then Friday's US NFP (65K forecast vs 29K previous) with wages and University of Michigan sentiment; BOJ Ueda at 17:00 closes the window and can alter JPY/CHF safe-haven positioning.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 19094,
+   "completion_tokens": 7868,
+   "total_tokens": 26962,
+   "prompt_tokens_details": {
+    "cached_tokens": 19072
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 5629
+   },
+   "prompt_cache_hit_tokens": 19072,
+   "prompt_cache_miss_tokens": 22
+  }
+ }
+}

@@ -1,0 +1,2423 @@
+{
+ "meta": {
+  "date": "2026-12-08",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-12-07T18:00:00+00:00",
+  "end_utc": "2026-12-08T18:00:00+00:00",
+  "start_local": "2026-12-07T19:00:00+01:00",
+  "end_local": "2026-12-08T19:00:00+01:00",
+  "fwd_start_utc": "2026-12-08T18:00:00+00:00",
+  "fwd_end_utc": "2026-12-09T18:00:00+00:00",
+  "generated_utc": "2026-12-22T18:22:29.412555+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 75
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-12-07 19:00 CET",
+   "to_local": "2026-12-08 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "NZD",
+    "rank": 1,
+    "strength_pct": 0.315,
+    "intraday_peak": 0.351,
+    "intraday_trough": 0.03,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "RBA Press Conference",
+     "instrument": "AUD/NZD",
+     "sigma": 2.65
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 2,
+    "strength_pct": 0.175,
+    "intraday_peak": 0.175,
+    "intraday_trough": -0.03,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "RBA Press Conference",
+     "instrument": "EUR/GBP",
+     "sigma": -0.64
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.093,
+    "intraday_peak": 0.104,
+    "intraday_trough": -0.017,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "USD",
+    "rank": 4,
+    "strength_pct": 0.055,
+    "intraday_peak": 0.173,
+    "intraday_trough": -0.015,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.17%, gave back 63%",
+    "own_releases": [
+     {
+      "title": "Treasury Sec Bessent Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "USD stronger by 0.052%, but no forecast to score the surprise against"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "RBA Press Conference",
+     "instrument": "AUD/USD",
+     "sigma": 2.8
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 5,
+    "strength_pct": 0.05,
+    "intraday_peak": 0.056,
+    "intraday_trough": -0.114,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Treasury Sec Bessent Speaks",
+     "instrument": "EUR/CHF",
+     "sigma": 2.68
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 6,
+    "strength_pct": -0.111,
+    "intraday_peak": 0.056,
+    "intraday_trough": -0.331,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "RBA Press Conference",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "AUD weaker by 0.076%, but no forecast to score the surprise against"
+     },
+     {
+      "title": "Cash Rate +1 more",
+      "impact": "High",
+      "actual": "4.85%",
+      "forecast": "4.85%",
+      "polarity": "inline",
+      "note": "printed in line; AUD still went weaker by 0.074%"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "RBA Press Conference",
+     "instrument": "AUD/USD",
+     "sigma": 2.8
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 7,
+    "strength_pct": -0.236,
+    "intraday_peak": 0.066,
+    "intraday_trough": -0.238,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.07%, gave back 99%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Treasury Sec Bessent Speaks",
+     "instrument": "CHF/JPY",
+     "sigma": -2.04
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 8,
+    "strength_pct": -0.341,
+    "intraday_peak": 0.021,
+    "intraday_trough": -0.341,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Treasury Sec Bessent Speaks",
+     "instrument": "EUR/CHF",
+     "sigma": 2.68
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": -0.005,
+    "from_EUR": 0.05,
+    "from_USD": -0.055,
+    "base_share": 0.47
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": 0.12,
+    "from_GBP": 0.175,
+    "from_USD": -0.055,
+    "base_share": 0.76
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": -0.166,
+    "from_AUD": -0.111,
+    "from_USD": -0.055,
+    "base_share": 0.67
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": 0.26,
+    "from_NZD": 0.315,
+    "from_USD": -0.055,
+    "base_share": 0.85
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.291,
+    "from_USD": 0.055,
+    "from_JPY": 0.236,
+    "base_share": 0.19
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": 0.397,
+    "from_USD": 0.055,
+    "from_CHF": 0.341,
+    "base_share": 0.14
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": -0.038,
+    "from_USD": 0.055,
+    "from_CAD": -0.093,
+    "base_share": 0.37
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": -0.126,
+    "from_EUR": 0.05,
+    "from_GBP": -0.175,
+    "base_share": 0.22
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": 0.286,
+    "from_EUR": 0.05,
+    "from_JPY": 0.236,
+    "base_share": 0.17
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": 0.391,
+    "from_EUR": 0.05,
+    "from_CHF": 0.341,
+    "base_share": 0.13
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": 0.161,
+    "from_EUR": 0.05,
+    "from_AUD": 0.111,
+    "base_share": 0.31
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.043,
+    "from_EUR": 0.05,
+    "from_CAD": -0.093,
+    "base_share": 0.35
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": -0.265,
+    "from_EUR": 0.05,
+    "from_NZD": -0.315,
+    "base_share": 0.14
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": 0.411,
+    "from_GBP": 0.175,
+    "from_JPY": 0.236,
+    "base_share": 0.43
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": 0.517,
+    "from_GBP": 0.175,
+    "from_CHF": 0.341,
+    "base_share": 0.34
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": 0.286,
+    "from_GBP": 0.175,
+    "from_AUD": 0.111,
+    "base_share": 0.61
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": 0.082,
+    "from_GBP": 0.175,
+    "from_CAD": -0.093,
+    "base_share": 0.65
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": -0.14,
+    "from_GBP": 0.175,
+    "from_NZD": -0.315,
+    "base_share": 0.36
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": 0.125,
+    "from_AUD": -0.111,
+    "from_JPY": 0.236,
+    "base_share": 0.32
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.23,
+    "from_AUD": -0.111,
+    "from_CHF": 0.341,
+    "base_share": 0.25
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": -0.204,
+    "from_AUD": -0.111,
+    "from_CAD": -0.093,
+    "base_share": 0.54
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": -0.426,
+    "from_AUD": -0.111,
+    "from_NZD": -0.315,
+    "base_share": 0.26
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": 0.551,
+    "from_NZD": 0.315,
+    "from_JPY": 0.236,
+    "base_share": 0.57
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.657,
+    "from_NZD": 0.315,
+    "from_CHF": 0.341,
+    "base_share": 0.48
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": 0.222,
+    "from_NZD": 0.315,
+    "from_CAD": -0.093,
+    "base_share": 0.77
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": 0.329,
+    "from_CAD": 0.093,
+    "from_JPY": 0.236,
+    "base_share": 0.28
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": 0.434,
+    "from_CAD": 0.093,
+    "from_CHF": 0.341,
+    "base_share": 0.21
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": -0.106,
+    "from_CHF": -0.341,
+    "from_JPY": 0.236,
+    "base_share": 0.59
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.361
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.201
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.106
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.063
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.057
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.127
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.269
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.389
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.08688,
+    "chg_pips": -0.7,
+    "chg_pct": -0.006,
+    "range_pips": 42.4,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.30101,
+    "chg_pips": 15.6,
+    "chg_pct": 0.12,
+    "range_pips": 33.5,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.65737,
+    "chg_pips": -10.9,
+    "chg_pct": -0.166,
+    "range_pips": 43.4,
+    "close_in_range": 0.55,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.54092,
+    "chg_pips": 14.0,
+    "chg_pct": 0.259,
+    "range_pips": 23.7,
+    "close_in_range": 0.81,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 160.724,
+    "chg_pips": 46.7,
+    "chg_pct": 0.291,
+    "range_pips": 70.0,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.85553,
+    "chg_pips": 33.8,
+    "chg_pct": 0.397,
+    "range_pips": 45.7,
+    "close_in_range": 0.84,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.42485,
+    "chg_pips": -5.5,
+    "chg_pct": -0.039,
+    "range_pips": 41.4,
+    "close_in_range": 0.23,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.92986,
+    "chg_pips": 36.4,
+    "chg_pct": 0.393,
+    "range_pips": 47.3,
+    "close_in_range": 0.97,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 187.855,
+    "chg_pips": -19.7,
+    "chg_pct": -0.105,
+    "range_pips": 52.3,
+    "close_in_range": 0.34,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.21521,
+    "chg_pips": -51.8,
+    "chg_pct": -0.424,
+    "range_pips": 77.9,
+    "close_in_range": 0.33,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.83539,
+    "chg_pips": -10.4,
+    "chg_pct": -0.124,
+    "range_pips": 25.0,
+    "close_in_range": 0.4,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56238,
+    "chg_pips": 12.8,
+    "chg_pct": 0.228,
+    "range_pips": 42.5,
+    "close_in_range": 0.88,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.46276,
+    "chg_pips": 30.4,
+    "chg_pct": 0.661,
+    "range_pips": 38.9,
+    "close_in_range": 0.98,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.34506,
+    "chg_pips": 251.2,
+    "chg_pct": 0.243,
+    "range_pips": 858.8,
+    "close_in_range": 0.66,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.8661,
+    "chg_pips": -303.5,
+    "chg_pct": -0.307,
+    "range_pips": 507.2,
+    "close_in_range": 0.18,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.42738,
+    "chg_pips": 264.9,
+    "chg_pct": 0.152,
+    "range_pips": 1317.2,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.91417,
+    "chg_pips": 807.8,
+    "chg_pct": 0.407,
+    "range_pips": 1827.7,
+    "close_in_range": 0.74,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 104.338,
+    "chg_pips": -24.6,
+    "chg_pct": -0.235,
+    "range_pips": 66.8,
+    "close_in_range": 0.16,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 21.088,
+    "chg_pips": -162.6,
+    "chg_pct": -7.159,
+    "range_pips": 195.0,
+    "close_in_range": 0.09,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "06:00",
+    "dir": "down",
+    "pips": -8.3,
+    "ret_pct": -0.076,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Statement by the Monetary Policy Board: Monetary Policy Dec… pushed it along (-2.4 in 15 min, 29% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "ccy": null,
+      "pips": -2.4,
+      "share_of_leg": 0.29
+     },
+     {
+      "title": "Cash Rate +1 more",
+      "ccy": "AUD",
+      "pips": -2.4,
+      "share_of_leg": 0.29
+     },
+     {
+      "title": "RBA Press Conference",
+      "ccy": "AUD",
+      "pips": -3.3,
+      "share_of_leg": 0.4
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "06:00",
+    "to": "07:00",
+    "dir": "up",
+    "pips": 12.1,
+    "ret_pct": 0.111,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Economy Watchers Sentiment moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "07:00",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -36.7,
+    "ret_pct": -0.338,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item French Trade Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "13:15",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 28.7,
+    "ret_pct": 0.265,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "15:15",
+    "to": "16:15",
+    "dir": "down",
+    "pips": -17.1,
+    "ret_pct": -0.157,
+    "minutes": 60,
+    "cause": "Treasury Sec Bessent Speaks",
+    "cause_ccy": "USD",
+    "confidence": "medium",
+    "note": "USD Treasury Sec Bessent Speaks -- -9.4 in the first 15 min, 55% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": -9.4,
+      "share_of_leg": 0.55
+     },
+     {
+      "title": "Bessent says Xi agrees Iran should not have a nuclear weapon",
+      "ccy": null,
+      "pips": -3.0,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 20.9,
+    "ret_pct": 0.193,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "01:15",
+    "dir": "down",
+    "pips": -14.7,
+    "ret_pct": -0.092,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ business financial data: September 2026 quarter, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "01:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 43.8,
+    "ret_pct": 0.273,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "06:45",
+    "to": "08:00",
+    "dir": "down",
+    "pips": -21.4,
+    "ret_pct": -0.133,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "08:00",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 40.8,
+    "ret_pct": 0.254,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Lane: Inflation is likely to spread to other catego…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -9.0,
+    "ret_pct": -0.056,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "06:00",
+    "dir": "down",
+    "pips": -17.0,
+    "ret_pct": -0.131,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Statement by the Monetary Policy Board: Monetary Policy Dec… pushed it along (-3.9 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "ccy": null,
+      "pips": -3.9,
+      "share_of_leg": 0.23
+     },
+     {
+      "title": "Cash Rate +1 more",
+      "ccy": "AUD",
+      "pips": -3.9,
+      "share_of_leg": 0.23
+     },
+     {
+      "title": "RBA Press Conference",
+      "ccy": "AUD",
+      "pips": -3.9,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "06:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 27.5,
+    "ret_pct": 0.212,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German production in October 2026: -2.8% compared to the …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "11:45",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -26.8,
+    "ret_pct": -0.206,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NFIB Small Business Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "13:15",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 18.0,
+    "ret_pct": 0.139,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "15:15",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -13.0,
+    "ret_pct": -0.1,
+    "minutes": 45,
+    "cause": "Treasury Sec Bessent Speaks",
+    "cause_ccy": "USD",
+    "confidence": "medium",
+    "note": "USD Treasury Sec Bessent Speaks -- -4.8 in the first 15 min, 37% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": -4.8,
+      "share_of_leg": 0.37
+     },
+     {
+      "title": "Bessent says Xi agrees Iran should not have a nuclear weapon",
+      "ccy": null,
+      "pips": -2.3,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 24.3,
+    "ret_pct": 0.187,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "13:30",
+    "dir": "up",
+    "pips": 35.1,
+    "ret_pct": 0.412,
+    "minutes": 1110,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "13:30",
+    "to": "15:15",
+    "dir": "down",
+    "pips": -13.8,
+    "ret_pct": -0.161,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "15:15",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 14.7,
+    "ret_pct": 0.172,
+    "minutes": 60,
+    "cause": "Treasury Sec Bessent Speaks",
+    "cause_ccy": "USD",
+    "confidence": "medium",
+    "note": "USD Treasury Sec Bessent Speaks -- +10.5 in the first 15 min, 71% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": 10.5,
+      "share_of_leg": 0.71
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "16:15",
+    "to": "17:00",
+    "dir": "down",
+    "pips": -19.8,
+    "ret_pct": -0.231,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "17:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 13.9,
+    "ret_pct": 0.163,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "05:30",
+    "dir": "down",
+    "pips": -35.0,
+    "ret_pct": -0.531,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Statement by the Monetary Policy Board: Monetary Policy Dec… pushed it along (-6.1 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "ccy": null,
+      "pips": -6.1,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "05:30",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 27.4,
+    "ret_pct": 0.418,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "11:45",
+    "to": "16:30",
+    "dir": "down",
+    "pips": -18.1,
+    "ret_pct": -0.275,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NFIB Small Business Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "16:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 11.6,
+    "ret_pct": 0.177,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "03:00",
+    "dir": "up",
+    "pips": 23.6,
+    "ret_pct": 0.166,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "03:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -26.9,
+    "ret_pct": -0.189,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item USD-Denominated Trade Balance +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:00",
+    "to": "10:30",
+    "dir": "up",
+    "pips": 19.3,
+    "ret_pct": 0.136,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Iranian IRGC Navy reports that a tanker experienced a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "10:30",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -11.6,
+    "ret_pct": -0.081,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "11:45",
+    "to": "13:15",
+    "dir": "up",
+    "pips": 24.1,
+    "ret_pct": 0.169,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NFIB Small Business Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "13:15",
+    "to": "14:15",
+    "dir": "down",
+    "pips": -14.0,
+    "ret_pct": -0.098,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "14:15",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 14.1,
+    "ret_pct": 0.099,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Treasury Sec Bessent Speaks pushed it along (+4.2 in 15 min, 30% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Treasury Sec Bessent Speaks",
+      "ccy": "USD",
+      "pips": 4.2,
+      "share_of_leg": 0.3
+     },
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": 4.2,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -26.9,
+    "ret_pct": -0.188,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -6.7,
+    "ret_pct": -0.124,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "23:45",
+    "to": "08:00",
+    "dir": "up",
+    "pips": 18.2,
+    "ret_pct": 0.338,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Quarterly Estimates of GDP for July - November 2026…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "08:00",
+    "to": "10:30",
+    "dir": "down",
+    "pips": -13.1,
+    "ret_pct": -0.242,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Lane: Inflation is likely to spread to other catego…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "10:30",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 9.7,
+    "ret_pct": 0.18,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "11:45",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -13.7,
+    "ret_pct": -0.253,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NFIB Small Business Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "13:15",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 16.7,
+    "ret_pct": 0.31,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "15:15",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -10.4,
+    "ret_pct": -0.192,
+    "minutes": 45,
+    "cause": "Treasury Sec Bessent Speaks",
+    "cause_ccy": "USD",
+    "confidence": "medium",
+    "note": "USD Treasury Sec Bessent Speaks -- -2.6 in the first 15 min, 25% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": -2.6,
+      "share_of_leg": 0.25
+     },
+     {
+      "title": "Bessent says Xi agrees Iran should not have a nuclear weapon",
+      "ccy": null,
+      "pips": -3.1,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 11.0,
+    "ret_pct": 0.204,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -8.6,
+    "ret_pct": -0.093,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ business financial data: September 2026 quarter, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 40.9,
+    "ret_pct": 0.442,
+    "minutes": 1140,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "01:15",
+    "dir": "down",
+    "pips": -8.0,
+    "ret_pct": -0.043,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ business financial data: September 2026 quarter, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "01:15",
+    "to": "02:15",
+    "dir": "up",
+    "pips": 20.5,
+    "ret_pct": 0.109,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NAB Business Confidence, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "02:15",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -28.4,
+    "ret_pct": -0.151,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "03:00",
+    "to": "07:00",
+    "dir": "up",
+    "pips": 26.7,
+    "ret_pct": 0.142,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "07:00",
+    "to": "10:45",
+    "dir": "down",
+    "pips": -48.3,
+    "ret_pct": -0.257,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German production in October 2026: -2.8% compared to the …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "10:45",
+    "to": "17:00",
+    "dir": "up",
+    "pips": 37.3,
+    "ret_pct": 0.199,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "17:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -19.8,
+    "ret_pct": -0.105,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -74.1,
+    "ret_pct": -0.607,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Manufacturing Sales q/q, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "05:00",
+    "to": "12:45",
+    "dir": "up",
+    "pips": 55.6,
+    "ret_pct": 0.458,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "12:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -33.8,
+    "ret_pct": -0.277,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US ADP National Employment Report Preliminary Estimate fo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "07:15",
+    "dir": "up",
+    "pips": 5.8,
+    "ret_pct": 0.069,
+    "minutes": 735,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "07:15",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -23.3,
+    "ret_pct": -0.278,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Industrial Production m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "11:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 8.9,
+    "ret_pct": 0.107,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US: Small Business Optimism Declines in November, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "01:45",
+    "dir": "down",
+    "pips": -25.0,
+    "ret_pct": -0.445,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ business financial data: September 2026 quarter, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "01:45",
+    "to": "14:00",
+    "dir": "up",
+    "pips": 34.3,
+    "ret_pct": 0.613,
+    "minutes": 735,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Cash Rate +1 more moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "14:00",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -18.9,
+    "ret_pct": -0.336,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US ADP National Employment Report Preliminary Estimate fo…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 17.4,
+    "ret_pct": 0.31,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -10.0,
+    "ret_pct": -0.217,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Manufacturing Sales q/q moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 37.0,
+    "ret_pct": 0.806,
+    "minutes": 1140,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -259.6,
+    "ret_pct": -0.252,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:15",
+    "to": "12:45",
+    "dir": "up",
+    "pips": 711.0,
+    "ret_pct": 0.691,
+    "minutes": 810,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "12:45",
+    "to": "15:15",
+    "dir": "down",
+    "pips": -235.3,
+    "ret_pct": -0.227,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "15:15",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 306.3,
+    "ret_pct": 0.296,
+    "minutes": 60,
+    "cause": "Treasury Sec Bessent Speaks",
+    "cause_ccy": "USD",
+    "confidence": "medium",
+    "note": "USD Treasury Sec Bessent Speaks -- +79.0 in the first 15 min, 26% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent claims Iran's revenues have 'collapsed'",
+      "ccy": null,
+      "pips": 79.0,
+      "share_of_leg": 0.26
+     },
+     {
+      "title": "Bessent says Xi agrees Iran should not have a nuclear weapon",
+      "ccy": null,
+      "pips": 93.4,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -257.4,
+    "ret_pct": -0.248,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -181.0,
+    "ret_pct": -0.183,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "05:30",
+    "dir": "up",
+    "pips": 332.3,
+    "ret_pct": 0.337,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "05:30",
+    "to": "08:45",
+    "dir": "down",
+    "pips": -317.2,
+    "ret_pct": -0.32,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "08:45",
+    "to": "10:00",
+    "dir": "up",
+    "pips": 212.8,
+    "ret_pct": 0.215,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item French Trade Balance moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "10:00",
+    "to": "13:45",
+    "dir": "down",
+    "pips": -367.5,
+    "ret_pct": -0.371,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Iranian IRGC Navy reports that a tanker experienced a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "13:45",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 240.6,
+    "ret_pct": 0.244,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Bessent says Xi agrees Iran should not have a nuclear weapon pushed it along (+39.8 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Bessent says Xi agrees Iran should not have a nuclear weapon",
+      "ccy": null,
+      "pips": 39.8,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -174.2,
+    "ret_pct": -0.176,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -504.1,
+    "ret_pct": -0.29,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:15",
+    "to": "04:00",
+    "dir": "up",
+    "pips": 622.2,
+    "ret_pct": 0.359,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Quarterly Estimates of GDP for July - November 2026…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "04:00",
+    "to": "08:00",
+    "dir": "down",
+    "pips": -537.7,
+    "ret_pct": -0.309,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "08:00",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 502.4,
+    "ret_pct": 0.289,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Lane: Inflation is likely to spread to other catego…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "09:00",
+    "to": "11:00",
+    "dir": "down",
+    "pips": -459.1,
+    "ret_pct": -0.264,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Iranian IRGC Navy reports that a tanker experienced a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "11:00",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 1055.2,
+    "ret_pct": 0.608,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -365.4,
+    "ret_pct": -0.209,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Treasury Sec Bessent Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "07:45",
+    "dir": "down",
+    "pips": -485.4,
+    "ret_pct": -0.245,
+    "minutes": 765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "07:45",
+    "to": "14:15",
+    "dir": "up",
+    "pips": 1450.1,
+    "ret_pct": 0.733,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German production in October 2026: -2.8% compared to the …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "14:15",
+    "to": "17:15",
+    "dir": "down",
+    "pips": -452.4,
+    "ret_pct": -0.227,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "17:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 257.7,
+    "ret_pct": 0.13,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "03:30",
+    "dir": "down",
+    "pips": -138.3,
+    "ret_pct": -1.37,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ business financial data: September 2026 quarter, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "03:30",
+    "to": "08:45",
+    "dir": "up",
+    "pips": 121.2,
+    "ret_pct": 1.217,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "08:45",
+    "to": "11:00",
+    "dir": "down",
+    "pips": -73.1,
+    "ret_pct": -0.725,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item French Trade Balance moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "11:00",
+    "to": "14:00",
+    "dir": "up",
+    "pips": 90.3,
+    "ret_pct": 0.903,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "14:00",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -126.3,
+    "ret_pct": -1.252,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ADP Weekly Employment Change, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 64.4,
+    "ret_pct": 0.646,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 274.9,
+    "ret_pct": 0.733,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Credit m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "00:15",
+    "to": "01:45",
+    "dir": "down",
+    "pips": -185.9,
+    "ret_pct": -0.492,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Household Spending y/y +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "01:45",
+    "to": "04:45",
+    "dir": "up",
+    "pips": 265.0,
+    "ret_pct": 0.704,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Statement by the Monetary Policy Board: Monetary Policy D… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "04:45",
+    "to": "06:15",
+    "dir": "down",
+    "pips": -167.6,
+    "ret_pct": -0.442,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "06:15",
+    "to": "07:15",
+    "dir": "up",
+    "pips": 143.6,
+    "ret_pct": 0.381,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "07:15",
+    "to": "14:15",
+    "dir": "down",
+    "pips": -269.0,
+    "ret_pct": -0.711,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Lane: Inflation is likely to spread to other catego…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "14:15",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 268.0,
+    "ret_pct": 0.713,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Unit Labor Costs q/q +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -180.6,
+    "ret_pct": -0.477,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent says Xi agrees Iran should not have a nuclear wea… moved price the other way.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "15:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Treasury Sec Bessent Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "USD stronger by 0.052%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": 0.052,
+    "top_movers": [
+     {
+      "instrument": "EUR/CHF",
+      "pct": 0.048,
+      "pips": 4.5,
+      "unit": "pips",
+      "sigma": 2.68
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.084,
+      "pips": 4.7,
+      "unit": "pips",
+      "sigma": 2.36
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.039,
+      "pips": -7.4,
+      "unit": "pips",
+      "sigma": -2.04
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": -0.068,
+      "pips": -118.4,
+      "unit": "pips",
+      "sigma": -1.97
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.047,
+      "pips": 4.0,
+      "unit": "pips",
+      "sigma": 1.93
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.052,
+      "pips": 2.4,
+      "unit": "pips",
+      "sigma": 1.63
+     }
+    ]
+   },
+   {
+    "time": "05:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "RBA Press Conference",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "AUD weaker by 0.076%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": -0.076,
+    "top_movers": [
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.079,
+      "pips": 5.2,
+      "unit": "pips",
+      "sigma": 2.8
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.068,
+      "pips": 8.2,
+      "unit": "pips",
+      "sigma": 2.65
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.084,
+      "pips": 4.7,
+      "unit": "pips",
+      "sigma": 2.37
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": 0.122,
+      "pips": 46.0,
+      "unit": "pips ($0.10)",
+      "sigma": 1.46
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": 0.019,
+      "pips": 3.0,
+      "unit": "pips",
+      "sigma": 1.31
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.007,
+      "pips": -0.6,
+      "unit": "pips",
+      "sigma": -0.64
+     }
+    ]
+   },
+   {
+    "time": "04:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "Cash Rate +1 more",
+    "actual": "4.85%",
+    "forecast": "4.85%",
+    "previous": "4.85%",
+    "polarity": "inline",
+    "polarity_note": "printed in line; AUD still went weaker by 0.074%",
+    "own_ccy_impulse_pct": -0.074,
+    "top_movers": [
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.045,
+      "pips": 5.5,
+      "unit": "pips",
+      "sigma": 1.77
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.046,
+      "pips": 2.6,
+      "unit": "pips",
+      "sigma": 1.31
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.029,
+      "pips": 1.9,
+      "unit": "pips",
+      "sigma": 1.02
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.019,
+      "pips": -1.0,
+      "unit": "pips",
+      "sigma": -0.74
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.014,
+      "pips": -2.6,
+      "unit": "pips",
+      "sigma": -0.72
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.016,
+      "pips": 1.4,
+      "unit": "pips",
+      "sigma": 0.68
+     }
+    ]
+   }
+  ],
+  "headline_count": 20,
+  "top_headlines": [
+   {
+    "time": "04:30",
+    "impact": "high",
+    "title": "Statement by the Monetary Policy Board: Monetary Policy Decision"
+   },
+   {
+    "time": "05:30",
+    "impact": "medium",
+    "title": "RBA Governor Bullock: Unsure if policy is sufficiently restrictive"
+   },
+   {
+    "time": "15:30",
+    "impact": "medium",
+    "title": "Bessent claims Iran's revenues have 'collapsed'"
+   },
+   {
+    "time": "15:45",
+    "impact": "medium",
+    "title": "Bessent says Xi agrees Iran should not have a nuclear weapon"
+   },
+   {
+    "time": "22:45",
+    "impact": "low",
+    "title": "NZ business financial data: September 2026 quarter"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan Quarterly Estimates of GDP for July - November 2026 (Second Preliminary Estimates)"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan Balance of Payments (Preliminary)"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan: Principal Figures of Financial Institutions (Preliminary Figures for November 2026)"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan October household spending falls 1.5% year/year"
+   },
+   {
+    "time": "04:30",
+    "impact": "low",
+    "title": "Auction Result of 30-Year JGBs on December 8th, 2026"
+   },
+   {
+    "time": "05:30",
+    "impact": "low",
+    "title": "RBA Governor Bullock: Previous rate increases are gradually restraining economic momentum"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "German production in October 2026: -2.8% compared to the previous month"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "02:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "Official Cash Rate",
+    "forecast": "3.00%",
+    "previous": "2.75%"
+   },
+   {
+    "time": "02:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "RBNZ Monetary Policy Statement",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "02:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "RBNZ Rate Statement",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "03:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "RBNZ Press Conference",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "10:10",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "15:45",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "BOC Rate Statement",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "15:45",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Overnight Rate",
+    "forecast": "2.75%",
+    "previous": "2.50%"
+   },
+   {
+    "time": "16:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "BOC Press Conference",
+    "forecast": null,
+    "previous": null
+   }
+  ]
+ },
+ "analysis": null
+}

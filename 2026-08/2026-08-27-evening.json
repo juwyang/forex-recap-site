@@ -1,0 +1,1665 @@
+{
+ "meta": {
+  "date": "2026-08-27",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-08-26T17:00:00+00:00",
+  "end_utc": "2026-08-27T17:00:00+00:00",
+  "start_local": "2026-08-26T19:00:00+02:00",
+  "end_local": "2026-08-27T19:00:00+02:00",
+  "fwd_start_utc": "2026-08-27T17:00:00+00:00",
+  "fwd_end_utc": "2026-08-28T17:00:00+00:00",
+  "generated_utc": "2026-08-27T19:35:12.454508+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 36,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 36,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 38
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-08-26 19:00 CEST",
+   "to_local": "2026-08-27 19:00 CEST"
+  },
+  "currency_strength_pct": [
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": 0.295
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.092
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.085
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.025
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.068
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.134
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.137
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": -0.156
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.16521,
+    "chg_pips": 2.4,
+    "chg_pct": 0.021,
+    "range_pips": 23.2,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.35934,
+    "chg_pips": 3.1,
+    "chg_pct": 0.023,
+    "range_pips": 31.6,
+    "close_in_range": 0.72,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.71972,
+    "chg_pips": 28.5,
+    "chg_pct": 0.398,
+    "range_pips": 33.9,
+    "close_in_range": 0.99,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.59515,
+    "chg_pips": 12.5,
+    "chg_pct": 0.21,
+    "range_pips": 19.8,
+    "close_in_range": 0.73,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 159.292,
+    "chg_pips": -12.4,
+    "chg_pct": -0.078,
+    "range_pips": 40.2,
+    "close_in_range": 0.44,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.80384,
+    "chg_pips": -17.4,
+    "chg_pct": -0.216,
+    "range_pips": 31.6,
+    "close_in_range": 0.28,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.38566,
+    "chg_pips": -21.0,
+    "chg_pct": -0.151,
+    "range_pips": 38.1,
+    "close_in_range": 0.1,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.93664,
+    "chg_pips": -18.3,
+    "chg_pct": -0.195,
+    "range_pips": 34.5,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 198.154,
+    "chg_pips": 27.5,
+    "chg_pct": 0.139,
+    "range_pips": 87.3,
+    "close_in_range": 0.64,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.20921,
+    "chg_pips": 22.1,
+    "chg_pct": 0.183,
+    "range_pips": 52.5,
+    "close_in_range": 0.95,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.8572,
+    "chg_pips": 0.1,
+    "chg_pct": 0.001,
+    "range_pips": 12.0,
+    "close_in_range": 0.45,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.57852,
+    "chg_pips": 10.2,
+    "chg_pct": 0.177,
+    "range_pips": 26.7,
+    "close_in_range": 0.75,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.47839,
+    "chg_pips": -0.3,
+    "chg_pct": -0.006,
+    "range_pips": 20.9,
+    "close_in_range": 0.42,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/ZAR",
+    "close": 15.98741,
+    "chg_pips": 28.1,
+    "chg_pct": 0.018,
+    "range_pips": 893.4,
+    "close_in_range": 0.64,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 16.97154,
+    "chg_pips": 65.4,
+    "chg_pct": 0.039,
+    "range_pips": 595.1,
+    "close_in_range": 0.62,
+    "unit": "pips"
+   },
+   {
+    "instrument": "Gold/USD",
+    "close": 4614.09,
+    "chg_pips": 233.2,
+    "chg_pct": 0.508,
+    "range_pips": 765.8,
+    "close_in_range": 0.63,
+    "unit": "pips ($0.10)"
+   },
+   {
+    "instrument": "BTC/USD",
+    "close": 80377.1,
+    "chg_pips": 2389.9,
+    "chg_pct": 3.064,
+    "range_pips": 2791.3,
+    "close_in_range": 0.86,
+    "unit": "pips ($1)"
+   },
+   {
+    "instrument": "Brent/USD",
+    "close": 90.219,
+    "chg_pips": -1.5,
+    "chg_pct": -0.017,
+    "range_pips": 274.8,
+    "close_in_range": 0.83,
+    "unit": "pips ($0.01)"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 99.039,
+    "chg_pips": -4.7,
+    "chg_pct": -0.047,
+    "range_pips": 19.0,
+    "close_in_range": 0.25,
+    "unit": "points"
+   },
+   {
+    "instrument": "SPX/USD",
+    "close": 7739.1,
+    "chg_pips": 73.4,
+    "chg_pct": 0.958,
+    "range_pips": 74.9,
+    "close_in_range": 1.0,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 16.684,
+    "chg_pips": -52.3,
+    "chg_pct": -3.039,
+    "range_pips": 52.6,
+    "close_in_range": 0.0,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 7.6,
+    "ret_pct": 0.065,
+    "minutes": 525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Further Ensuring Affordable Beef for the American Consumer, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "03:45",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -18.8,
+    "ret_pct": -0.161,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German GfK Consumer Climate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "13:00",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 19.3,
+    "ret_pct": 0.166,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB Monetary Policy Meeting Accounts moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "15:15",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -13.8,
+    "ret_pct": -0.118,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Hammack: Most recent inflation number was as expect…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 7.5,
+    "ret_pct": 0.064,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -27.2,
+    "ret_pct": -0.171,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "02:15",
+    "to": "11:30",
+    "dir": "up",
+    "pips": 34.5,
+    "ret_pct": 0.217,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "11:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -19.2,
+    "ret_pct": -0.12,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 6.4,
+    "ret_pct": 0.047,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Further Ensuring Affordable Beef for the American Consumer, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "01:00",
+    "to": "06:30",
+    "dir": "down",
+    "pips": -10.0,
+    "ret_pct": -0.074,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "06:30",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 8.1,
+    "ret_pct": 0.06,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "09:00",
+    "to": "14:45",
+    "dir": "down",
+    "pips": -20.9,
+    "ret_pct": -0.154,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Controls The Strait Of Hormuz And Will Not Allow Ves…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "14:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 19.1,
+    "ret_pct": 0.141,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Conference Board Leading Economic Index (LEI) for Chi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -8.4,
+    "ret_pct": -0.104,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:30",
+    "to": "10:15",
+    "dir": "up",
+    "pips": 14.5,
+    "ret_pct": 0.18,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "10:15",
+    "to": "15:15",
+    "dir": "down",
+    "pips": -27.1,
+    "ret_pct": -0.336,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Account of the monetary policy meeting of the Governing C…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 5.0,
+    "ret_pct": 0.062,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "08:15",
+    "dir": "up",
+    "pips": 15.9,
+    "ret_pct": 0.222,
+    "minutes": 795,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "08:15",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -10.2,
+    "ret_pct": -0.142,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Controls The Strait Of Hormuz And Will Not Allow Ves…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "11:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 21.6,
+    "ret_pct": 0.301,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Account of the monetary policy meeting of the Governing C…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "down",
+    "pips": -5.3,
+    "ret_pct": -0.038,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "20:00",
+    "to": "09:15",
+    "dir": "up",
+    "pips": 18.7,
+    "ret_pct": 0.135,
+    "minutes": 795,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Further Ensuring Affordable Beef for the American Consumer, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:15",
+    "to": "15:15",
+    "dir": "down",
+    "pips": -35.8,
+    "ret_pct": -0.258,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monetary developments in the euro area: July 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1.9,
+    "ret_pct": 0.014,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "05:00",
+    "dir": "up",
+    "pips": 14.3,
+    "ret_pct": 0.241,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "05:00",
+    "to": "11:30",
+    "dir": "down",
+    "pips": -17.2,
+    "ret_pct": -0.289,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "11:30",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 17.4,
+    "ret_pct": 0.293,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Account of the monetary policy meeting of the Governing C…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -3.4,
+    "ret_pct": -0.057,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Hammack: Most recent inflation number was as expect…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.6,
+    "ret_pct": -0.07,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:15",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 16.0,
+    "ret_pct": 0.171,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "09:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -26.6,
+    "ret_pct": -0.283,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Private Loans y/y +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -28.5,
+    "ret_pct": -0.144,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:00",
+    "to": "06:00",
+    "dir": "up",
+    "pips": 24.8,
+    "ret_pct": 0.125,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOJ Deputy Governor Himino: Weak Yen Drives Inflation Higher pushed it along (+4.9 in 15 min, 20% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOJ Deputy Governor Himino: Weak Yen Drives Inflation Higher",
+      "ccy": null,
+      "pips": 4.9,
+      "share_of_leg": 0.2
+     }
+    ]
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "06:00",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -21.4,
+    "ret_pct": -0.108,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "10:15",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 71.4,
+    "ret_pct": 0.361,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Controls The Strait Of Hormuz And Will Not Allow Ves…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -21.8,
+    "ret_pct": -0.11,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Conference Board Leading Economic Index (LEI) for Chi… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -22.6,
+    "ret_pct": -0.187,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:00",
+    "to": "03:30",
+    "dir": "up",
+    "pips": 30.0,
+    "ret_pct": 0.249,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Further Ensuring Affordable Beef for the American Consumer, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "03:30",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -14.5,
+    "ret_pct": -0.12,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "05:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 30.5,
+    "ret_pct": 0.253,
+    "minutes": 825,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Consumer Climate Improves, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -4.5,
+    "ret_pct": -0.052,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "07:00",
+    "dir": "up",
+    "pips": 10.9,
+    "ret_pct": 0.127,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "07:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -5.0,
+    "ret_pct": -0.058,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:00",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 4.5,
+    "ret_pct": 0.052,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:45",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -6.3,
+    "ret_pct": -0.073,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Private Loans y/y +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "13:00",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 4.3,
+    "ret_pct": 0.05,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB Monetary Policy Meeting Accounts, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "14:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -3.9,
+    "ret_pct": -0.045,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Conference Board Leading Economic Index (LEI) for Chi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -7.8,
+    "ret_pct": -0.135,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:15",
+    "to": "10:15",
+    "dir": "up",
+    "pips": 24.8,
+    "ret_pct": 0.43,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "10:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -6.4,
+    "ret_pct": -0.111,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Controls The Strait Of Hormuz And Will Not Allow Ves…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -6.4,
+    "ret_pct": -0.134,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:30",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 17.3,
+    "ret_pct": 0.362,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "05:15",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -10.1,
+    "ret_pct": -0.211,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "11:45",
+    "to": "14:00",
+    "dir": "up",
+    "pips": 5.5,
+    "ret_pct": 0.115,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Account of the monetary policy meeting of the Governing C…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "14:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -6.9,
+    "ret_pct": -0.144,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada's balance of international payments, second quarte…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -399.3,
+    "ret_pct": -0.25,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:45",
+    "to": "11:30",
+    "dir": "up",
+    "pips": 842.9,
+    "ret_pct": 0.529,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "11:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -291.6,
+    "ret_pct": -0.182,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Account of the monetary policy meeting of the Governing C…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "down",
+    "pips": -195.1,
+    "ret_pct": -0.115,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "01:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 502.7,
+    "ret_pct": 0.297,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "11:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -208.5,
+    "ret_pct": -0.123,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "04:00",
+    "dir": "up",
+    "pips": 458.8,
+    "ret_pct": 0.999,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Further Ensuring Affordable Beef for the American Consumer, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "04:00",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -679.4,
+    "ret_pct": -1.464,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item North Korea: will respond swiftly and decisively to hosti…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 422.0,
+    "ret_pct": 0.923,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "BTC/USD",
+    "from": "19:00",
+    "to": "11:15",
+    "dir": "up",
+    "pips": 2362.1,
+    "ret_pct": 3.024,
+    "minutes": 975,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Trade Representative Greer: Sought mutual safeguards o…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "BTC/USD",
+    "from": "11:15",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -1244.5,
+    "ret_pct": -1.546,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Prelim Wholesale Inventories m/m +2 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "BTC/USD",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1146.6,
+    "ret_pct": 1.447,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -203.0,
+    "ret_pct": -2.253,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ Deputy Governor Himino: Weak Yen Drives Inflation Hig…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "09:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 238.3,
+    "ret_pct": 2.705,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monetary developments in the euro area: July 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "15:45",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -100.5,
+    "ret_pct": -1.111,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Natural Gas Storage, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 75.2,
+    "ret_pct": 0.841,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Unemployment Claims",
+    "actual": "203K",
+    "forecast": "208K",
+    "previous": "206K",
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.009%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.009,
+    "top_movers": [
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.027,
+      "pips": -3.7,
+      "unit": "pips",
+      "sigma": -1.84
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.014,
+      "pips": 1.2,
+      "unit": "pips",
+      "sigma": 1.64
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.018,
+      "pips": -2.1,
+      "unit": "pips",
+      "sigma": -1.45
+     },
+     {
+      "instrument": "BTC/USD",
+      "pct": -0.176,
+      "pips": -139.9,
+      "unit": "pips ($1)",
+      "sigma": -1.44
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.111,
+      "pips": -10.0,
+      "unit": "pips ($0.01)",
+      "sigma": -1.06
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.021,
+      "pips": 1.0,
+      "unit": "pips",
+      "sigma": 1.05
+     }
+    ]
+   }
+  ],
+  "headline_count": 20,
+  "top_headlines": [
+   {
+    "time": "03:30",
+    "impact": "high",
+    "title": "BOJ Deputy Governor Himino: Weak Yen Drives Inflation Higher"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "US Trade Representative Greer: Sought mutual safeguards on steel and aluminum in trade discussions with Canada"
+   },
+   {
+    "time": "23:15",
+    "impact": "low",
+    "title": "Further Ensuring Affordable Beef for the American Consumer"
+   },
+   {
+    "time": "03:15",
+    "impact": "low",
+    "title": "UKMTO: Tanker struck by unknown projectile in Hormuz Strait, fire on vessel now extinguished"
+   },
+   {
+    "time": "03:30",
+    "impact": "low",
+    "title": "RBA Bulletin August 2026"
+   },
+   {
+    "time": "03:30",
+    "impact": "low",
+    "title": "AU: Monthly Household Spending Indicator, July 2026"
+   },
+   {
+    "time": "03:30",
+    "impact": "low",
+    "title": "Private New Capital Expenditure and Expected Expenditure, Australia, June 2026"
+   },
+   {
+    "time": "07:15",
+    "impact": "low",
+    "title": "North Korea: will respond swiftly and decisively to hostile actions-KCNA"
+   },
+   {
+    "time": "07:15",
+    "impact": "low",
+    "title": "BOJ's Himino Declines To Comment On Market Expectations For Rate Hikes"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "German Consumer Climate Improves"
+   },
+   {
+    "time": "10:00",
+    "impact": "low",
+    "title": "Monetary developments in the euro area: July 2026"
+   },
+   {
+    "time": "10:00",
+    "impact": "low",
+    "title": "Loud Explosion In Central Kyiv"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "01:30",
+    "ccy": "JPY",
+    "impact": "Medium",
+    "event": "Tokyo Core CPI y/y",
+    "forecast": "1.8%",
+    "previous": "1.9%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "GDP m/m",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Fed Chairman Warsh Speaks",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Prelim Benchmark Payrolls Revision",
+    "forecast": null,
+    "previous": "-911K"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Revised UoM Consumer Sentiment",
+    "forecast": "51.0",
+    "previous": "51.0"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Revised UoM Inflation Expectations",
+    "forecast": null,
+    "previous": "4.3%"
+   },
+   {
+    "time": "18:15",
+    "ccy": "All",
+    "impact": "High",
+    "event": "Jackson Hole Symposium",
+    "forecast": null,
+    "previous": null
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The session was a mild risk-on, USD-soft tape: SPX +73.4, VIX -52.3, BTC +2389.9 and gold +233.2 while DXY lost -4.7 points. Commodity FX led via AUD/USD +28.5 pips and NZD/USD +12.5 pips, while EUR/USD +2.4 and GBP/USD +3.1 lagged. No leg had a clear news catalyst; the only measured event reaction, Unemployment Claims (203K vs 208K), was muted at 0.009% and failed to lift the dollar. Price action was range-bound with risk-on outperformance despite negative geopolitical headlines.",
+  "themes": [
+   {
+    "theme": "Risk-on / commodity FX outperformance",
+    "evidence": "SPX +73.4 at 1.0 close-in-range, VIX -52.3 at 0.0 close-in-range, BTC +2389.9, Gold +233.2, AUD/USD +28.5 and AUD/NZD +22.1.",
+    "currencies": [
+     "AUD",
+     "NZD",
+     "CHF",
+     "USD"
+    ]
+   },
+   {
+    "theme": "Broad USD softness but euro/sterling lag",
+    "evidence": "DXY -4.7 points, USD/CHF -17.4 pips, USD/CAD -21.0 pips, USD/JPY -12.4 pips; EUR/USD +2.4 and GBP/USD +3.1 failed to extend.",
+    "currencies": [
+     "USD",
+     "EUR",
+     "GBP",
+     "CHF",
+     "CAD",
+     "JPY"
+    ]
+   },
+   {
+    "theme": "Geopolitical headlines failed to leave a lasting footprint",
+    "evidence": "Hormuz tanker strike at 03:15, North Korea at 07:15, Kyiv explosion at 10:00 with no clear leg catalyst; SPX, BTC and gold still rallied.",
+    "currencies": [
+     "USD",
+     "CHF",
+     "JPY",
+     "AUD",
+     "NZD"
+    ]
+   }
+  ],
+  "leg_notes": {
+   "EUR/USD": "EUR/USD chopped through five legs from -18.8 to +19.3 with no clear catalyst, closing only +2.4 pips at 1.16521.",
+   "GBP/USD": "GBP/USD's meaningful -20.9 decline from 09:00 to 14:45 had no clear catalyst, but a late +19.1 bounce left it +3.1 pips.",
+   "AUD/USD": "AUD/USD built a +15.9 up leg, absorbed a -10.2 dip, then added +21.6 into the close, ending +28.5 pips at 0.71972 and 0.99 close-in-range.",
+   "NZD/USD": "NZD/USD whipsawed 14.3 up, -17.2 down and 17.4 up with no clear drivers, finishing +12.5 pips.",
+   "USD/JPY": "USD/JPY declined -27.2, recovered +34.5, then faded -19.2 without clear catalysts, closing -12.4 pips at 159.292.",
+   "USD/CHF": "USD/CHF's largest move was a -27.1 drop from 10:15 to 15:15 with no clear catalyst, leaving it -17.4 pips.",
+   "USD/CAD": "USD/CAD had a sharp -35.8 leg from 09:15 to 15:15, but no clear catalyst; it closed -21.0 pips at 1.38566.",
+   "EUR/CHF": "EUR/CHF faded from a +16.0 up leg into a -26.6 decline with no clear catalyst, ending -18.3 pips.",
+   "CHF/JPY": "CHF/JPY had the only measurable leg driver: BOJ Himino added 4.9 pips, 20% of one up leg, yet no full catalyst; it closed +27.5 pips.",
+   "AUD/NZD": "AUD/NZD saw a -22.6 start, a +30.0 bounce, a -14.5 dip and a +30.5 grind, closing +22.1 pips near the high at 0.95 close-in-range.",
+   "EUR/GBP": "EUR/GBP traded eight tiny no-news legs to finish just +0.1 pip at 0.8572.",
+   "AUD/CHF": "AUD/CHF rallied +24.8 from 23:15 to 10:15 with no clear trigger, then faded a bit to +10.2 pips.",
+   "NZD/CHF": "NZD/CHF alternated no-catalyst moves and closed almost flat at -0.3 pips.",
+   "USD/ZAR": "USD/ZAR whipsawed -399.3, +842.9, -291.6 with no clear catalyst, finishing only +28.1 pips.",
+   "USD/MXN": "USD/MXN had -195.1, +502.7, -208.5 no-news legs and closed +65.4 pips.",
+   "Gold/USD": "Gold/USD rallied +458.8, fell -679.4, then bounced +422.0 with no clear news, closing +233.2 pips.",
+   "BTC/USD": "BTC/USD extended +2362.1, corrected -1244.5, then reclaimed +1146.6, closing +2389.9 pips as the strongest risk bid.",
+   "Brent/USD": "Brent/USD had a -203.0 decline and +238.3 bounce without clear catalysts, closing -1.5 pips."
+  },
+  "polarity_reads": [
+   {
+    "event": "Unemployment Claims",
+    "read": "Actual 203K beat 208K forecast, but the own-currency impulse was only 0.009% with top mover GBP/USD at -0.027%; this muted response says the USD was already positioned soft and the data did not alter Jackson Hole/payrolls focus."
+   },
+   {
+    "event": "BOJ Deputy Governor Himino: Weak Yen Drives Inflation Higher",
+    "read": "Not a full event reaction; only measurable contribution was +4.9 pips in CHF/JPY, 20% of that leg, suggesting the market discounted BOJ jawboning as a yen catalyst."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "Risk-on continuation",
+    "probability": 0.35,
+    "thesis": "Despite negative geopolitics, risk assets closed strong; AUD/USD close_in_range 0.99, SPX close_in_range 1.0, VIX close 0.0. If Warsh is not hawkish and the payroll benchmark stays deeply negative, commodity/risk longs extend.",
+    "triggers": [
+     "Tokyo Core CPI y/y prints below 1.8%",
+     "Fed Chairman Warsh sounds balanced or dovish",
+     "Prelim Benchmark Payrolls Revision remains near -911K or worse",
+     "AUD/USD holds above 0.71972"
+    ],
+    "invalidation": "DXY recovers above 99.039 and AUD/USD loses 0.71972 on a hawkish USD catalyst.",
+    "pair_paths": [
+     {
+      "instrument": "AUD/USD",
+      "direction": "up",
+      "magnitude_pips": 33.9,
+      "rationale": "Today's range; close near high supports extension."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "up",
+      "magnitude_pips": 19.8,
+      "rationale": "Positive close_in_range at 0.73 with commodity strength."
+     },
+     {
+      "instrument": "USD/CAD",
+      "direction": "down",
+      "magnitude_pips": 38.1,
+      "rationale": "Risk-on and CAD strength with Canada GDP ahead."
+     },
+     {
+      "instrument": "Gold/USD",
+      "direction": "up",
+      "magnitude_pips": 765.8,
+      "rationale": "Gold already rebounded +422.0 into the close."
+     }
+    ]
+   },
+   {
+    "name": "USD hawkish repricing",
+    "probability": 0.4,
+    "thesis": "USD is the weakest currency at -0.156% and DXY closed -4.7 points; Fed Warsh and the payroll benchmark can trigger a short squeeze, especially if Warsh pushes back on easing or the benchmark is less negative than -911K.",
+    "triggers": [
+     "Fed's Warsh highlights upside inflation risks",
+     "Prelim Benchmark Payrolls Revision prints less negative than -911K",
+     "Revised UoM Inflation Expectations remains at 4.3% or higher",
+     "USD/JPY breaks above 159.292"
+    ],
+    "invalidation": "AUD/USD holds above 0.71972 and DXY stays below 99.039 while Warsh avoids hawkish signals.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 23.2,
+      "rationale": "Today's range; pair vulnerable if USD reprices."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 40.2,
+      "rationale": "USD short squeeze; JPY only modestly stronger."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "up",
+      "magnitude_pips": 31.6,
+      "rationale": "CHF strength reverses in a USD catch-up."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "down",
+      "magnitude_pips": 33.9,
+      "rationale": "High-beta commodity long unwinds on USD squeeze."
+     }
+    ]
+   },
+   {
+    "name": "Range/chop awaiting Jackson Hole",
+    "probability": 0.25,
+    "thesis": "Market may stay in today's ranges with no hard catalyst before Jackson Hole; EUR/GBP was nearly flat at +0.1 pip and EUR/USD only +2.4 pips.",
+    "triggers": [
+     "No surprise from Tokyo CPI",
+     "Warsh message falls in line with current pricing",
+     "Benchmark revision close to -911K",
+     "EUR/USD stays within its 23.2-pip range"
+    ],
+    "invalidation": "A break of EUR/USD 23.2-pip range or USD/JPY 40.2-pip range on a calendar surprise.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "range",
+      "magnitude_pips": 23.2,
+      "rationale": "Today's range; close_in_range 0.67 suggests balance."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "range",
+      "magnitude_pips": 31.6,
+      "rationale": "Likely inside day after +3.1 pip session."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "range",
+      "magnitude_pips": 40.2,
+      "rationale": "close_in_range 0.44 shows two-sided risk."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical escalation in Hormuz, Korea, or Ukraine",
+    "why_it_matters": "These headlines were ignored today; VIX closed at 0.0 of range and SPX at 1.0 of range, so a genuine escalation would hit from a complacent base.",
+    "watch": "Brent/USD, VIX, USD/CHF, CHF/JPY, Gold/USD"
+   },
+   {
+    "risk": "Hawkish Fed Warsh / less negative payroll benchmark",
+    "why_it_matters": "USD is the weakest currency at -0.156% and DXY closed -4.7 points; a Warsh hawkish surprise or benchmark better than -911K could force a USD short squeeze.",
+    "watch": "DXY 99.039, USD/JPY 40.2-pip range, EUR/USD 23.2-pip range"
+   },
+   {
+    "risk": "Canada GDP miss",
+    "why_it_matters": "CAD strength is priced after USD/CAD fell -21.0 pips; GDP forecast 0.2% vs previous 0.3% could unwind CAD and lift USD/CAD.",
+    "watch": "USD/CAD close 1.38566, range 38.1 pips"
+   }
+  ],
+  "calendar_ahead_note": "Tokyo Core CPI y/y (01:30) forecast 1.8% vs 1.9% previous is the first JPY test; Canada GDP m/m (14:30) is 0.2% vs 0.3%; then Fed Chairman Warsh Speaks, Prelim Benchmark Payrolls Revision (previous -911K), Revised UoM Consumer Sentiment 51.0, Revised UoM Inflation Expectations 4.3%, and Jackson Hole Symposium at 18:15. The main repricing risk is a hawkish Warsh or a less negative payroll benchmark; otherwise the risk-on commodity bid likely holds into Jackson Hole.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 12698,
+   "completion_tokens": 12666,
+   "total_tokens": 25364,
+   "prompt_tokens_details": {
+    "cached_tokens": 12672
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 9671
+   },
+   "prompt_cache_hit_tokens": 12672,
+   "prompt_cache_miss_tokens": 26
+  }
+ }
+}

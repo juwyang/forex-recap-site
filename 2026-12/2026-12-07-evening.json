@@ -1,0 +1,2223 @@
+{
+ "meta": {
+  "date": "2026-12-07",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "since Friday's 19:00",
+  "sessions": "Friday close -> weekend -> Asia reopen",
+  "weekend_bridged": true,
+  "hours": 72.0,
+  "start_utc": "2026-12-04T18:00:00+00:00",
+  "end_utc": "2026-12-07T18:00:00+00:00",
+  "start_local": "2026-12-04T19:00:00+01:00",
+  "end_local": "2026-12-07T19:00:00+01:00",
+  "fwd_start_utc": "2026-12-07T18:00:00+00:00",
+  "fwd_end_utc": "2026-12-08T18:00:00+00:00",
+  "generated_utc": "2026-12-22T06:48:20.276844+00:00",
+  "partial": false,
+  "coverage_min": 4320,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 0.333,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 166
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "since Friday's 19:00",
+   "sessions": "Friday close -> weekend -> Asia reopen",
+   "from_local": "2026-12-04 19:00 CET",
+   "to_local": "2026-12-07 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "EUR",
+    "rank": 1,
+    "strength_pct": 0.311,
+    "intraday_peak": 0.311,
+    "intraday_trough": -0.105,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "ECB President-Designate Hernandez de Cos Speaks",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.009%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "BOE Gov Bailey Speaks",
+     "instrument": "EUR/GBP",
+     "sigma": 2.01
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 2,
+    "strength_pct": 0.185,
+    "intraday_peak": 0.185,
+    "intraday_trough": -0.058,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ECB President-Designate Hernandez de Cos Speaks",
+     "instrument": "USD/JPY",
+     "sigma": -1.17
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 3,
+    "strength_pct": 0.171,
+    "intraday_peak": 0.236,
+    "intraday_trough": -0.049,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOE Gov Bailey Speaks",
+     "instrument": "NZD/USD",
+     "sigma": -1.0
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 4,
+    "strength_pct": -0.058,
+    "intraday_peak": 0.031,
+    "intraday_trough": -0.156,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved -0.034%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "BOE Gov Bailey Speaks",
+     "instrument": "GBP/USD",
+     "sigma": -3.04
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 5,
+    "strength_pct": -0.074,
+    "intraday_peak": 0.126,
+    "intraday_trough": -0.138,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.13%, gave back 76%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "USD",
+    "rank": 6,
+    "strength_pct": -0.076,
+    "intraday_peak": 0.109,
+    "intraday_trough": -0.188,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.11%, gave back 62%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOE Gov Bailey Speaks",
+     "instrument": "GBP/USD",
+     "sigma": -3.04
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 7,
+    "strength_pct": -0.108,
+    "intraday_peak": 0.114,
+    "intraday_trough": -0.186,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.11%, gave back 74%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "CAD",
+    "rank": 8,
+    "strength_pct": -0.351,
+    "intraday_peak": 0.022,
+    "intraday_trough": -0.351,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOE Gov Bailey Speaks",
+     "instrument": "USD/CAD",
+     "sigma": 1.2
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": 0.388,
+    "from_EUR": 0.311,
+    "from_USD": 0.076,
+    "base_share": 0.8
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": 0.018,
+    "from_GBP": -0.058,
+    "from_USD": 0.076,
+    "base_share": 0.43
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": 0.002,
+    "from_AUD": -0.074,
+    "from_USD": 0.076,
+    "base_share": 0.49
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": 0.248,
+    "from_NZD": 0.171,
+    "from_USD": 0.076,
+    "base_share": 0.69
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": -0.261,
+    "from_USD": -0.076,
+    "from_JPY": -0.185,
+    "base_share": 0.29
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": 0.031,
+    "from_USD": -0.076,
+    "from_CHF": 0.108,
+    "base_share": 0.41
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.274,
+    "from_USD": -0.076,
+    "from_CAD": 0.351,
+    "base_share": 0.18
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": 0.369,
+    "from_EUR": 0.311,
+    "from_GBP": 0.058,
+    "base_share": 0.84
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": 0.127,
+    "from_EUR": 0.311,
+    "from_JPY": -0.185,
+    "base_share": 0.63
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": 0.419,
+    "from_EUR": 0.311,
+    "from_CHF": 0.108,
+    "base_share": 0.74
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": 0.386,
+    "from_EUR": 0.311,
+    "from_AUD": 0.074,
+    "base_share": 0.81
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": 0.662,
+    "from_EUR": 0.311,
+    "from_CAD": 0.351,
+    "base_share": 0.47
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": 0.14,
+    "from_EUR": 0.311,
+    "from_NZD": -0.171,
+    "base_share": 0.65
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": -0.243,
+    "from_GBP": -0.058,
+    "from_JPY": -0.185,
+    "base_share": 0.24
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": 0.05,
+    "from_GBP": -0.058,
+    "from_CHF": 0.108,
+    "base_share": 0.35
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": 0.016,
+    "from_GBP": -0.058,
+    "from_AUD": 0.074,
+    "base_share": 0.44
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": 0.293,
+    "from_GBP": -0.058,
+    "from_CAD": 0.351,
+    "base_share": 0.14
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": -0.229,
+    "from_GBP": -0.058,
+    "from_NZD": -0.171,
+    "base_share": 0.25
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": -0.259,
+    "from_AUD": -0.074,
+    "from_JPY": -0.185,
+    "base_share": 0.29
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.034,
+    "from_AUD": -0.074,
+    "from_CHF": 0.108,
+    "base_share": 0.41
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": 0.277,
+    "from_AUD": -0.074,
+    "from_CAD": 0.351,
+    "base_share": 0.17
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": -0.245,
+    "from_AUD": -0.074,
+    "from_NZD": -0.171,
+    "base_share": 0.3
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": -0.014,
+    "from_NZD": 0.171,
+    "from_JPY": -0.185,
+    "base_share": 0.48
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.279,
+    "from_NZD": 0.171,
+    "from_CHF": 0.108,
+    "base_share": 0.61
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": 0.522,
+    "from_NZD": 0.171,
+    "from_CAD": 0.351,
+    "base_share": 0.33
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": -0.536,
+    "from_CAD": -0.351,
+    "from_JPY": -0.185,
+    "base_share": 0.65
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": -0.243,
+    "from_CAD": -0.351,
+    "from_CHF": 0.108,
+    "base_share": 0.76
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": -0.293,
+    "from_CHF": -0.108,
+    "from_JPY": -0.185,
+    "base_share": 0.37
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.357
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": 0.212
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.196
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.066
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.085
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": -0.087
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.123
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.4
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.08695,
+    "chg_pips": 42.1,
+    "chg_pct": 0.389,
+    "range_pips": 60.9,
+    "close_in_range": 0.88,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.29945,
+    "chg_pips": 2.4,
+    "chg_pct": 0.018,
+    "range_pips": 43.8,
+    "close_in_range": 0.41,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.65846,
+    "chg_pips": 0.1,
+    "chg_pct": 0.002,
+    "range_pips": 36.1,
+    "close_in_range": 0.4,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.53952,
+    "chg_pips": 13.4,
+    "chg_pct": 0.249,
+    "range_pips": 38.1,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 160.257,
+    "chg_pips": -41.9,
+    "chg_pct": -0.261,
+    "range_pips": 76.6,
+    "close_in_range": 0.05,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.85215,
+    "chg_pips": 2.7,
+    "chg_pct": 0.032,
+    "range_pips": 34.3,
+    "close_in_range": 0.53,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.4254,
+    "chg_pips": 39.1,
+    "chg_pct": 0.275,
+    "range_pips": 59.8,
+    "close_in_range": 0.93,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.92622,
+    "chg_pips": 38.6,
+    "chg_pct": 0.418,
+    "range_pips": 75.2,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 188.052,
+    "chg_pips": -55.2,
+    "chg_pct": -0.293,
+    "range_pips": 73.7,
+    "close_in_range": 0.07,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.22039,
+    "chg_pips": -29.9,
+    "chg_pct": -0.244,
+    "range_pips": 51.0,
+    "close_in_range": 0.12,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.83643,
+    "chg_pips": 30.8,
+    "chg_pct": 0.37,
+    "range_pips": 44.1,
+    "close_in_range": 0.9,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.5611,
+    "chg_pips": 2.0,
+    "chg_pct": 0.036,
+    "range_pips": 32.9,
+    "close_in_range": 0.49,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.45972,
+    "chg_pips": 12.7,
+    "chg_pct": 0.277,
+    "range_pips": 34.7,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.31994,
+    "chg_pips": -451.6,
+    "chg_pct": -0.436,
+    "range_pips": 891.6,
+    "close_in_range": 0.23,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.89645,
+    "chg_pips": -188.8,
+    "chg_pct": -0.19,
+    "range_pips": 917.5,
+    "close_in_range": 0.65,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.40089,
+    "chg_pips": -26.8,
+    "chg_pct": -0.015,
+    "range_pips": 1034.5,
+    "close_in_range": 0.65,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.83339,
+    "chg_pips": 1061.8,
+    "chg_pct": 0.538,
+    "range_pips": 1611.3,
+    "close_in_range": 0.68,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 104.584,
+    "chg_pips": -26.7,
+    "chg_pct": -0.255,
+    "range_pips": 65.8,
+    "close_in_range": 0.38,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 22.714,
+    "chg_pips": 225.0,
+    "chg_pct": 10.995,
+    "range_pips": 290.0,
+    "close_in_range": 0.97,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "03:15",
+    "dir": "down",
+    "pips": -10.9,
+    "ret_pct": -0.101,
+    "minutes": 3375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "03:15",
+    "to": "12:30",
+    "dir": "up",
+    "pips": 58.4,
+    "ret_pct": 0.54,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Factory Orders m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "12:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -5.9,
+    "ret_pct": -0.054,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 32.4,
+    "ret_pct": 0.202,
+    "minutes": 3405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "03:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -71.5,
+    "ret_pct": -0.444,
+    "minutes": 900,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Leading Indicators, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -13.4,
+    "ret_pct": -0.103,
+    "minutes": 3150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China likely responsible for recent US government hacks -…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "23:30",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 12.4,
+    "ret_pct": 0.096,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "02:00",
+    "to": "03:30",
+    "dir": "down",
+    "pips": -14.1,
+    "ret_pct": -0.109,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "03:30",
+    "to": "09:30",
+    "dir": "up",
+    "pips": 42.4,
+    "ret_pct": 0.327,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "09:30",
+    "to": "13:45",
+    "dir": "down",
+    "pips": -36.4,
+    "ret_pct": -0.28,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 11.7,
+    "ret_pct": 0.09,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -9.8,
+    "ret_pct": -0.115,
+    "minutes": 3135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:15",
+    "to": "00:45",
+    "dir": "up",
+    "pips": 28.0,
+    "ret_pct": 0.329,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "00:45",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -20.5,
+    "ret_pct": -0.24,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "02:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 21.5,
+    "ret_pct": 0.252,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "05:45",
+    "to": "09:30",
+    "dir": "down",
+    "pips": -33.1,
+    "ret_pct": -0.388,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Leading Indicators, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "09:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 17.4,
+    "ret_pct": 0.205,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "up",
+    "pips": 4.7,
+    "ret_pct": 0.071,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "20:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -9.7,
+    "ret_pct": -0.147,
+    "minutes": 3105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China likely responsible for recent US government hacks -…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "23:45",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 12.5,
+    "ret_pct": 0.19,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "01:00",
+    "to": "02:30",
+    "dir": "down",
+    "pips": -16.2,
+    "ret_pct": -0.246,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "02:30",
+    "to": "12:30",
+    "dir": "up",
+    "pips": 32.3,
+    "ret_pct": 0.491,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "12:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -20.7,
+    "ret_pct": -0.313,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 19.7,
+    "ret_pct": 0.139,
+    "minutes": 3525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "05:45",
+    "to": "09:30",
+    "dir": "down",
+    "pips": -37.0,
+    "ret_pct": -0.26,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Leading Indicators, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 54.7,
+    "ret_pct": 0.385,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "03:15",
+    "dir": "down",
+    "pips": -8.5,
+    "ret_pct": -0.158,
+    "minutes": 3375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China likely responsible for recent US government hacks -…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "03:15",
+    "to": "12:30",
+    "dir": "up",
+    "pips": 34.6,
+    "ret_pct": 0.644,
+    "minutes": 555,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "12:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -11.4,
+    "ret_pct": -0.211,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 43.9,
+    "ret_pct": 0.476,
+    "minutes": 4065,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "14:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -19.5,
+    "ret_pct": -0.21,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 14.8,
+    "ret_pct": 0.16,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Short- and Medium-Term Inflation Expectations Decline;…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "00:15",
+    "dir": "down",
+    "pips": -30.4,
+    "ret_pct": -0.161,
+    "minutes": 3195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "00:15",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 38.9,
+    "ret_pct": 0.207,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "02:00",
+    "to": "08:30",
+    "dir": "down",
+    "pips": -41.1,
+    "ret_pct": -0.218,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Leading Indicators, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "08:30",
+    "to": "09:30",
+    "dir": "up",
+    "pips": 39.8,
+    "ret_pct": 0.211,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "09:30",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -38.5,
+    "ret_pct": -0.204,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "11:45",
+    "to": "13:00",
+    "dir": "up",
+    "pips": 24.8,
+    "ret_pct": 0.132,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Nagel: Energy shock hasn't yet let to broad inflati… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -47.3,
+    "ret_pct": -0.251,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 7.1,
+    "ret_pct": 0.058,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "22:15",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -16.9,
+    "ret_pct": -0.138,
+    "minutes": 2970,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:45",
+    "to": "00:45",
+    "dir": "up",
+    "pips": 24.3,
+    "ret_pct": 0.199,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "00:45",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -30.5,
+    "ret_pct": -0.249,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "02:00",
+    "to": "03:15",
+    "dir": "up",
+    "pips": 25.6,
+    "ret_pct": 0.21,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "03:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -37.6,
+    "ret_pct": -0.307,
+    "minutes": 930,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -6.5,
+    "ret_pct": -0.078,
+    "minutes": 3120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 36.7,
+    "ret_pct": 0.441,
+    "minutes": 1185,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "22:30",
+    "dir": "up",
+    "pips": 6.2,
+    "ret_pct": 0.111,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "22:30",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -12.1,
+    "ret_pct": -0.216,
+    "minutes": 2955,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:45",
+    "to": "00:45",
+    "dir": "up",
+    "pips": 21.2,
+    "ret_pct": 0.379,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "00:45",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -23.3,
+    "ret_pct": -0.414,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "02:00",
+    "to": "08:30",
+    "dir": "up",
+    "pips": 28.2,
+    "ret_pct": 0.504,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "08:30",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -17.7,
+    "ret_pct": -0.315,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2.3,
+    "ret_pct": 0.041,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Short- and Medium-Term Inflation Expectations Decline;…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -9.1,
+    "ret_pct": -0.199,
+    "minutes": 3135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:15",
+    "to": "14:30",
+    "dir": "up",
+    "pips": 29.2,
+    "ret_pct": 0.638,
+    "minutes": 915,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "14:30",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -8.3,
+    "ret_pct": -0.18,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2.4,
+    "ret_pct": 0.052,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President nominee De Cos: Must monitor inflation situ…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -170.6,
+    "ret_pct": -0.165,
+    "minutes": 3120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:00",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 363.0,
+    "ret_pct": 0.351,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item F-16 Goes Down Near Iran, Pentagon Treating As 'Likely Sh… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "03:45",
+    "to": "12:30",
+    "dir": "down",
+    "pips": -863.9,
+    "ret_pct": -0.832,
+    "minutes": 525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "12:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 196.3,
+    "ret_pct": 0.191,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -309.7,
+    "ret_pct": -0.312,
+    "minutes": 3165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:45",
+    "to": "03:30",
+    "dir": "up",
+    "pips": 397.2,
+    "ret_pct": 0.402,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "03:30",
+    "to": "12:15",
+    "dir": "down",
+    "pips": -700.0,
+    "ret_pct": -0.705,
+    "minutes": 525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "12:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 410.0,
+    "ret_pct": 0.416,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MPC Member Ramsden Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -446.2,
+    "ret_pct": -0.256,
+    "minutes": 3135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:15",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 675.7,
+    "ret_pct": 0.389,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "02:00",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -967.7,
+    "ret_pct": -0.555,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "10:15",
+    "to": "11:30",
+    "dir": "up",
+    "pips": 454.7,
+    "ret_pct": 0.262,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Sentix Investor Confidence, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "11:30",
+    "to": "12:30",
+    "dir": "down",
+    "pips": -368.1,
+    "ret_pct": -0.212,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Nagel: Energy shock hasn't yet let to broad inflati…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "12:30",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 696.6,
+    "ret_pct": 0.402,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President-Designate Hernandez de Cos Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "14:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -506.9,
+    "ret_pct": -0.291,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 365.3,
+    "ret_pct": 0.21,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President nominee De Cos: Must monitor inflation situ… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 859.8,
+    "ret_pct": 0.436,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "20:30",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -870.5,
+    "ret_pct": -0.439,
+    "minutes": 3030,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "23:00",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 977.6,
+    "ret_pct": 0.495,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item F-16 Goes Down Near Iran, Pentagon Treating As 'Likely Sh… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "05:15",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -853.0,
+    "ret_pct": -0.43,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "10:15",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 1101.8,
+    "ret_pct": 0.558,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Sentix Investor Confidence, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "14:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -1109.0,
+    "ret_pct": -0.558,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 850.9,
+    "ret_pct": 0.431,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Short- and Medium-Term Inflation Expectations Decline;…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 186.4,
+    "ret_pct": 1.831,
+    "minutes": 3765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Vance meets Qatari, Emirati officials to coordinate Iran …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "09:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -290.9,
+    "ret_pct": -2.807,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "01:15",
+    "dir": "up",
+    "pips": 621.5,
+    "ret_pct": 1.654,
+    "minutes": 3255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nvidia delays 10-Q filing, cites material weaknesses in i…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "01:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -666.7,
+    "ret_pct": -1.745,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Job Advertisements m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "06:45",
+    "to": "10:00",
+    "dir": "up",
+    "pips": 403.3,
+    "ret_pct": 1.074,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Chinese Politburo is reported to be considering adopt…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "10:00",
+    "to": "15:00",
+    "dir": "down",
+    "pips": -433.3,
+    "ret_pct": -1.142,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "15:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 315.4,
+    "ret_pct": 0.841,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President nominee De Cos: Must monitor inflation situ…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -325.8,
+    "ret_pct": -0.861,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President nominee De Cos: Must monitor inflation situ… moved price the other way.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "10:15",
+    "ccy": "GBP",
+    "impact": "Medium",
+    "event": "BOE Gov Bailey Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.034%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.034,
+    "top_movers": [
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.055,
+      "pips": -7.2,
+      "unit": "pips",
+      "sigma": -3.04
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.028,
+      "pips": 2.3,
+      "unit": "pips",
+      "sigma": 2.01
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.028,
+      "pips": -3.0,
+      "unit": "pips",
+      "sigma": -1.37
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.135,
+      "pips": -13.9,
+      "unit": "pips ($0.01)",
+      "sigma": -1.29
+     },
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.023,
+      "pips": 3.3,
+      "unit": "pips",
+      "sigma": 1.2
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.026,
+      "pips": -1.4,
+      "unit": "pips",
+      "sigma": -1.0
+     }
+    ]
+   },
+   {
+    "time": "14:30",
+    "ccy": "EUR",
+    "impact": "High",
+    "event": "ECB President-Designate Hernandez de Cos Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.009%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.009,
+    "top_movers": [
+     {
+      "instrument": "USD/MXN",
+      "pct": 0.104,
+      "pips": 205.4,
+      "unit": "pips",
+      "sigma": 2.43
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.029,
+      "pips": 3.8,
+      "unit": "pips",
+      "sigma": 1.61
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.159,
+      "pips": 16.3,
+      "unit": "pips ($0.01)",
+      "sigma": 1.52
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.053,
+      "pips": 91.4,
+      "unit": "pips",
+      "sigma": 1.41
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.022,
+      "pips": -3.6,
+      "unit": "pips",
+      "sigma": -1.17
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": -0.123,
+      "pips": -46.4,
+      "unit": "pips ($0.10)",
+      "sigma": -1.12
+     }
+    ]
+   }
+  ],
+  "headline_count": 17,
+  "top_headlines": [
+   {
+    "time": "19:30",
+    "impact": "low",
+    "title": "Vance meets Qatari, Emirati officials to coordinate Iran outreach"
+   },
+   {
+    "time": "21:15",
+    "impact": "low",
+    "title": "China likely responsible for recent US government hacks - NYT"
+   },
+   {
+    "time": "21:15",
+    "impact": "low",
+    "title": "Trump: We Have To Lower Interest Rates, Have To Get Fed To Change Way Of Thinking"
+   },
+   {
+    "time": "22:45",
+    "impact": "low",
+    "title": "Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "F-16 Goes Down Near Iran, Pentagon Treating As 'Likely Shoot-Down' By Tehran"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Trump: US interest rates are far too high! There is no real inflation, there is deflation"
+   },
+   {
+    "time": "07:00",
+    "impact": "low",
+    "title": "The Chinese Politburo is reported to be considering adopting a loose monetary policy next year"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "Germany: New orders in manufacturing in October 2026: -3.1% on the previous month"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "UK: House prices record first monthly rise since June"
+   },
+   {
+    "time": "09:15",
+    "impact": "low",
+    "title": "Swiss unemployment rate unchanged at 3.1% in November"
+   },
+   {
+    "time": "10:15",
+    "impact": "low",
+    "title": "BOE's Bailey Expects Digital Bond To Be Issued In First Quarter Of 2027"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "04:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "Cash Rate",
+    "forecast": "4.85%",
+    "previous": "4.85%"
+   },
+   {
+    "time": "04:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "RBA Rate Statement",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "05:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "RBA Press Conference",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "15:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Treasury Sec Bessent Speaks",
+    "forecast": null,
+    "previous": null
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The window from Friday close to Sunday evening had no high-impact data, and both Bailey and De Cos speeches were muted inside the noise floor. EUR led majors (basket +0.311%) and closed at its best, lifting EUR/USD +42.1 pips to 1.08695, while JPY strength pushed USD/JPY -41.9 pips to 160.257. CAD was the weakest major (basket -0.351%), taking USD/CAD +39.1 pips to 1.4254. The tape is mostly flow/noise: VIX rose 10.995%, but FX catalysts were absent, and AUD/CHF and USD had rejected attempts.",
+  "themes": [
+   {
+    "theme": "EUR strength without a real catalyst",
+    "evidence": "EUR basket +0.311% and EUR/USD +0.389%; De Cos speech was muted (+0.009%) and German Factory Orders too weak to explain the move",
+    "currencies": [
+     "EUR",
+     "USD"
+    ]
+   },
+   {
+    "theme": "Yen bid despite no Japan-specific news",
+    "evidence": "JPY basket +0.185%, USD/JPY -0.261% with no own releases and leading indicators too weak to own it",
+    "currencies": [
+     "JPY",
+     "USD"
+    ]
+   },
+   {
+    "theme": "CAD weakness and risk caution",
+    "evidence": "CAD basket -0.351%, USD/CAD +0.275%; VIX +10.995% but no clear CAD catalyst",
+    "currencies": [
+     "CAD",
+     "USD"
+    ]
+   }
+  ],
+  "currency_drivers": {
+   "USD": "Attempt rejected; gave back 62% of early gains with no own releases or clear driver.",
+   "EUR": "No own catalyst; De Cos was muted and euro closed at its best on broad flow.",
+   "JPY": "No identifiable catalyst; yen rose across the board with no Japanese data or news.",
+   "GBP": "Bailey speech landed inside the noise floor and gave sterling no directional impulse.",
+   "AUD": "Attempt rejected; gave back 76% of early gains with no own catalyst ahead of RBA.",
+   "CAD": "Weakest major, down 0.351% basket, but no own releases or identifiable catalyst.",
+   "CHF": "Attempt rejected; gave back 74% of early gains with no own releases or clear driver.",
+   "NZD": "No own releases; kiwi held its range and was third-strongest with no clear catalyst."
+  },
+  "leg_notes": {
+   "EUR/USD": "A 10.9-pip drift lower with no catalyst, then a 58.4-pip surge that German Factory Orders couldn't own, then a 5.9-pip fade after De Cos that moved the other way."
+  },
+  "polarity_reads": [
+   {
+    "event": "BOE Gov Bailey Speaks",
+    "read": "Muted reaction (GBP basket -0.034%) implies no net hawkish/dovish surprise to reprice and sterling positioning was not stretched."
+   },
+   {
+    "event": "ECB President-Designate Hernandez de Cos Speaks",
+    "read": "Muted reaction (EUR basket +0.009%) suggests no new policy signal; euro strength was independent of the speech."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "RBA holds, anxious calm",
+    "probability": 0.5,
+    "thesis": "RBA keeps cash rate at 4.85%, statement neutral, and Bessent avoids new Treasury impulses; EUR/USD stays bid, USD/JPY heavy, AUD/USD range.",
+    "triggers": [
+     "RBA Cash Rate prints 4.85%",
+     "RBA statement repeats data dependence",
+     "Bessent has no market-moving line"
+    ],
+    "invalidation": "A cut or explicit dovish guidance from RBA.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 42.1,
+      "rationale": "Measured EUR strength kept EUR/USD +42.1 pips; without a fresh USD catalyst it stays supported."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 41.9,
+      "rationale": "Measured USD/JPY decline of -41.9 pips reflects yen strength that lacks a reversal trigger."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "range",
+      "magnitude_pips": 36.1,
+      "rationale": "AUD/USD closed barely changed (+0.1 pips), and a hold leaves it inside its 36.1-pip range."
+     }
+    ]
+   },
+   {
+    "name": "Dovish RBA / China easing fades",
+    "probability": 0.25,
+    "thesis": "RBA cuts or signals faster easing; AUD gives back the rejected attempt, and commodity FX comes under pressure while JPY gains.",
+    "triggers": [
+     "RBA cuts to below 4.85%",
+     "Statement highlights downside growth risks",
+     "China Politburo easing report gets diluted"
+    ],
+    "invalidation": "RBA holds and sounds hawkish.",
+    "pair_paths": [
+     {
+      "instrument": "AUD/USD",
+      "direction": "down",
+      "magnitude_pips": 36.1,
+      "rationale": "AUD/USD already had a rejected attempt; a dovish surprise can fill the 36.1-pip range lower."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 38.1,
+      "rationale": "Kiwi would follow AUD lower within its 38.1-pip range."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 76.6,
+      "rationale": "Risk-off yen bid can extend USD/JPY toward its 76.6-pip range low."
+     }
+    ]
+   },
+   {
+    "name": "Hawkish RBA / short squeeze",
+    "probability": 0.25,
+    "thesis": "RBA holds but sounds hawkish or ups inflation vigilance; beaten-down AUD squeezes and CAD steadies.",
+    "triggers": [
+     "RBA keeps 4.85% but warns on inflation",
+     "Press conference leans hawkish",
+     "USD remains soft after Bessent"
+    ],
+    "invalidation": "RBA turns explicitly dovish.",
+    "pair_paths": [
+     {
+      "instrument": "AUD/USD",
+      "direction": "up",
+      "magnitude_pips": 36.1,
+      "rationale": "Hawkish RBA can reverse the rejected 0.13% attempt within the 36.1-pip range."
+     },
+     {
+      "instrument": "AUD/NZD",
+      "direction": "up",
+      "magnitude_pips": 51.0,
+      "rationale": "AUD/NZD fell 29.9 pips; hawkish RBA can retrace that inside its 51.0-pip range."
+     },
+     {
+      "instrument": "USD/CAD",
+      "direction": "down",
+      "magnitude_pips": 59.8,
+      "rationale": "CAD short-covering on steadier risk can pull USD/CAD back within its 59.8-pip range."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Dovish RBA surprise",
+    "why_it_matters": "AUD already attempted a rally and gave back 76%; a cut would confirm rejection and drag NZD/CAD.",
+    "watch": "RBA Rate Statement and Press Conference at 04:30/05:30"
+   },
+   {
+    "risk": "Bessent Treasury comments",
+    "why_it_matters": "USD closed soft after giving back 62% of early gains; any yield-supportive talk can reverse the dollar.",
+    "watch": "Treasury Sec Bessent Speaks at 15:30"
+   },
+   {
+    "risk": "Geopolitical headline escalation",
+    "why_it_matters": "VIX rose 10.995% and Brent swung; risk-off headlines can boost JPY/CHF and hurt CAD.",
+    "watch": "Iran-related headlines and US responses"
+   }
+  ],
+  "calendar_ahead_note": "RBA Cash Rate is forecast at 4.85% unchanged, followed by the Rate Statement and Press Conference; Bessent speaks at 15:30. These can reset AUD, USD, and risk tone after a catalyst-less weekend.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 17853,
+   "completion_tokens": 8433,
+   "total_tokens": 26286,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6501
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 17853
+  }
+ }
+}

@@ -1,0 +1,1670 @@
+{
+ "meta": {
+  "date": "2026-12-16",
+  "edition": "morning",
+  "edition_title": "Overnight Recap",
+  "window_label": "overnight",
+  "sessions": "NY afternoon -> Asia",
+  "weekend_bridged": false,
+  "hours": 12.0,
+  "start_utc": "2026-12-15T18:00:00+00:00",
+  "end_utc": "2026-12-16T06:00:00+00:00",
+  "start_local": "2026-12-15T19:00:00+01:00",
+  "end_local": "2026-12-16T07:00:00+01:00",
+  "fwd_start_utc": "2026-12-16T06:00:00+00:00",
+  "fwd_end_utc": "2026-12-16T18:00:00+00:00",
+  "generated_utc": "2026-12-22T18:29:30.221584+00:00",
+  "partial": false,
+  "coverage_min": 720,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 108
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "morning",
+   "covers": "overnight",
+   "sessions": "NY afternoon -> Asia",
+   "from_local": "2026-12-15 19:00 CET",
+   "to_local": "2026-12-16 07:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "USD",
+    "rank": 1,
+    "strength_pct": 0.302,
+    "intraday_peak": 0.302,
+    "intraday_trough": -0.007,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "Brent/USD",
+     "sigma": -1.22
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 2,
+    "strength_pct": 0.115,
+    "intraday_peak": 0.143,
+    "intraday_trough": -0.059,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.06%, recovered 86%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "USD/JPY",
+     "sigma": -0.68
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.011,
+    "intraday_peak": 0.044,
+    "intraday_trough": -0.036,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.006%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "USD/CAD",
+     "sigma": 0.35
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 4,
+    "strength_pct": -0.041,
+    "intraday_peak": 0.012,
+    "intraday_trough": -0.101,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "EUR/GBP",
+     "sigma": 0.37
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 5,
+    "strength_pct": -0.051,
+    "intraday_peak": 0.022,
+    "intraday_trough": -0.066,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "EUR/GBP",
+     "sigma": 0.37
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 6,
+    "strength_pct": -0.101,
+    "intraday_peak": 0.042,
+    "intraday_trough": -0.101,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "CHF",
+    "rank": 7,
+    "strength_pct": -0.104,
+    "intraday_peak": 0.065,
+    "intraday_trough": -0.146,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.06%, gave back 80%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Gov Macklem Speaks",
+     "instrument": "CHF/JPY",
+     "sigma": -0.39
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 8,
+    "strength_pct": -0.132,
+    "intraday_peak": 0.058,
+    "intraday_trough": -0.177,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.06%, gave back 81%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": -0.343,
+    "from_EUR": -0.041,
+    "from_USD": -0.302,
+    "base_share": 0.12
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": -0.354,
+    "from_GBP": -0.051,
+    "from_USD": -0.302,
+    "base_share": 0.15
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": -0.434,
+    "from_AUD": -0.132,
+    "from_USD": -0.302,
+    "base_share": 0.3
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": -0.403,
+    "from_NZD": -0.101,
+    "from_USD": -0.302,
+    "base_share": 0.25
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.187,
+    "from_USD": 0.302,
+    "from_JPY": -0.115,
+    "base_share": 0.72
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": 0.406,
+    "from_USD": 0.302,
+    "from_CHF": 0.104,
+    "base_share": 0.74
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.291,
+    "from_USD": 0.302,
+    "from_CAD": -0.011,
+    "base_share": 0.96
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": 0.011,
+    "from_EUR": -0.041,
+    "from_GBP": 0.051,
+    "base_share": 0.44
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": -0.156,
+    "from_EUR": -0.041,
+    "from_JPY": -0.115,
+    "base_share": 0.26
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": 0.063,
+    "from_EUR": -0.041,
+    "from_CHF": 0.104,
+    "base_share": 0.28
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": 0.091,
+    "from_EUR": -0.041,
+    "from_AUD": 0.132,
+    "base_share": 0.24
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.052,
+    "from_EUR": -0.041,
+    "from_CAD": -0.011,
+    "base_share": 0.79
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": 0.06,
+    "from_EUR": -0.041,
+    "from_NZD": 0.101,
+    "base_share": 0.29
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": -0.167,
+    "from_GBP": -0.051,
+    "from_JPY": -0.115,
+    "base_share": 0.31
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": 0.052,
+    "from_GBP": -0.051,
+    "from_CHF": 0.104,
+    "base_share": 0.33
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": 0.08,
+    "from_GBP": -0.051,
+    "from_AUD": 0.132,
+    "base_share": 0.28
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": -0.062,
+    "from_GBP": -0.051,
+    "from_CAD": -0.011,
+    "base_share": 0.82
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": 0.049,
+    "from_GBP": -0.051,
+    "from_NZD": 0.101,
+    "base_share": 0.34
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": -0.247,
+    "from_AUD": -0.132,
+    "from_JPY": -0.115,
+    "base_share": 0.53
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": -0.028,
+    "from_AUD": -0.132,
+    "from_CHF": 0.104,
+    "base_share": 0.56
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": -0.143,
+    "from_AUD": -0.132,
+    "from_CAD": -0.011,
+    "base_share": 0.92
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": -0.031,
+    "from_AUD": -0.132,
+    "from_NZD": 0.101,
+    "base_share": 0.57
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": -0.216,
+    "from_NZD": -0.101,
+    "from_JPY": -0.115,
+    "base_share": 0.47
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.003,
+    "from_NZD": -0.101,
+    "from_CHF": 0.104,
+    "base_share": 0.49
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": -0.112,
+    "from_NZD": -0.101,
+    "from_CAD": -0.011,
+    "base_share": 0.9
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": -0.104,
+    "from_CAD": 0.011,
+    "from_JPY": -0.115,
+    "base_share": 0.09
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": 0.115,
+    "from_CAD": 0.011,
+    "from_CHF": 0.104,
+    "base_share": 0.1
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": -0.219,
+    "from_CHF": -0.104,
+    "from_JPY": -0.115,
+    "base_share": 0.47
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.346
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": 0.132
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.013
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.046
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.059
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.115
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.118
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.151
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.07394,
+    "chg_pips": -36.9,
+    "chg_pct": -0.342,
+    "range_pips": 40.4,
+    "close_in_range": 0.04,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.28133,
+    "chg_pips": -45.4,
+    "chg_pct": -0.353,
+    "range_pips": 49.9,
+    "close_in_range": 0.0,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.64141,
+    "chg_pips": -27.9,
+    "chg_pct": -0.433,
+    "range_pips": 34.5,
+    "close_in_range": 0.01,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.5345,
+    "chg_pips": -21.5,
+    "chg_pct": -0.401,
+    "range_pips": 24.2,
+    "close_in_range": 0.02,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 161.989,
+    "chg_pips": 30.3,
+    "chg_pct": 0.187,
+    "range_pips": 37.1,
+    "close_in_range": 0.87,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.87019,
+    "chg_pips": 35.2,
+    "chg_pct": 0.406,
+    "range_pips": 45.9,
+    "close_in_range": 0.8,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.44468,
+    "chg_pips": 42.1,
+    "chg_pct": 0.292,
+    "range_pips": 47.1,
+    "close_in_range": 0.99,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.93453,
+    "chg_pips": 6.0,
+    "chg_pct": 0.064,
+    "range_pips": 31.2,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 186.142,
+    "chg_pips": -40.8,
+    "chg_pct": -0.219,
+    "range_pips": 73.4,
+    "close_in_range": 0.34,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.19992,
+    "chg_pips": -3.8,
+    "chg_pct": -0.032,
+    "range_pips": 36.7,
+    "close_in_range": 0.45,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.83811,
+    "chg_pips": 0.9,
+    "chg_pct": 0.011,
+    "range_pips": 12.7,
+    "close_in_range": 0.72,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.55814,
+    "chg_pips": -1.6,
+    "chg_pct": -0.029,
+    "range_pips": 25.3,
+    "close_in_range": 0.38,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.4651,
+    "chg_pips": 0.1,
+    "chg_pct": 0.002,
+    "range_pips": 20.0,
+    "close_in_range": 0.38,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.55879,
+    "chg_pips": 431.9,
+    "chg_pct": 0.411,
+    "range_pips": 463.5,
+    "close_in_range": 0.98,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 10.11571,
+    "chg_pips": 388.4,
+    "chg_pct": 0.385,
+    "range_pips": 437.3,
+    "close_in_range": 0.99,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.66287,
+    "chg_pips": 484.5,
+    "chg_pct": 0.275,
+    "range_pips": 885.5,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.91441,
+    "chg_pips": 548.6,
+    "chg_pct": 0.276,
+    "range_pips": 932.8,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 105.675,
+    "chg_pips": 35.0,
+    "chg_pct": 0.332,
+    "range_pips": 37.7,
+    "close_in_range": 0.96,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 23.62715,
+    "chg_pips": 21.3,
+    "chg_pct": 0.91,
+    "range_pips": 150.0,
+    "close_in_range": 0.48,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -37.4,
+    "ret_pct": -0.347,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 5.5,
+    "ret_pct": 0.034,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Putin tells aides he'll take all of Ukraine's Donbas by J…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "01:30",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -13.3,
+    "ret_pct": -0.082,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Flash Manufacturing PMI moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "02:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 29.5,
+    "ret_pct": 0.182,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Tertiary Industry Activity m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -49.2,
+    "ret_pct": -0.383,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 9.8,
+    "ret_pct": 0.113,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Putin tells aides he'll take all of Ukraine's Donbas by J…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "21:45",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -11.5,
+    "ret_pct": -0.133,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item TIC Long-Term Purchases, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 34.8,
+    "ret_pct": 0.402,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Machinery Orders in October, 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "down",
+    "pips": -23.5,
+    "ret_pct": -0.365,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "01:00",
+    "to": "01:45",
+    "dir": "up",
+    "pips": 11.1,
+    "ret_pct": 0.173,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "01:45",
+    "to": "03:15",
+    "dir": "down",
+    "pips": -13.8,
+    "ret_pct": -0.215,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "03:15",
+    "to": "05:00",
+    "dir": "up",
+    "pips": 11.9,
+    "ret_pct": 0.185,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "05:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -17.1,
+    "ret_pct": -0.266,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 45.2,
+    "ret_pct": 0.314,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Gov Macklem Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "21:15",
+    "dir": "up",
+    "pips": 0.7,
+    "ret_pct": 0.013,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (+1.1 in 15 min, 157% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": 1.1,
+      "share_of_leg": 1.57
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "21:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -23.5,
+    "ret_pct": -0.438,
+    "minutes": 570,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "20:15",
+    "dir": "up",
+    "pips": 4.0,
+    "ret_pct": 0.043,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Putin tells aides he'll take all of Ukraine's Donbas by J…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "20:15",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -21.3,
+    "ret_pct": -0.228,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Gov Macklem Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 20.4,
+    "ret_pct": 0.219,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Says He Wants A Deal To End The Ukraine War, Stress…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "04:30",
+    "dir": "down",
+    "pips": -58.7,
+    "ret_pct": -0.315,
+    "minutes": 570,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Putin tells aides he'll take all of Ukraine's Donbas by J…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "04:30",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 12.5,
+    "ret_pct": 0.067,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "down",
+    "pips": -23.4,
+    "ret_pct": -0.195,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (-4.5 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": -4.5,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "01:00",
+    "to": "01:45",
+    "dir": "up",
+    "pips": 26.6,
+    "ret_pct": 0.222,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "01:45",
+    "to": "02:30",
+    "dir": "down",
+    "pips": -17.4,
+    "ret_pct": -0.145,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "02:30",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 24.9,
+    "ret_pct": 0.208,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -18.2,
+    "ret_pct": -0.151,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "21:15",
+    "dir": "up",
+    "pips": 5.3,
+    "ret_pct": 0.063,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Williams: Undiscovered Country, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "21:15",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -9.8,
+    "ret_pct": -0.117,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoC's Macklem: Inflation has been too high moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "02:15",
+    "dir": "up",
+    "pips": 9.3,
+    "ret_pct": 0.111,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Says He Wants A Deal To End The Ukraine War, Stress…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "02:15",
+    "to": "04:00",
+    "dir": "down",
+    "pips": -6.1,
+    "ret_pct": -0.073,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "04:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 4.2,
+    "ret_pct": 0.05,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "down",
+    "pips": -14.4,
+    "ret_pct": -0.258,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Putin tells aides he'll take all of Ukraine's Donbas by J…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "01:00",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 21.4,
+    "ret_pct": 0.384,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -13.0,
+    "ret_pct": -0.232,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "down",
+    "pips": -2.0,
+    "ret_pct": -0.043,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Williams: Undiscovered Country, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:45",
+    "to": "21:15",
+    "dir": "up",
+    "pips": 4.9,
+    "ret_pct": 0.105,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Macklem: Financial stability in the age of AI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "21:15",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -10.8,
+    "ret_pct": -0.232,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoC's Macklem: Inflation has been too high moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "04:30",
+    "dir": "up",
+    "pips": 11.0,
+    "ret_pct": 0.237,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Machinery Orders in October, 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "04:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -4.7,
+    "ret_pct": -0.101,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 222.8,
+    "ret_pct": 0.212,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "21:45",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -179.0,
+    "ret_pct": -0.17,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item TIC Long-Term Purchases, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 406.3,
+    "ret_pct": 0.386,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Machinery Orders in October, 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "22:45",
+    "dir": "up",
+    "pips": 169.2,
+    "ret_pct": 0.168,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "22:45",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -193.3,
+    "ret_pct": -0.192,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item AU PMI: Output declines at sharpest pace since mid-2020, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:30",
+    "to": "03:15",
+    "dir": "up",
+    "pips": 373.9,
+    "ret_pct": 0.371,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Machinery Orders in October, 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "03:15",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -139.2,
+    "ret_pct": -0.138,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "05:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 189.8,
+    "ret_pct": 0.188,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Tertiary Industry Activity (ITA) for Oct…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 354.2,
+    "ret_pct": 0.201,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "21:45",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -382.0,
+    "ret_pct": -0.217,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item TIC Long-Term Purchases, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:00",
+    "to": "03:15",
+    "dir": "up",
+    "pips": 841.6,
+    "ret_pct": 0.478,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Says He Wants A Deal To End The Ukraine War, Stress…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "03:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -146.4,
+    "ret_pct": -0.083,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 529.4,
+    "ret_pct": 0.266,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (+83.0 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": 83.0,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "21:45",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -534.3,
+    "ret_pct": -0.268,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item TIC Long-Term Purchases, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "23:15",
+    "to": "02:30",
+    "dir": "up",
+    "pips": 688.8,
+    "ret_pct": 0.347,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Says He Wants A Deal To End The Ukraine War, Stress… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "02:30",
+    "to": "06:00",
+    "dir": "down",
+    "pips": -452.1,
+    "ret_pct": -0.227,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "06:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 224.7,
+    "ret_pct": 0.113,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "21:30",
+    "dir": "down",
+    "pips": -27.9,
+    "ret_pct": -0.302,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Gov Macklem Speaks pushed it along (-12.7 in 15 min, 46% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Gov Macklem Speaks",
+      "ccy": "CAD",
+      "pips": -12.7,
+      "share_of_leg": 0.46
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "21:30",
+    "to": "23:00",
+    "dir": "up",
+    "pips": 54.8,
+    "ret_pct": 0.594,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item TIC Long-Term Purchases, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "23:00",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -41.5,
+    "ret_pct": -0.447,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Says He Wants A Deal To End The Ukraine War, Stress…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "02:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 49.2,
+    "ret_pct": 0.533,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -517.4,
+    "ret_pct": -1.39,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Williams Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "03:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 127.8,
+    "ret_pct": 0.348,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Xi and Trump Discuss China-US Relations and Matters of Mu…, too weak to own the move.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "20:20",
+    "ccy": "CAD",
+    "impact": "Medium",
+    "event": "BOC Gov Macklem Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.006%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.006,
+    "top_movers": [
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.104,
+      "pips": -9.6,
+      "unit": "pips ($0.01)",
+      "sigma": -1.22
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.007,
+      "pips": -1.2,
+      "unit": "pips",
+      "sigma": -0.68
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.008,
+      "pips": -1.4,
+      "unit": "pips",
+      "sigma": -0.39
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.008,
+      "pips": 8.9,
+      "unit": "pips",
+      "sigma": 0.38
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.004,
+      "pips": 0.3,
+      "unit": "pips",
+      "sigma": 0.37
+     },
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.006,
+      "pips": 0.8,
+      "unit": "pips",
+      "sigma": 0.35
+     }
+    ]
+   }
+  ],
+  "headline_count": 18,
+  "top_headlines": [
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "Putin tells aides he'll take all of Ukraine's Donbas by June"
+   },
+   {
+    "time": "19:15",
+    "impact": "low",
+    "title": "Williams: Undiscovered Country"
+   },
+   {
+    "time": "19:30",
+    "impact": "low",
+    "title": "USTR Greer: On the right trajectory with China"
+   },
+   {
+    "time": "19:45",
+    "impact": "low",
+    "title": "Chinese President Xi: We Should Strengthen The Monitoring Of Energy Markets And Keep Energy Markets Stable"
+   },
+   {
+    "time": "19:45",
+    "impact": "low",
+    "title": "Fed's Williams: This Is Not The Time For Forward Guidance On Rates, Policy Will Need To Respond To Data"
+   },
+   {
+    "time": "20:15",
+    "impact": "low",
+    "title": "Macklem: Financial stability in the age of AI"
+   },
+   {
+    "time": "21:00",
+    "impact": "low",
+    "title": "Fed's Williams: Data that drove Fed to hike last week was crystal clear"
+   },
+   {
+    "time": "21:15",
+    "impact": "low",
+    "title": "BoC's Macklem: Inflation has been too high"
+   },
+   {
+    "time": "22:00",
+    "impact": "low",
+    "title": "Treasury International Capital Data for October"
+   },
+   {
+    "time": "22:30",
+    "impact": "low",
+    "title": "API: Crude: -1.432M, Cushing: -695k, Gasoline: +495k, Distillates +255k"
+   },
+   {
+    "time": "22:45",
+    "impact": "low",
+    "title": "NZ Balance of payments and international investment position: September 2026 quarter"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "AU PMI: Output declines at sharpest pace since mid-2020"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "CPI y/y",
+    "forecast": "3.7%",
+    "previous": "3.6%"
+   },
+   {
+    "time": "09:15",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "French Flash Manufacturing PMI",
+    "forecast": "47.9",
+    "previous": "47.9"
+   },
+   {
+    "time": "09:15",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "French Flash Services PMI",
+    "forecast": "48.1",
+    "previous": "46.6"
+   },
+   {
+    "time": "09:30",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "German Flash Manufacturing PMI",
+    "forecast": "54.8",
+    "previous": "55.0"
+   },
+   {
+    "time": "09:30",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "German Flash Services PMI",
+    "forecast": "54.6",
+    "previous": "54.0"
+   },
+   {
+    "time": "10:30",
+    "ccy": "GBP",
+    "impact": "Medium",
+    "event": "Flash Manufacturing PMI",
+    "forecast": "52.9",
+    "previous": "52.7"
+   },
+   {
+    "time": "10:30",
+    "ccy": "GBP",
+    "impact": "Medium",
+    "event": "Flash Services PMI",
+    "forecast": "53.0",
+    "previous": "52.0"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Core Retail Sales m/m",
+    "forecast": "-0.1%",
+    "previous": "0.6%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Retail Sales m/m",
+    "forecast": "0.0%",
+    "previous": "0.2%"
+   }
+  ]
+ },
+ "analysis": null
+}

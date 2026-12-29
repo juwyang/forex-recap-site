@@ -1,0 +1,2718 @@
+{
+ "meta": {
+  "date": "2026-12-09",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-12-08T18:00:00+00:00",
+  "end_utc": "2026-12-09T18:00:00+00:00",
+  "start_local": "2026-12-08T19:00:00+01:00",
+  "end_local": "2026-12-09T19:00:00+01:00",
+  "fwd_start_utc": "2026-12-09T18:00:00+00:00",
+  "fwd_end_utc": "2026-12-10T18:00:00+00:00",
+  "generated_utc": "2026-12-22T18:23:21.989445+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 75
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-12-08 19:00 CET",
+   "to_local": "2026-12-09 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "AUD",
+    "rank": 1,
+    "strength_pct": 0.304,
+    "intraday_peak": 0.366,
+    "intraday_trough": 0.022,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Official Cash Rate +2 more",
+     "instrument": "AUD/NZD",
+     "sigma": -10.77
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 2,
+    "strength_pct": 0.303,
+    "intraday_peak": 0.423,
+    "intraday_trough": -0.007,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "Official Cash Rate +2 more",
+      "impact": "High",
+      "actual": "3.00%",
+      "forecast": "3.00%",
+      "polarity": "inline",
+      "note": "printed in line; NZD still went stronger by 0.297%"
+     },
+     {
+      "title": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "NZD weaker by 0.173%, but no forecast to score the surprise against"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "Official Cash Rate +2 more",
+     "instrument": "AUD/NZD",
+     "sigma": -10.77
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 3,
+    "strength_pct": 0.177,
+    "intraday_peak": 0.194,
+    "intraday_trough": -0.017,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "EUR/GBP",
+     "sigma": 1.52
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 4,
+    "strength_pct": 0.076,
+    "intraday_peak": 0.076,
+    "intraday_trough": -0.093,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Official Cash Rate +2 more",
+     "instrument": "NZD/CHF",
+     "sigma": 10.59
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 5,
+    "strength_pct": -0.035,
+    "intraday_peak": 0.02,
+    "intraday_trough": -0.128,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.13%, recovered 63%",
+    "own_releases": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved -0.003%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "EUR/GBP",
+     "sigma": 1.52
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 6,
+    "strength_pct": -0.061,
+    "intraday_peak": 0.043,
+    "intraday_trough": -0.176,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Overnight Rate +1 more",
+     "instrument": "USD/CAD",
+     "sigma": 12.59
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 7,
+    "strength_pct": -0.352,
+    "intraday_peak": 0.035,
+    "intraday_trough": -0.465,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "BOC Press Conference",
+     "instrument": "USD/JPY",
+     "sigma": -1.95
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 8,
+    "strength_pct": -0.412,
+    "intraday_peak": 0.017,
+    "intraday_trough": -0.412,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "Overnight Rate +1 more",
+      "impact": "High",
+      "actual": "2.75%",
+      "forecast": "2.75%",
+      "polarity": "inline",
+      "note": "printed in line; CAD still went weaker by 0.408%"
+     },
+     {
+      "title": "BOC Press Conference",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved -0.023%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "Overnight Rate +1 more",
+     "instrument": "USD/CAD",
+     "sigma": 12.59
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": 0.026,
+    "from_EUR": -0.035,
+    "from_USD": 0.061,
+    "base_share": 0.36
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": 0.238,
+    "from_GBP": 0.177,
+    "from_USD": 0.061,
+    "base_share": 0.74
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": 0.365,
+    "from_AUD": 0.304,
+    "from_USD": 0.061,
+    "base_share": 0.83
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": 0.364,
+    "from_NZD": 0.303,
+    "from_USD": 0.061,
+    "base_share": 0.83
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.291,
+    "from_USD": -0.061,
+    "from_JPY": 0.352,
+    "base_share": 0.15
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": -0.137,
+    "from_USD": -0.061,
+    "from_CHF": -0.076,
+    "base_share": 0.45
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.351,
+    "from_USD": -0.061,
+    "from_CAD": 0.412,
+    "base_share": 0.13
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": -0.211,
+    "from_EUR": -0.035,
+    "from_GBP": -0.177,
+    "base_share": 0.16
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": 0.317,
+    "from_EUR": -0.035,
+    "from_JPY": 0.352,
+    "base_share": 0.09
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": -0.111,
+    "from_EUR": -0.035,
+    "from_CHF": -0.076,
+    "base_share": 0.31
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": -0.339,
+    "from_EUR": -0.035,
+    "from_AUD": -0.304,
+    "base_share": 0.1
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": 0.378,
+    "from_EUR": -0.035,
+    "from_CAD": 0.412,
+    "base_share": 0.08
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": -0.338,
+    "from_EUR": -0.035,
+    "from_NZD": -0.303,
+    "base_share": 0.1
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": 0.529,
+    "from_GBP": 0.177,
+    "from_JPY": 0.352,
+    "base_share": 0.33
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": 0.101,
+    "from_GBP": 0.177,
+    "from_CHF": -0.076,
+    "base_share": 0.7
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": -0.127,
+    "from_GBP": 0.177,
+    "from_AUD": -0.304,
+    "base_share": 0.37
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": 0.589,
+    "from_GBP": 0.177,
+    "from_CAD": 0.412,
+    "base_share": 0.3
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": -0.126,
+    "from_GBP": 0.177,
+    "from_NZD": -0.303,
+    "base_share": 0.37
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": 0.656,
+    "from_AUD": 0.304,
+    "from_JPY": 0.352,
+    "base_share": 0.46
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.228,
+    "from_AUD": 0.304,
+    "from_CHF": -0.076,
+    "base_share": 0.8
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": 0.716,
+    "from_AUD": 0.304,
+    "from_CAD": 0.412,
+    "base_share": 0.42
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": 0.001,
+    "from_AUD": 0.304,
+    "from_NZD": -0.303,
+    "base_share": 0.5
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": 0.655,
+    "from_NZD": 0.303,
+    "from_JPY": 0.352,
+    "base_share": 0.46
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.227,
+    "from_NZD": 0.303,
+    "from_CHF": -0.076,
+    "base_share": 0.8
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": 0.715,
+    "from_NZD": 0.303,
+    "from_CAD": 0.412,
+    "base_share": 0.42
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": -0.06,
+    "from_CAD": -0.412,
+    "from_JPY": 0.352,
+    "base_share": 0.54
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": -0.488,
+    "from_CAD": -0.412,
+    "from_CHF": -0.076,
+    "base_share": 0.84
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": 0.428,
+    "from_CHF": 0.076,
+    "from_JPY": 0.352,
+    "base_share": 0.18
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": 0.348
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.347
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.203
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.087
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.039
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": -0.069
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.401
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.47
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.08716,
+    "chg_pips": 2.8,
+    "chg_pct": 0.026,
+    "range_pips": 40.3,
+    "close_in_range": 0.5,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.30411,
+    "chg_pips": 31.0,
+    "chg_pct": 0.238,
+    "range_pips": 61.4,
+    "close_in_range": 0.65,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.65978,
+    "chg_pips": 24.1,
+    "chg_pct": 0.367,
+    "range_pips": 40.1,
+    "close_in_range": 0.65,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.54289,
+    "chg_pips": 19.7,
+    "chg_pct": 0.364,
+    "range_pips": 52.1,
+    "close_in_range": 0.64,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 161.192,
+    "chg_pips": 46.8,
+    "chg_pct": 0.291,
+    "range_pips": 65.4,
+    "close_in_range": 0.8,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.85436,
+    "chg_pips": -11.7,
+    "chg_pct": -0.137,
+    "range_pips": 30.7,
+    "close_in_range": 0.33,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.42988,
+    "chg_pips": 50.3,
+    "chg_pct": 0.353,
+    "range_pips": 91.1,
+    "close_in_range": 0.92,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.92884,
+    "chg_pips": -10.2,
+    "chg_pct": -0.11,
+    "range_pips": 23.3,
+    "close_in_range": 0.24,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 188.659,
+    "chg_pips": 80.4,
+    "chg_pct": 0.428,
+    "range_pips": 119.7,
+    "close_in_range": 0.85,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.2152,
+    "chg_pips": -0.1,
+    "chg_pct": -0.001,
+    "range_pips": 93.7,
+    "close_in_range": 0.59,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.83363,
+    "chg_pips": -17.6,
+    "chg_pct": -0.211,
+    "range_pips": 23.4,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56367,
+    "chg_pips": 12.9,
+    "chg_pct": 0.229,
+    "range_pips": 22.7,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.4638,
+    "chg_pips": 10.4,
+    "chg_pct": 0.225,
+    "range_pips": 39.8,
+    "close_in_range": 0.45,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.34166,
+    "chg_pips": -34.0,
+    "chg_pct": -0.033,
+    "range_pips": 470.3,
+    "close_in_range": 0.56,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.83602,
+    "chg_pips": -300.8,
+    "chg_pct": -0.305,
+    "range_pips": 651.9,
+    "close_in_range": 0.34,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.36782,
+    "chg_pips": -595.6,
+    "chg_pct": -0.342,
+    "range_pips": 1230.9,
+    "close_in_range": 0.19,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.7652,
+    "chg_pips": -1489.7,
+    "chg_pct": -0.748,
+    "range_pips": 1999.1,
+    "close_in_range": 0.14,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 104.355,
+    "chg_pips": 1.7,
+    "chg_pct": 0.016,
+    "range_pips": 94.8,
+    "close_in_range": 0.6,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 20.664,
+    "chg_pips": -42.4,
+    "chg_pct": -2.011,
+    "range_pips": 162.5,
+    "close_in_range": 0.37,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "07:45",
+    "dir": "down",
+    "pips": -12.9,
+    "ret_pct": -0.119,
+    "minutes": 765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoJ's Ueda: A 25 bps rate hike will increase the interest t… pushed it along (-4.6 in 15 min, 36% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": -4.6,
+      "share_of_leg": 0.36
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "07:45",
+    "to": "11:15",
+    "dir": "up",
+    "pips": 16.8,
+    "ret_pct": 0.155,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Trade Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "11:15",
+    "to": "12:15",
+    "dir": "down",
+    "pips": -9.6,
+    "ret_pct": -0.088,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "12:15",
+    "to": "14:30",
+    "dir": "up",
+    "pips": 25.2,
+    "ret_pct": 0.232,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "14:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -14.8,
+    "ret_pct": -0.136,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC: Monetary Policy Decision Press Conference Opening Stat… pushed it along (-3.3 in 15 min, 22% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": -3.3,
+      "share_of_leg": 0.22
+     },
+     {
+      "title": "Overnight Rate +1 more",
+      "ccy": "CAD",
+      "pips": -3.3,
+      "share_of_leg": 0.22
+     },
+     {
+      "title": "BOC Press Conference",
+      "ccy": "CAD",
+      "pips": -2.5,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "08:00",
+    "dir": "up",
+    "pips": 57.9,
+    "ret_pct": 0.36,
+    "minutes": 780,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "08:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -12.6,
+    "ret_pct": -0.078,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Bank of Canada raises the policy rate by 25 basis points to… pushed it along (-5.0 in 15 min, 40% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2 3/4 %",
+      "ccy": null,
+      "pips": -5.0,
+      "share_of_leg": 0.4
+     },
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": -5.0,
+      "share_of_leg": 0.4
+     },
+     {
+      "title": "Overnight Rate +1 more",
+      "ccy": "CAD",
+      "pips": -5.0,
+      "share_of_leg": 0.4
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "04:00",
+    "dir": "up",
+    "pips": 13.1,
+    "ret_pct": 0.101,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "04:00",
+    "to": "07:30",
+    "dir": "down",
+    "pips": -18.2,
+    "ret_pct": -0.14,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoJ's Ueda: A 25 bps rate hike will increase the interest…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "07:30",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 55.2,
+    "ret_pct": 0.425,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -17.3,
+    "ret_pct": -0.132,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 6.7,
+    "ret_pct": 0.078,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "01:30",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -12.5,
+    "ret_pct": -0.146,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but NZ Monetary Policy Statement - December 2026 pushed it along (-3.1 in 15 min, 25% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": -3.1,
+      "share_of_leg": 0.25
+     },
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": -3.1,
+      "share_of_leg": 0.25
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "03:45",
+    "to": "08:15",
+    "dir": "up",
+    "pips": 13.7,
+    "ret_pct": 0.16,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoJ's Ueda: A 25 bps rate hike will increase the interest…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "08:15",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -19.6,
+    "ret_pct": -0.229,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Coast Guard Says North Korean Missile Likely Alread…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "10:15",
+    "to": "12:00",
+    "dir": "up",
+    "pips": 16.7,
+    "ret_pct": 0.195,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "12:00",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -24.3,
+    "ret_pct": -0.284,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item EU proposes emergency 'kill switch cutoff to counter Chin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 7.1,
+    "ret_pct": 0.083,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 22.1,
+    "ret_pct": 0.336,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "02:45",
+    "to": "07:45",
+    "dir": "down",
+    "pips": -18.6,
+    "ret_pct": -0.282,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBNZ's Silk: Higher OCR path is a forecast, not a guarantee pushed it along (-3.2 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+      "ccy": null,
+      "pips": -3.2,
+      "share_of_leg": 0.17
+     },
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": -2.8,
+      "share_of_leg": 0.15
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "07:45",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 12.5,
+    "ret_pct": 0.19,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "09:45",
+    "to": "12:15",
+    "dir": "down",
+    "pips": -10.9,
+    "ret_pct": -0.165,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "12:15",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 29.3,
+    "ret_pct": 0.445,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -11.7,
+    "ret_pct": -0.177,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "12:00",
+    "dir": "up",
+    "pips": 17.6,
+    "ret_pct": 0.124,
+    "minutes": 1020,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoJ's Ueda: A 25 bps rate hike will increase the interest t… pushed it along (+3.3 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": 3.3,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "12:00",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -38.7,
+    "ret_pct": -0.271,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 73.5,
+    "ret_pct": 0.517,
+    "minutes": 195,
+    "cause": "Overnight Rate +1 more",
+    "cause_ccy": "CAD",
+    "confidence": "high",
+    "note": "CAD Overnight Rate +1 more (actual 2.75% vs forecast 2.75%) -- +59.2 in the first 15 min, 81% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2 3/4 %",
+      "ccy": null,
+      "pips": 59.2,
+      "share_of_leg": 0.81
+     },
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": 59.2,
+      "share_of_leg": 0.81
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 37.4,
+    "ret_pct": 0.691,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Official Cash Rate +2 more pushed it along (+16.9 in 15 min, 45% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": 16.9,
+      "share_of_leg": 0.45
+     },
+     {
+      "title": "NZ: OCR increased by 25 basis points to 3%",
+      "ccy": null,
+      "pips": 16.9,
+      "share_of_leg": 0.45
+     },
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": 16.9,
+      "share_of_leg": 0.45
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "02:45",
+    "to": "12:00",
+    "dir": "down",
+    "pips": -31.1,
+    "ret_pct": -0.571,
+    "minutes": 555,
+    "cause": "RBNZ Press Conference",
+    "cause_ccy": "NZD",
+    "confidence": "high",
+    "note": "NZD RBNZ Press Conference -- -10.0 in the first 15 min, 32% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+      "ccy": null,
+      "pips": -10.0,
+      "share_of_leg": 0.32
+     },
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": -5.5,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "12:00",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 25.8,
+    "ret_pct": 0.476,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -12.1,
+    "ret_pct": -0.222,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -7.5,
+    "ret_pct": -0.081,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:00",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 10.8,
+    "ret_pct": 0.116,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBNZ Governor Breman will not attend the Monetary Policy … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "01:00",
+    "to": "07:30",
+    "dir": "down",
+    "pips": -12.6,
+    "ret_pct": -0.135,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but NZ Monetary Policy Statement - December 2026 pushed it along (-2.9 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": -2.9,
+      "share_of_leg": 0.23
+     },
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": -2.9,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "07:30",
+    "to": "08:15",
+    "dir": "up",
+    "pips": 10.1,
+    "ret_pct": 0.109,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item German Trade Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "08:15",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -14.9,
+    "ret_pct": -0.16,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-3.3 in 15 min, 22% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -3.3,
+      "share_of_leg": 0.22
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "10:15",
+    "to": "14:15",
+    "dir": "up",
+    "pips": 20.3,
+    "ret_pct": 0.219,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "14:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -15.3,
+    "ret_pct": -0.164,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bank of Canada raises the policy rate by 25 basis points …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -21.4,
+    "ret_pct": -0.114,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 100.9,
+    "ret_pct": 0.538,
+    "minutes": 1170,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBNZ Governor Breman will not attend the Monetary Policy …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "down",
+    "pips": -43.1,
+    "ret_pct": -0.355,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Official Cash Rate +2 more pushed it along (-31.8 in 15 min, 74% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": -31.8,
+      "share_of_leg": 0.74
+     },
+     {
+      "title": "NZ: OCR increased by 25 basis points to 3%",
+      "ccy": null,
+      "pips": -31.8,
+      "share_of_leg": 0.74
+     },
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": -31.8,
+      "share_of_leg": 0.74
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "02:45",
+    "to": "04:30",
+    "dir": "up",
+    "pips": 43.1,
+    "ret_pct": 0.356,
+    "minutes": 105,
+    "cause": "RBNZ Press Conference",
+    "cause_ccy": "NZD",
+    "confidence": "high",
+    "note": "NZD RBNZ Press Conference -- +17.1 in the first 15 min, 40% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+      "ccy": null,
+      "pips": 17.1,
+      "share_of_leg": 0.4
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "04:30",
+    "to": "05:15",
+    "dir": "down",
+    "pips": -21.5,
+    "ret_pct": -0.177,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "05:15",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 29.7,
+    "ret_pct": 0.245,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoJ's Ueda: A 25 bps rate hike will increase the interest…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "09:45",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -28.9,
+    "ret_pct": -0.238,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "13:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 17.7,
+    "ret_pct": 0.146,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoC's Macklem: There are reasons to be optimistic a US-Ca…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -15.5,
+    "ret_pct": -0.186,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:00",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 8.5,
+    "ret_pct": 0.102,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "11:00",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -12.3,
+    "ret_pct": -0.147,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MPC Member Breeden Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2.0,
+    "ret_pct": 0.024,
+    "minutes": 195,
+    "cause": "Bank of Canada raises the policy rate by 25 basis points to 2 3/4 %",
+    "cause_ccy": null,
+    "confidence": "medium",
+    "note": "Bank of Canada raises the policy rate by 25 basis points to 2 3/4 % -- +1.4 in the first 15 min, 70% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": 1.4,
+      "share_of_leg": 0.7
+     },
+     {
+      "title": "Overnight Rate +1 more",
+      "ccy": "CAD",
+      "pips": 1.4,
+      "share_of_leg": 0.7
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 6.4,
+    "ret_pct": 0.114,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "22:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -8.1,
+    "ret_pct": -0.144,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API: Crude: +2.231M, Cushing: -0.42M, Gasoline: +5.146M, …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:45",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 19.5,
+    "ret_pct": 0.347,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ: OCR increased by 25 basis points to 3%, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "02:45",
+    "to": "07:30",
+    "dir": "down",
+    "pips": -14.4,
+    "ret_pct": -0.255,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBNZ Press Conference pushed it along (-2.2 in 15 min, 15% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ Press Conference",
+      "ccy": "NZD",
+      "pips": -2.2,
+      "share_of_leg": 0.15
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "07:30",
+    "to": "08:15",
+    "dir": "up",
+    "pips": 8.2,
+    "ret_pct": 0.146,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "08:15",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -10.8,
+    "ret_pct": -0.192,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Coast Guard Says North Korean Missile Likely Alread…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 10.6,
+    "ret_pct": 0.188,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC's Macklem: There are reasons to be optimistic a US-Cana… pushed it along (+2.1 in 15 min, 20% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
+      "ccy": null,
+      "pips": 2.1,
+      "share_of_leg": 0.2
+     },
+     {
+      "title": "BOC Press Conference",
+      "ccy": "CAD",
+      "pips": 2.1,
+      "share_of_leg": 0.2
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 31.6,
+    "ret_pct": 0.683,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Official Cash Rate +2 more pushed it along (+12.8 in 15 min, 41% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": 12.8,
+      "share_of_leg": 0.41
+     },
+     {
+      "title": "NZ: OCR increased by 25 basis points to 3%",
+      "ccy": null,
+      "pips": 12.8,
+      "share_of_leg": 0.41
+     },
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": 12.8,
+      "share_of_leg": 0.41
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "02:45",
+    "to": "11:15",
+    "dir": "down",
+    "pips": -27.5,
+    "ret_pct": -0.59,
+    "minutes": 510,
+    "cause": "RBNZ Press Conference",
+    "cause_ccy": "NZD",
+    "confidence": "high",
+    "note": "NZD RBNZ Press Conference -- -8.3 in the first 15 min, 30% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+      "ccy": null,
+      "pips": -8.3,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "11:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 6.8,
+    "ret_pct": 0.147,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC: Monetary Policy Decision Press Conference Opening Stat… pushed it along (+1.2 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": 1.2,
+      "share_of_leg": 0.18
+     },
+     {
+      "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
+      "ccy": null,
+      "pips": 1.3,
+      "share_of_leg": 0.19
+     },
+     {
+      "title": "Overnight Rate +1 more",
+      "ccy": "CAD",
+      "pips": 1.2,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -101.6,
+    "ret_pct": -0.098,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:30",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 181.7,
+    "ret_pct": 0.176,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBNZ Governor Breman will not attend the Monetary Policy … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "01:30",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -173.8,
+    "ret_pct": -0.168,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ: OCR increased by 25 basis points to 3%, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "03:45",
+    "to": "07:45",
+    "dir": "up",
+    "pips": 200.1,
+    "ret_pct": 0.194,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoJ's Ueda: A 25 bps rate hike will increase the interest…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "07:45",
+    "to": "11:15",
+    "dir": "down",
+    "pips": -197.7,
+    "ret_pct": -0.191,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-67.3 in 15 min, 34% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -67.3,
+      "share_of_leg": 0.34
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "11:15",
+    "to": "12:00",
+    "dir": "up",
+    "pips": 133.9,
+    "ret_pct": 0.129,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "12:00",
+    "to": "16:30",
+    "dir": "down",
+    "pips": -357.9,
+    "ret_pct": -0.346,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bank of Canada raises the policy rate by 25 basis points …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "16:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 232.7,
+    "ret_pct": 0.226,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -215.6,
+    "ret_pct": -0.219,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "07:45",
+    "dir": "up",
+    "pips": 317.2,
+    "ret_pct": 0.322,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoJ's Ueda: A 25 bps rate hike will increase the interest t… pushed it along (+99.3 in 15 min, 31% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": 99.3,
+      "share_of_leg": 0.31
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "07:45",
+    "to": "11:00",
+    "dir": "down",
+    "pips": -307.4,
+    "ret_pct": -0.311,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-159.1 in 15 min, 52% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -159.1,
+      "share_of_leg": 0.52
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "11:00",
+    "to": "12:00",
+    "dir": "up",
+    "pips": 226.3,
+    "ret_pct": 0.23,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MPC Member Breeden Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "12:00",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -532.5,
+    "ret_pct": -0.54,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 211.7,
+    "ret_pct": 0.216,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC's Macklem: There are reasons to be optimistic a US-Cana… pushed it along (+53.1 in 15 min, 25% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
+      "ccy": null,
+      "pips": 53.1,
+      "share_of_leg": 0.25
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "21:30",
+    "dir": "down",
+    "pips": -313.0,
+    "ret_pct": -0.18,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 10-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "21:30",
+    "to": "07:45",
+    "dir": "up",
+    "pips": 585.4,
+    "ret_pct": 0.336,
+    "minutes": 615,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoJ's Ueda: A 25 bps rate hike will increase the interest t… pushed it along (+143.0 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+      "ccy": null,
+      "pips": 143.0,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "07:45",
+    "to": "09:30",
+    "dir": "down",
+    "pips": -363.2,
+    "ret_pct": -0.208,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "09:30",
+    "to": "11:30",
+    "dir": "up",
+    "pips": 384.8,
+    "ret_pct": 0.221,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "11:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -916.2,
+    "ret_pct": -0.525,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOC Press Conference, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "14:15",
+    "dir": "down",
+    "pips": -1347.5,
+    "ret_pct": -0.677,
+    "minutes": 1155,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item NZ: OCR increased by 25 basis points to 3%, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "14:15",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 558.3,
+    "ret_pct": 0.282,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item EU proposes emergency 'kill switch cutoff to counter Chin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -714.4,
+    "ret_pct": -0.36,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC: Monetary Policy Decision Press Conference Opening Stat… pushed it along (-193.7 in 15 min, 27% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC: Monetary Policy Decision Press Conference Opening Statement",
+      "ccy": null,
+      "pips": -193.7,
+      "share_of_leg": 0.27
+     },
+     {
+      "title": "Overnight Rate +1 more",
+      "ccy": "CAD",
+      "pips": -193.7,
+      "share_of_leg": 0.27
+     },
+     {
+      "title": "BOC Press Conference",
+      "ccy": "CAD",
+      "pips": -220.8,
+      "share_of_leg": 0.31
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 71.8,
+    "ret_pct": 0.716,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBNZ Press Conference pushed it along (+12.9 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBNZ Press Conference",
+      "ccy": "NZD",
+      "pips": 12.9,
+      "share_of_leg": 0.18
+     },
+     {
+      "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+      "ccy": null,
+      "pips": 12.9,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "05:45",
+    "to": "07:30",
+    "dir": "down",
+    "pips": -59.5,
+    "ret_pct": -0.589,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Prelim Machine Tool Orders y/y, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "07:30",
+    "to": "08:30",
+    "dir": "up",
+    "pips": 80.2,
+    "ret_pct": 0.799,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "08:30",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -85.2,
+    "ret_pct": -0.842,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-13.9 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -13.9,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "11:45",
+    "to": "15:30",
+    "dir": "up",
+    "pips": 100.7,
+    "ret_pct": 1.003,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran Allows Office Closures To Conserve Energy: Fars, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -139.9,
+    "ret_pct": -1.38,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOC Press Conference pushed it along (-61.8 in 15 min, 44% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOC Press Conference",
+      "ccy": "CAD",
+      "pips": -61.8,
+      "share_of_leg": 0.44
+     },
+     {
+      "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
+      "ccy": null,
+      "pips": -61.8,
+      "share_of_leg": 0.44
+     }
+    ]
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "03:30",
+    "dir": "down",
+    "pips": -344.7,
+    "ret_pct": -0.914,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but NZ: OCR increased by 25 basis points to 3% pushed it along (-89.2 in 15 min, 26% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "NZ: OCR increased by 25 basis points to 3%",
+      "ccy": null,
+      "pips": -89.2,
+      "share_of_leg": 0.26
+     },
+     {
+      "title": "NZ Monetary Policy Statement - December 2026",
+      "ccy": null,
+      "pips": -89.2,
+      "share_of_leg": 0.26
+     },
+     {
+      "title": "Official Cash Rate +2 more",
+      "ccy": "NZD",
+      "pips": -89.2,
+      "share_of_leg": 0.26
+     }
+    ]
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "03:30",
+    "to": "05:30",
+    "dir": "up",
+    "pips": 453.3,
+    "ret_pct": 1.213,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "05:30",
+    "to": "07:45",
+    "dir": "down",
+    "pips": -295.6,
+    "ret_pct": -0.782,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoJ's Ueda: A 25 bps rate hike will increase the interest… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "07:45",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 549.7,
+    "ret_pct": 1.465,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Hopeful the EU will refrain from more restrictions…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -277.8,
+    "ret_pct": -0.73,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoC's Macklem: There are reasons to be optimistic a US-Cana… pushed it along (-58.5 in 15 min, 21% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
+      "ccy": null,
+      "pips": -58.5,
+      "share_of_leg": 0.21
+     }
+    ]
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "15:45",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Overnight Rate +1 more",
+    "actual": "2.75%",
+    "forecast": "2.75%",
+    "previous": "2.50%",
+    "polarity": "inline",
+    "polarity_note": "printed in line; CAD still went weaker by 0.408%",
+    "own_ccy_impulse_pct": -0.408,
+    "top_movers": [
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.338,
+      "pips": 48.1,
+      "unit": "pips",
+      "sigma": 12.59
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.147,
+      "pips": -291.4,
+      "unit": "pips",
+      "sigma": -4.59
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.092,
+      "pips": 90.6,
+      "unit": "pips",
+      "sigma": 2.87
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": 0.228,
+      "pips": 86.2,
+      "unit": "pips ($0.10)",
+      "sigma": 2.61
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.189,
+      "pips": -19.2,
+      "unit": "pips ($0.01)",
+      "sigma": -2.05
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.031,
+      "pips": -5.8,
+      "unit": "pips",
+      "sigma": -1.78
+     }
+    ]
+   },
+   {
+    "time": "02:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "Official Cash Rate +2 more",
+    "actual": "3.00%",
+    "forecast": "3.00%",
+    "previous": "2.75%",
+    "polarity": "inline",
+    "polarity_note": "printed in line; NZD still went stronger by 0.297%",
+    "own_ccy_impulse_pct": 0.297,
+    "top_movers": [
+     {
+      "instrument": "AUD/NZD",
+      "pct": -0.333,
+      "pips": -40.4,
+      "unit": "pips",
+      "sigma": -10.77
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.403,
+      "pips": 18.7,
+      "unit": "pips",
+      "sigma": 10.59
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": 0.389,
+      "pips": 21.1,
+      "unit": "pips",
+      "sigma": 9.87
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.071,
+      "pips": 4.0,
+      "unit": "pips",
+      "sigma": 2.78
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.053,
+      "pips": 3.5,
+      "unit": "pips",
+      "sigma": 2.28
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.054,
+      "pips": -108.1,
+      "unit": "pips",
+      "sigma": -1.7
+     }
+    ]
+   },
+   {
+    "time": "03:00",
+    "ccy": "NZD",
+    "impact": "High",
+    "event": "RBNZ Press Conference",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "NZD weaker by 0.173%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": -0.173,
+    "top_movers": [
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.114,
+      "pips": -6.2,
+      "unit": "pips",
+      "sigma": -2.89
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.086,
+      "pips": 10.4,
+      "unit": "pips",
+      "sigma": 2.78
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": -0.105,
+      "pips": -4.9,
+      "unit": "pips",
+      "sigma": -2.76
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.155,
+      "pips": 15.6,
+      "unit": "pips ($0.01)",
+      "sigma": 1.68
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": 0.132,
+      "pips": 49.5,
+      "unit": "pips ($0.10)",
+      "sigma": 1.51
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.032,
+      "pips": -2.1,
+      "unit": "pips",
+      "sigma": -1.36
+     }
+    ]
+   },
+   {
+    "time": "16:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "BOC Press Conference",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.023%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.023,
+    "top_movers": [
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.311,
+      "pips": -31.5,
+      "unit": "pips ($0.01)",
+      "sigma": -3.38
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.027,
+      "pips": -4.4,
+      "unit": "pips",
+      "sigma": -1.95
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.028,
+      "pips": -5.3,
+      "unit": "pips",
+      "sigma": -1.62
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.031,
+      "pips": -60.4,
+      "unit": "pips",
+      "sigma": -0.95
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.021,
+      "pips": -1.4,
+      "unit": "pips",
+      "sigma": -0.91
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": -0.016,
+      "pips": -16.6,
+      "unit": "pips",
+      "sigma": -0.8
+     }
+    ]
+   },
+   {
+    "time": "10:10",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.003%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.003,
+    "top_movers": [
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.086,
+      "pips": 150.6,
+      "unit": "pips",
+      "sigma": 3.12
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.162,
+      "pips": 16.3,
+      "unit": "pips ($0.01)",
+      "sigma": 1.76
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.016,
+      "pips": 1.3,
+      "unit": "pips",
+      "sigma": 1.52
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": 0.123,
+      "pips": 46.6,
+      "unit": "pips ($0.10)",
+      "sigma": 1.41
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": 0.021,
+      "pips": 3.9,
+      "unit": "pips",
+      "sigma": 1.19
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.016,
+      "pips": -2.1,
+      "unit": "pips",
+      "sigma": -0.98
+     }
+    ]
+   }
+  ],
+  "headline_count": 25,
+  "top_headlines": [
+   {
+    "time": "02:00",
+    "impact": "high",
+    "title": "NZ: OCR increased by 25 basis points to 3%"
+   },
+   {
+    "time": "02:00",
+    "impact": "high",
+    "title": "NZ Monetary Policy Statement - December 2026"
+   },
+   {
+    "time": "07:15",
+    "impact": "high",
+    "title": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank"
+   },
+   {
+    "time": "15:45",
+    "impact": "high",
+    "title": "Bank of Canada raises the policy rate by 25 basis points to 2 3/4 %"
+   },
+   {
+    "time": "15:45",
+    "impact": "high",
+    "title": "BoC: Monetary Policy Decision Press Conference Opening Statement"
+   },
+   {
+    "time": "23:30",
+    "impact": "medium",
+    "title": "RBNZ Governor Breman will not attend the Monetary Policy Statement media conference, she is unwell"
+   },
+   {
+    "time": "03:00",
+    "impact": "medium",
+    "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee"
+   },
+   {
+    "time": "16:30",
+    "impact": "medium",
+    "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved"
+   },
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "US Treasury Auction Results"
+   },
+   {
+    "time": "22:30",
+    "impact": "low",
+    "title": "API: Crude: +2.231M, Cushing: -0.42M, Gasoline: +5.146M, Distillate: +5.046M"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan Money Stock (Preliminary Figures for November 2026)"
+   },
+   {
+    "time": "01:15",
+    "impact": "low",
+    "title": "Trump to Fed: These numbers are not sustainable, the US should pay the lowest interest rate of any country in the world"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "20:00",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Federal Funds Rate",
+    "forecast": "4.25%",
+    "previous": "4.00%"
+   },
+   {
+    "time": "20:00",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "FOMC Economic Projections",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "20:00",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "FOMC Statement",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "20:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "FOMC Press Conference",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "09:30",
+    "ccy": "CHF",
+    "impact": "High",
+    "event": "SNB Monetary Policy Assessment",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "09:30",
+    "ccy": "CHF",
+    "impact": "High",
+    "event": "SNB Policy Rate",
+    "forecast": "0.00%",
+    "previous": "0.00%"
+   },
+   {
+    "time": "10:00",
+    "ccy": "CHF",
+    "impact": "High",
+    "event": "SNB Press Conference",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Core CPI m/m",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Core CPI y/y",
+    "forecast": "2.9%",
+    "previous": "2.6%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "CPI m/m",
+    "forecast": "-0.1%",
+    "previous": "0.4%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "CPI y/y",
+    "forecast": "3.7%",
+    "previous": "3.7%"
+   }
+  ]
+ },
+ "analysis": null
+}

@@ -1,0 +1,1662 @@
+{
+ "meta": {
+  "date": "2026-09-11",
+  "edition": "morning",
+  "edition_title": "Overnight Recap",
+  "window_label": "overnight",
+  "sessions": "NY afternoon -> Asia",
+  "weekend_bridged": false,
+  "hours": 12.0,
+  "start_utc": "2026-09-10T17:00:00+00:00",
+  "end_utc": "2026-09-11T05:00:00+00:00",
+  "start_local": "2026-09-10T19:00:00+02:00",
+  "end_local": "2026-09-11T07:00:00+02:00",
+  "fwd_start_utc": "2026-09-11T05:00:00+00:00",
+  "fwd_end_utc": "2026-09-11T17:00:00+00:00",
+  "generated_utc": "2026-09-11T09:35:34.040557+00:00",
+  "partial": false,
+  "coverage_min": 720,
+  "instruments_loaded": 36,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 36,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 55
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "morning",
+   "covers": "overnight",
+   "sessions": "NY afternoon -> Asia",
+   "from_local": "2026-09-10 19:00 CEST",
+   "to_local": "2026-09-11 07:00 CEST"
+  },
+  "currency_strength_pct": [
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.475
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.05
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.0
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.039
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.096
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.119
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.125
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.144
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.16046,
+    "chg_pips": -14.8,
+    "chg_pct": -0.127,
+    "range_pips": 23.3,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.35027,
+    "chg_pips": -20.7,
+    "chg_pct": -0.153,
+    "range_pips": 34.8,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.71607,
+    "chg_pips": -5.7,
+    "chg_pct": -0.08,
+    "range_pips": 17.8,
+    "close_in_range": 0.58,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.58264,
+    "chg_pips": 21.6,
+    "chg_pct": 0.372,
+    "range_pips": 35.9,
+    "close_in_range": 0.92,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 154.344,
+    "chg_pips": 7.0,
+    "chg_pct": 0.045,
+    "range_pips": 40.6,
+    "close_in_range": 0.33,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.81339,
+    "chg_pips": 12.1,
+    "chg_pct": 0.149,
+    "range_pips": 21.4,
+    "close_in_range": 0.63,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.38401,
+    "chg_pips": 22.5,
+    "chg_pct": 0.163,
+    "range_pips": 33.0,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.94389,
+    "chg_pips": 1.8,
+    "chg_pct": 0.019,
+    "range_pips": 13.8,
+    "close_in_range": 0.46,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 189.741,
+    "chg_pips": -20.1,
+    "chg_pct": -0.106,
+    "range_pips": 50.1,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.22893,
+    "chg_pips": -55.3,
+    "chg_pct": -0.448,
+    "range_pips": 75.2,
+    "close_in_range": 0.16,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.8594,
+    "chg_pips": 2.1,
+    "chg_pct": 0.024,
+    "range_pips": 10.7,
+    "close_in_range": 0.76,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.58244,
+    "chg_pips": 4.1,
+    "chg_pct": 0.07,
+    "range_pips": 11.2,
+    "close_in_range": 0.87,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.4739,
+    "chg_pips": 24.5,
+    "chg_pct": 0.52,
+    "range_pips": 32.9,
+    "close_in_range": 0.95,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 9.68913,
+    "chg_pips": 163.9,
+    "chg_pct": 0.169,
+    "range_pips": 445.4,
+    "close_in_range": 0.59,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.28305,
+    "chg_pips": 83.0,
+    "chg_pct": 0.089,
+    "range_pips": 396.6,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 16.18787,
+    "chg_pips": -13.3,
+    "chg_pct": -0.008,
+    "range_pips": 651.5,
+    "close_in_range": 0.47,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 16.98263,
+    "chg_pips": 154.5,
+    "chg_pct": 0.091,
+    "range_pips": 387.0,
+    "close_in_range": 0.49,
+    "unit": "pips"
+   },
+   {
+    "instrument": "Brent/USD",
+    "close": 109.244,
+    "chg_pips": 73.2,
+    "chg_pct": 0.675,
+    "range_pips": 252.5,
+    "close_in_range": 0.31,
+    "unit": "pips ($0.01)"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 98.826,
+    "chg_pips": 13.2,
+    "chg_pct": 0.134,
+    "range_pips": 21.7,
+    "close_in_range": 0.76,
+    "unit": "points"
+   },
+   {
+    "instrument": "SPX/USD",
+    "close": 7607.0,
+    "chg_pips": 0.6,
+    "chg_pct": 0.008,
+    "range_pips": 25.0,
+    "close_in_range": 0.8,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 18.923,
+    "chg_pips": 117.1,
+    "chg_pct": 6.598,
+    "range_pips": 138.0,
+    "close_in_range": 0.9,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "down",
+    "pips": -15.0,
+    "ret_pct": -0.129,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 30-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "22:15",
+    "to": "03:00",
+    "dir": "up",
+    "pips": 9.8,
+    "ret_pct": 0.084,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "03:00",
+    "to": "05:15",
+    "dir": "down",
+    "pips": -15.0,
+    "ret_pct": -0.129,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 3.4,
+    "ret_pct": 0.029,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "00:00",
+    "dir": "up",
+    "pips": 25.0,
+    "ret_pct": 0.162,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "00:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -14.7,
+    "ret_pct": -0.095,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "00:45",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 18.6,
+    "ret_pct": 0.12,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "01:30",
+    "to": "03:30",
+    "dir": "down",
+    "pips": -25.7,
+    "ret_pct": -0.166,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BSI Manufacturing Index +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "03:30",
+    "to": "04:30",
+    "dir": "up",
+    "pips": 19.6,
+    "ret_pct": 0.127,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "04:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -15.9,
+    "ret_pct": -0.103,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -24.9,
+    "ret_pct": -0.184,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "23:45",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 12.1,
+    "ret_pct": 0.09,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "02:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -12.8,
+    "ret_pct": -0.095,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 13.0,
+    "ret_pct": 0.16,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 30-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "22:15",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -7.5,
+    "ret_pct": -0.092,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:00",
+    "to": "01:15",
+    "dir": "up",
+    "pips": 6.0,
+    "ret_pct": 0.074,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "01:15",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -6.9,
+    "ret_pct": -0.085,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Business Outlook Survey (July-September 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "03:00",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 15.1,
+    "ret_pct": 0.186,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -7.3,
+    "ret_pct": -0.09,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -12.6,
+    "ret_pct": -0.176,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "23:45",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 10.6,
+    "ret_pct": 0.148,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "02:45",
+    "to": "05:15",
+    "dir": "down",
+    "pips": -13.0,
+    "ret_pct": -0.181,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 8.4,
+    "ret_pct": 0.117,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 24.6,
+    "ret_pct": 0.178,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 30-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "22:15",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -14.7,
+    "ret_pct": -0.106,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "23:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 15.8,
+    "ret_pct": 0.114,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -13.1,
+    "ret_pct": -0.226,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 30-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "23:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 33.0,
+    "ret_pct": 0.57,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "up",
+    "pips": 5.0,
+    "ret_pct": 0.053,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "20:00",
+    "to": "21:45",
+    "dir": "down",
+    "pips": -5.1,
+    "ret_pct": -0.054,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "21:45",
+    "to": "22:30",
+    "dir": "up",
+    "pips": 3.8,
+    "ret_pct": 0.04,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury: Operation Economic Outcast Strikes Iran's Gl… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "22:30",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.8,
+    "ret_pct": -0.072,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:15",
+    "to": "04:30",
+    "dir": "up",
+    "pips": 10.0,
+    "ret_pct": 0.106,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "04:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -6.1,
+    "ret_pct": -0.065,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -17.1,
+    "ret_pct": -0.09,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:15",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 30.9,
+    "ret_pct": 0.163,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "02:45",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -43.3,
+    "ret_pct": -0.228,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "05:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 8.6,
+    "ret_pct": 0.045,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "up",
+    "pips": 8.9,
+    "ret_pct": 0.072,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "20:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -62.7,
+    "ret_pct": -0.508,
+    "minutes": 645,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 5.1,
+    "ret_pct": 0.059,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "20:30",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.8,
+    "ret_pct": -0.079,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury: Operation Economic Outcast Strikes Iran's Gl…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:15",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 7.7,
+    "ret_pct": 0.09,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -2.1,
+    "ret_pct": -0.024,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "21:30",
+    "dir": "down",
+    "pips": -2.7,
+    "ret_pct": -0.046,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "21:30",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 3.1,
+    "ret_pct": 0.053,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury: Operation Economic Outcast Strikes Iran's Gl…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "22:15",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -6.2,
+    "ret_pct": -0.107,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:45",
+    "to": "02:45",
+    "dir": "up",
+    "pips": 8.3,
+    "ret_pct": 0.143,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "02:45",
+    "to": "06:00",
+    "dir": "down",
+    "pips": -3.3,
+    "ret_pct": -0.057,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "06:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 4.4,
+    "ret_pct": 0.076,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -7.2,
+    "ret_pct": -0.153,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 30.7,
+    "ret_pct": 0.652,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 233.2,
+    "ret_pct": 0.241,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "22:15",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -219.3,
+    "ret_pct": -0.226,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:00",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 383.2,
+    "ret_pct": 0.396,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -169.8,
+    "ret_pct": -0.175,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "21:00",
+    "dir": "up",
+    "pips": 114.3,
+    "ret_pct": 0.123,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "21:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -200.6,
+    "ret_pct": -0.216,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury: Operation Economic Outcast Strikes Iran's Gl… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:30",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 291.7,
+    "ret_pct": 0.315,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -67.7,
+    "ret_pct": -0.073,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "up",
+    "pips": 267.3,
+    "ret_pct": 0.165,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "20:00",
+    "to": "20:45",
+    "dir": "down",
+    "pips": -165.6,
+    "ret_pct": -0.102,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "20:45",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 179.5,
+    "ret_pct": 0.111,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury: Operation Economic Outcast Strikes Iran's Gl… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "22:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -448.2,
+    "ret_pct": -0.276,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:30",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 313.7,
+    "ret_pct": 0.194,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "01:00",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -227.4,
+    "ret_pct": -0.14,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Maybe I don't go full into Iran because of election, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "03:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 349.5,
+    "ret_pct": 0.216,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "05:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -277.4,
+    "ret_pct": -0.171,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 320.6,
+    "ret_pct": 0.189,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Treasury Auction Results, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "22:15",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -276.4,
+    "ret_pct": -0.163,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "23:15",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 247.5,
+    "ret_pct": 0.146,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Business Outlook Survey (July-September 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -141.7,
+    "ret_pct": -0.083,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "20:00",
+    "dir": "up",
+    "pips": 114.6,
+    "ret_pct": 1.053,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item 30-y Bond Auction, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "20:00",
+    "to": "20:45",
+    "dir": "down",
+    "pips": -108.6,
+    "ret_pct": -0.988,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "20:45",
+    "to": "01:45",
+    "dir": "up",
+    "pips": 209.6,
+    "ret_pct": 1.925,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Manufacturing Snapshot, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "01:45",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -176.4,
+    "ret_pct": -1.59,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BSI Manufacturing Index +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "03:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 110.6,
+    "ret_pct": 1.013,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan FinMin Katayama: Stance unchanged since US-Japan co…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "05:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -108.0,
+    "ret_pct": -0.979,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [],
+  "headline_count": 7,
+  "top_headlines": [
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "US Treasury Auction Results"
+   },
+   {
+    "time": "21:45",
+    "impact": "low",
+    "title": "US Treasury: Operation Economic Outcast Strikes Iran's Global Terrorist Proxy Network"
+   },
+   {
+    "time": "00:30",
+    "impact": "low",
+    "title": "BusinessNZ Manufacturing Snapshot"
+   },
+   {
+    "time": "01:15",
+    "impact": "low",
+    "title": "Trump: Maybe I don't go full into Iran because of election"
+   },
+   {
+    "time": "01:45",
+    "impact": "low",
+    "title": "Japan Business Outlook Survey (July-September 2026)"
+   },
+   {
+    "time": "01:45",
+    "impact": "low",
+    "title": "Japan: Monthly Report on the Corporate Goods Price Index (Preliminary Figures for August 2026)"
+   },
+   {
+    "time": "04:00",
+    "impact": "low",
+    "title": "Japan FinMin Katayama: Stance unchanged since US-Japan coordination"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "GDP m/m",
+    "forecast": "0.0%",
+    "previous": "0.3%"
+   },
+   {
+    "time": "11:15",
+    "ccy": "CHF",
+    "impact": "Medium",
+    "event": "SNB Chairman Schlegel Speaks",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Core CPI m/m",
+    "forecast": "0.2%",
+    "previous": "0.2%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Core CPI y/y",
+    "forecast": "2.4%",
+    "previous": "2.5%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "CPI m/m",
+    "forecast": "0.4%",
+    "previous": "0.1%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "CPI y/y",
+    "forecast": "3.4%",
+    "previous": "3.4%"
+   },
+   {
+    "time": "16:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "forecast": null,
+    "previous": null
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Consumer Sentiment",
+    "forecast": "51.0",
+    "previous": "51.0"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Inflation Expectations",
+    "forecast": null,
+    "previous": "4.3%"
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "Overnight Kiwi outperformance drove G10: NZD +0.475% vs majors and NZD/USD +21.6 pips to 0.58264, closing near its range high (0.92). The dollar was only mildly bid—DXY +0.134%—while EUR/USD -14.8 pips and GBP/USD -20.7 pips lagged. No low-impact headline owned any leg; leg notes repeatedly flag catalysts as 'too weak to own the move,' leaving flow and technicals in charge. Brent +0.675% and VIX +6.598% with SPX flat keep risk caution in play.",
+  "themes": [
+   {
+    "theme": "Kiwi outperformance",
+    "evidence": "NZD mean +0.475% vs majors; NZD/USD +21.6 pips, close 0.92 of range; AUD/NZD -55.3 pips, close 0.16 of range.",
+    "currencies": [
+     "NZD",
+     "AUD",
+     "USD"
+    ]
+   },
+   {
+    "theme": "Mild dollar bid / defensive risk tone",
+    "evidence": "DXY +0.134%; VIX +6.598% with SPX flat (+0.008%); USD/CHF +12.1 pips and USD/CAD +22.5 pips.",
+    "currencies": [
+     "USD",
+     "CHF",
+     "CAD"
+    ]
+   },
+   {
+    "theme": "Catalyst-less overnight tape",
+    "evidence": "EUR/USD, USD/JPY and GBP/USD legs show no clear cause; nearest items repeatedly described as too weak to own the move.",
+    "currencies": [
+     "EUR",
+     "USD",
+     "JPY",
+     "GBP"
+    ]
+   }
+  ],
+  "leg_notes": {
+   "EUR/USD": "EUR/USD chopped lower in two down legs of -15.0 pips each, interrupted by only shallow +9.8 and +3.4 up legs, closing -14.8 pips with no individual catalyst owning the move."
+  },
+  "polarity_reads": [],
+  "scenarios": [
+   {
+    "name": "USD supported on firm CPI / hawkish risk",
+    "probability": 0.35,
+    "thesis": "A warm US CPI block (headline m/m 0.4%, core y/y 2.4% or higher) keeps DXY's +0.134% bid alive and extends defensive USD/CHF and USD/CAD, while EUR/USD remains offered.",
+    "triggers": [
+     "14:30 CPI m/m >= 0.4%",
+     "Core CPI y/y >= 2.4%",
+     "UoM inflation expectations >= 4.3%"
+    ],
+    "invalidation": "Core CPI y/y below 2.4% and headline m/m below 0.4%.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 23.3,
+      "rationale": "using the measured overnight range of 23.3 pips as the expected path on USD strength"
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "down",
+      "magnitude_pips": 34.8,
+      "rationale": "GBP/USD overnight range was 34.8 pips and close is low (0.21), leaving room for a downside extension"
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 40.6,
+      "rationale": "USD/JPY range 40.6 pips with close mid-low (0.33) leaves room for a yield-driven bounce"
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 35.9,
+      "rationale": "NZD/USD overnight range 35.9 pips; a USD bid can retrace the Kiwi's 21.6-pip gain"
+     }
+    ]
+   },
+   {
+    "name": "USD fades / risk recovery",
+    "probability": 0.3,
+    "thesis": "A soft CPI print (core y/y below 2.4%, m/m below 0.2%) plus stable/negative UoM inflation expectations deflates the DXY bid and lets Kiwi and cable recover.",
+    "triggers": [
+     "14:30 CPI m/m <= 0.1%",
+     "Core CPI y/y <= 2.3%",
+     "UoM inflation expectations <= 4.3%"
+    ],
+    "invalidation": "Core CPI y/y >= 2.4% or headline m/m >= 0.4%.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 23.3,
+      "rationale": "using measured overnight range 23.3 pips as the expected path on USD softness"
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 34.8,
+      "rationale": "cable's 34.8-pip overnight range provides the expected path if GDP avoids a negative surprise"
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 40.6,
+      "rationale": "USD/JPY overnight range 40.6 pips; lower US yields would push it back toward the lower half"
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "up",
+      "magnitude_pips": 35.9,
+      "rationale": "NZD/USD range 35.9 pips; a risk recovery extends the Kiwi's +21.6-pip overnight gain"
+     }
+    ]
+   },
+   {
+    "name": "Range/no catalyst chop",
+    "probability": 0.35,
+    "thesis": "Mixed/low-impact catalysts fail to resolve the overnight catalyst-less tape; pairs hold inside their measured ranges and flows dominate.",
+    "triggers": [
+     "GBP GDP in line at 0.0%",
+     "US CPI exactly at forecast 0.4% m/m / 2.4% y/y",
+     "No stronger headline from SNB or Lagarde"
+    ],
+    "invalidation": "A clear CPI or GDP surprise that breaks the overnight ranges.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "range",
+      "magnitude_pips": 23.3,
+      "rationale": "EUR/USD overnight range 23.3 pips; no catalyst to break it"
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "range",
+      "magnitude_pips": 34.8,
+      "rationale": "GBP/USD overnight range 34.8 pips; close low at 0.21 means two-way risk but stays inside"
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "range",
+      "magnitude_pips": 40.6,
+      "rationale": "USD/JPY range 40.6 pips; close mid at 0.33 supports consolidation"
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "range",
+      "magnitude_pips": 35.9,
+      "rationale": "NZD/USD range 35.9 pips; close high at 0.92 but no fresh catalyst"
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "US CPI surprise",
+    "why_it_matters": "Core CPI m/m forecast 0.2% (prev 0.2%), y/y forecast 2.4% (prev 2.5%); a hot print would extend DXY +0.134%, a cool print undermines the USD bid.",
+    "watch": "14:30 CPI m/m, Core CPI m/m, Core CPI y/y, UoM inflation expectations"
+   },
+   {
+    "risk": "GBP GDP miss",
+    "why_it_matters": "GBP/USD already -20.7 pips with close at 0.21 of range; GDP m/m forecast 0.0% vs previous 0.3% can trigger a downside break.",
+    "watch": "08:00 GBP GDP m/m"
+   },
+   {
+    "risk": "No-catalyst positioning / VIX up",
+    "why_it_matters": "Event reactions were empty and leg notes show no clear catalyst; VIX +6.598% with SPX flat signals hedged positioning that can amplify any headline.",
+    "watch": "VIX/USD 18.923 close near 0.90 of range; top headlines from Iran/Japan FinMin remain low-impact unless follow-through"
+   }
+  ],
+  "calendar_ahead_note": "The 08:00 GBP GDP m/m (forecast 0.0% vs previous 0.3%) and the 14:30 US CPI block (headline m/m 0.4%, core y/y 2.4%) are the main catalysts; 11:15 SNB Schlegel, 16:00 Lagarde and UoM inflation expectations can shift CHF, EUR and USD crosses.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 12757,
+   "completion_tokens": 8398,
+   "total_tokens": 21155,
+   "prompt_tokens_details": {
+    "cached_tokens": 12672
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6308
+   },
+   "prompt_cache_hit_tokens": 12672,
+   "prompt_cache_miss_tokens": 85
+  }
+ }
+}

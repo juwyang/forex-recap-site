@@ -1,0 +1,1534 @@
+{
+ "meta": {
+  "date": "2026-09-16",
+  "edition": "morning",
+  "edition_title": "Overnight Recap",
+  "window_label": "overnight",
+  "sessions": "NY afternoon -> Asia",
+  "weekend_bridged": false,
+  "hours": 12.0,
+  "start_utc": "2026-09-15T17:00:00+00:00",
+  "end_utc": "2026-09-16T05:00:00+00:00",
+  "start_local": "2026-09-15T19:00:00+02:00",
+  "end_local": "2026-09-16T07:00:00+02:00",
+  "fwd_start_utc": "2026-09-16T05:00:00+00:00",
+  "fwd_end_utc": "2026-09-16T17:00:00+00:00",
+  "generated_utc": "2026-09-16T09:52:24.250356+00:00",
+  "partial": false,
+  "coverage_min": 720,
+  "instruments_loaded": 36,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 36,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 42
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "morning",
+   "covers": "overnight",
+   "sessions": "NY afternoon -> Asia",
+   "from_local": "2026-09-15 19:00 CEST",
+   "to_local": "2026-09-16 07:00 CEST"
+  },
+  "currency_strength_pct": [
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.114
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.101
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.085
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.079
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": 0.036
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.057
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.091
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.265
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.15445,
+    "chg_pips": 1.7,
+    "chg_pct": 0.015,
+    "range_pips": 14.0,
+    "close_in_range": 0.9,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.34844,
+    "chg_pips": 3.2,
+    "chg_pct": 0.024,
+    "range_pips": 20.2,
+    "close_in_range": 0.94,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.71293,
+    "chg_pips": -3.0,
+    "chg_pct": -0.042,
+    "range_pips": 13.7,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.5744,
+    "chg_pips": -17.6,
+    "chg_pct": -0.305,
+    "range_pips": 26.1,
+    "close_in_range": 0.3,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 155.305,
+    "chg_pips": 23.8,
+    "chg_pct": 0.153,
+    "range_pips": 46.5,
+    "close_in_range": 0.61,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.8186,
+    "chg_pips": 0.5,
+    "chg_pct": 0.006,
+    "range_pips": 16.4,
+    "close_in_range": 0.37,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.39289,
+    "chg_pips": 17.4,
+    "chg_pct": 0.125,
+    "range_pips": 26.3,
+    "close_in_range": 0.7,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.94502,
+    "chg_pips": 1.8,
+    "chg_pct": 0.019,
+    "range_pips": 16.7,
+    "close_in_range": 0.8,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 189.711,
+    "chg_pips": 28.1,
+    "chg_pct": 0.148,
+    "range_pips": 50.6,
+    "close_in_range": 0.85,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.24108,
+    "chg_pips": 32.8,
+    "chg_pct": 0.265,
+    "range_pips": 57.2,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.85612,
+    "chg_pips": -0.8,
+    "chg_pct": -0.009,
+    "range_pips": 8.7,
+    "close_in_range": 0.39,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.58358,
+    "chg_pips": -2.2,
+    "chg_pct": -0.038,
+    "range_pips": 14.3,
+    "close_in_range": 0.62,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.47019,
+    "chg_pips": -14.2,
+    "chg_pct": -0.301,
+    "range_pips": 18.8,
+    "close_in_range": 0.2,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 9.77218,
+    "chg_pips": -50.7,
+    "chg_pct": -0.052,
+    "range_pips": 315.8,
+    "close_in_range": 0.6,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.33312,
+    "chg_pips": -50.4,
+    "chg_pct": -0.054,
+    "range_pips": 404.2,
+    "close_in_range": 0.48,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 16.23053,
+    "chg_pips": -147.1,
+    "chg_pct": -0.091,
+    "range_pips": 496.5,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 17.13123,
+    "chg_pips": -117.7,
+    "chg_pct": -0.069,
+    "range_pips": 410.0,
+    "close_in_range": 0.14,
+    "unit": "pips"
+   },
+   {
+    "instrument": "Brent/USD",
+    "close": 109.701,
+    "chg_pips": -89.3,
+    "chg_pct": -0.807,
+    "range_pips": 196.9,
+    "close_in_range": 0.25,
+    "unit": "pips ($0.01)"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 99.34,
+    "chg_pips": 3.6,
+    "chg_pct": 0.036,
+    "range_pips": 14.2,
+    "close_in_range": 0.32,
+    "unit": "points"
+   },
+   {
+    "instrument": "SPX/USD",
+    "close": 7599.0,
+    "chg_pips": 8.7,
+    "chg_pct": 0.115,
+    "range_pips": 30.5,
+    "close_in_range": 0.67,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 18.42849,
+    "chg_pips": -10.0,
+    "chg_pct": -0.539,
+    "range_pips": 24.3,
+    "close_in_range": 0.28,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.0,
+    "ret_pct": -0.052,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "23:15",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 8.2,
+    "ret_pct": 0.071,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "00:15",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -10.0,
+    "ret_pct": -0.087,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of payments and international investment position…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 12.0,
+    "ret_pct": 0.104,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 30.7,
+    "ret_pct": 0.198,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "01:30",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -19.1,
+    "ret_pct": -0.123,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Core Machinery Orders m/m +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "02:15",
+    "to": "03:15",
+    "dir": "up",
+    "pips": 23.6,
+    "ret_pct": 0.152,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "03:15",
+    "to": "04:45",
+    "dir": "down",
+    "pips": -19.8,
+    "ret_pct": -0.127,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "04:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 6.3,
+    "ret_pct": 0.041,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -9.7,
+    "ret_pct": -0.072,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "23:15",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 8.8,
+    "ret_pct": 0.065,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "00:15",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -11.5,
+    "ret_pct": -0.085,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of payments and international investment position…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 18.5,
+    "ret_pct": 0.137,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "up",
+    "pips": 3.1,
+    "ret_pct": 0.038,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:45",
+    "to": "20:45",
+    "dir": "down",
+    "pips": -5.9,
+    "ret_pct": -0.072,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "20:45",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 4.9,
+    "ret_pct": 0.06,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "22:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -8.5,
+    "ret_pct": -0.104,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:45",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 14.5,
+    "ret_pct": 0.177,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -10.0,
+    "ret_pct": -0.122,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "20:15",
+    "dir": "up",
+    "pips": 1.9,
+    "ret_pct": 0.027,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "20:15",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -8.0,
+    "ret_pct": -0.112,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "23:30",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 5.8,
+    "ret_pct": 0.081,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "00:15",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -8.0,
+    "ret_pct": -0.112,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of payments and international investment position…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "02:00",
+    "to": "03:00",
+    "dir": "up",
+    "pips": 5.6,
+    "ret_pct": 0.079,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "03:00",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -8.7,
+    "ret_pct": -0.122,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 9.0,
+    "ret_pct": 0.126,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "down",
+    "pips": -0.4,
+    "ret_pct": -0.003,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 16.8,
+    "ret_pct": 0.121,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.7,
+    "ret_pct": -0.116,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "23:15",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 7.7,
+    "ret_pct": 0.134,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "00:15",
+    "to": "03:45",
+    "dir": "down",
+    "pips": -21.6,
+    "ret_pct": -0.375,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Current Account, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "03:45",
+    "to": "04:45",
+    "dir": "up",
+    "pips": 9.4,
+    "ret_pct": 0.164,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "04:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -4.1,
+    "ret_pct": -0.071,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -10.5,
+    "ret_pct": -0.111,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:00",
+    "to": "05:15",
+    "dir": "up",
+    "pips": 14.6,
+    "ret_pct": 0.155,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "05:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -3.1,
+    "ret_pct": -0.033,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "21:15",
+    "dir": "up",
+    "pips": 7.3,
+    "ret_pct": 0.039,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "21:15",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -13.5,
+    "ret_pct": -0.071,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:45",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 33.2,
+    "ret_pct": 0.175,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "01:30",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -18.4,
+    "ret_pct": -0.097,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Core Machinery Orders m/m +1 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "02:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 22.6,
+    "ret_pct": 0.119,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -16.0,
+    "ret_pct": -0.129,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 44.9,
+    "ret_pct": 0.363,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Westpac Consumer Sentiment, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 3.0,
+    "ret_pct": 0.035,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "22:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -6.2,
+    "ret_pct": -0.072,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API: Crude: +7.14M, Cushing: -0.246M, Gasoline: +1.46M, D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 7.1,
+    "ret_pct": 0.083,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Westpac Consumer Sentiment, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "02:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -4.7,
+    "ret_pct": -0.055,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Core Machinery Orders m/m +1 more moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -10.1,
+    "ret_pct": -0.173,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API: Crude: +7.14M, Cushing: -0.246M, Gasoline: +1.46M, D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:30",
+    "to": "00:15",
+    "dir": "up",
+    "pips": 8.9,
+    "ret_pct": 0.153,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "00:15",
+    "to": "02:00",
+    "dir": "down",
+    "pips": -3.6,
+    "ret_pct": -0.062,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of payments and international investment position… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "02:00",
+    "to": "03:00",
+    "dir": "up",
+    "pips": 6.5,
+    "ret_pct": 0.111,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "03:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -5.2,
+    "ret_pct": -0.089,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -13.7,
+    "ret_pct": -0.291,
+    "minutes": 705,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Westpac Consumer Sentiment, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "20:15",
+    "dir": "down",
+    "pips": -43.0,
+    "ret_pct": -0.044,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "20:15",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 88.4,
+    "ret_pct": 0.09,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "22:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -218.0,
+    "ret_pct": -0.223,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:00",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 229.4,
+    "ret_pct": 0.235,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Westpac Consumer Sentiment, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -122.1,
+    "ret_pct": -0.125,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -239.5,
+    "ret_pct": -0.256,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US VP Vance Agrees That The War Will End After The Midter… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:00",
+    "to": "02:30",
+    "dir": "up",
+    "pips": 394.2,
+    "ret_pct": 0.423,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Westpac Consumer Sentiment, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "02:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -205.9,
+    "ret_pct": -0.22,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -101.0,
+    "ret_pct": -0.062,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:30",
+    "to": "01:30",
+    "dir": "up",
+    "pips": 280.2,
+    "ret_pct": 0.173,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "01:30",
+    "to": "03:00",
+    "dir": "down",
+    "pips": -135.0,
+    "ret_pct": -0.083,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Trade Balance Total (Seasonally Adjusted), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "03:00",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 142.1,
+    "ret_pct": 0.087,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -379.0,
+    "ret_pct": -0.233,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "19:45",
+    "dir": "up",
+    "pips": 159.4,
+    "ret_pct": 0.093,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:45",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -345.2,
+    "ret_pct": -0.201,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API: Crude: +7.14M, Cushing: -0.246M, Gasoline: +1.46M, D…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "23:45",
+    "to": "03:45",
+    "dir": "up",
+    "pips": 254.5,
+    "ret_pct": 0.149,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Several Explosions Heard On Iran's Qeshm Island - IRNA Ci…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "03:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -219.7,
+    "ret_pct": -0.128,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -133.4,
+    "ret_pct": -1.204,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item API Weekly Statistical Bulletin, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "02:15",
+    "to": "03:30",
+    "dir": "up",
+    "pips": 59.5,
+    "ret_pct": 0.543,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item MI Leading Index m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "03:30",
+    "to": "05:00",
+    "dir": "down",
+    "pips": -76.0,
+    "ret_pct": -0.69,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "05:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 36.5,
+    "ret_pct": 0.334,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [],
+  "headline_count": 6,
+  "top_headlines": [
+   {
+    "time": "21:45",
+    "impact": "low",
+    "title": "US VP Vance Agrees That The War Will End After The Midterms - NY Post"
+   },
+   {
+    "time": "22:45",
+    "impact": "low",
+    "title": "API: Crude: +7.14M, Cushing: -0.246M, Gasoline: +1.46M, Distillates: +1.61M"
+   },
+   {
+    "time": "00:00",
+    "impact": "low",
+    "title": "Several Explosions Heard On Iran's Qeshm Island - IRNA Citing Local Sources As Saying"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Balance of payments and international investment position: June 2026 quarter"
+   },
+   {
+    "time": "01:45",
+    "impact": "low",
+    "title": "Japan Trade Balance Total (Seasonally Adjusted)"
+   },
+   {
+    "time": "01:45",
+    "impact": "low",
+    "title": "Japan Machinery Orders in July, 2026"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "CPI y/y",
+    "forecast": "3.1%",
+    "previous": "2.9%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Core Retail Sales m/m",
+    "forecast": "0.6%",
+    "previous": "-0.3%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Retail Sales m/m",
+    "forecast": "0.8%",
+    "previous": "-0.6%"
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "Overnight tape was headline-light and range-bound: all six top headlines were low impact and no leg had a clear catalyst. GBP led majors (+0.114% vs majors) while NZD underperformed sharply (-0.265%), with NZD/USD down 17.6 pips and USD/JPY up 23.8 pips. Risk firmed slightly as SPX added 8.7 points and VIX fell 10.0 points. Most swings were narrow and technical/flow-driven into the 07:00 CEST cut.",
+  "themes": [
+   {
+    "theme": "GBP outperformance",
+    "evidence": "GBP mean vs majors +0.114%; GBP/USD +3.2 pips and closed at 94% of its 20.2-pip range.",
+    "currencies": [
+     "GBP",
+     "USD"
+    ]
+   },
+   {
+    "theme": "NZD underperformance",
+    "evidence": "NZD mean vs majors -0.265%; NZD/USD -17.6 pips and closed at 30% of its 26.1-pip range.",
+    "currencies": [
+     "NZD",
+     "USD"
+    ]
+   },
+   {
+    "theme": "No clear macro catalyst",
+    "evidence": "All six headlines were low impact; legs show confidence none and notes of 'too weak to own the move' or 'Nothing on the wire'.",
+    "currencies": [
+     "EUR",
+     "GBP",
+     "JPY",
+     "CHF",
+     "AUD",
+     "NZD",
+     "CAD",
+     "USD"
+    ]
+   }
+  ],
+  "leg_notes": {
+   "EUR/USD": "EUR/USD chopped within a 14.0-pip range: a 6.0-pip down leg, 8.2-pip up leg, 10.0-pip down leg, then a 12.0-pip up leg into the close, leaving it 1.7 pips higher with no clear catalyst."
+  },
+  "polarity_reads": [],
+  "scenarios": [
+   {
+    "name": "Range extension with GBP/NZD divergence",
+    "probability": 0.5,
+    "thesis": "Low-impact calendar keeps flows technical; GBP remains supported while NZD stays heavy near the lows.",
+    "triggers": [
+     "GBP/USD holds above its 20.2-pip range high",
+     "NZD/USD remains below its 26.1-pip range midpoint"
+    ],
+    "invalidation": "A strong US retail sales beat or a break of the NZD/USD range low",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "range",
+      "magnitude_pips": 14.0,
+      "rationale": "Overnight range was 14.0 pips with no catalyst to break it."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 18.5,
+      "rationale": "Largest overnight GBP/USD up leg was 18.5 pips from 03:45 to 06:45."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 4.1,
+      "rationale": "NZD/USD closed weak, with a 4.1-pip down leg from 04:45 to 06:45."
+     }
+    ]
+   },
+   {
+    "name": "USD strength after US data beat",
+    "probability": 0.3,
+    "thesis": "US retail sales and core retail sales at 14:30 could beat forecasts and lift USD against majors.",
+    "triggers": [
+     "US Retail Sales m/m >0.8%",
+     "US Core Retail Sales m/m >0.6%"
+    ],
+    "invalidation": "US retail sales miss or risk-off jump",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 10.0,
+      "rationale": "Overnight EUR/USD had a 10.0-pip down leg from 00:15 to 03:45."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "down",
+      "magnitude_pips": 11.5,
+      "rationale": "Overnight GBP/USD had an 11.5-pip down leg from 00:15 to 03:45."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 23.6,
+      "rationale": "Overnight USD/JPY had a 23.6-pip up leg from 02:15 to 03:15."
+     }
+    ]
+   },
+   {
+    "name": "JPY short squeeze / risk reversal",
+    "probability": 0.2,
+    "thesis": "Crowded JPY shorts could unwind quickly if risk assets fade or geopolitical headlines escalate.",
+    "triggers": [
+     "VIX jumps from 18.42849",
+     "Iran headlines intensify"
+    ],
+    "invalidation": "Calm risk tone and higher US yields",
+    "pair_paths": [
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 19.8,
+      "rationale": "Overnight USD/JPY had a 19.8-pip down leg from 03:15 to 04:45."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "down",
+      "magnitude_pips": 8.7,
+      "rationale": "Overnight AUD/USD had an 8.7-pip down leg from 03:00 to 03:45."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 21.6,
+      "rationale": "Overnight NZD/USD had a 21.6-pip down leg from 00:15 to 03:45."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "GBP CPI y/y surprise",
+    "why_it_matters": "GBP is already the strongest major (+0.114% vs majors); an above-forecast 3.1% print could add momentum.",
+    "watch": "08:00 GBP CPI y/y"
+   },
+   {
+    "risk": "US retail sales miss",
+    "why_it_matters": "A miss against 0.8% retail sales and 0.6% core could reverse the mild USD firmness seen overnight.",
+    "watch": "14:30 USD Retail Sales m/m and Core Retail Sales m/m"
+   },
+   {
+    "risk": "Thin liquidity headline gap",
+    "why_it_matters": "Overnight legs had no clear catalyst, so sharp gaps on Iran headlines can quickly reverse technical levels.",
+    "watch": "Headlines around Iran's Qeshm Island and US VP comments"
+   }
+  ],
+  "calendar_ahead_note": "GBP CPI y/y at 08:00 (forecast 3.1%, previous 2.9%) is the first high-impact item and can extend or fade GBP outperformance. Later US Retail Sales m/m (forecast 0.8%, previous -0.6%) and Core Retail Sales m/m (forecast 0.6%, previous -0.3%) at 14:30 reset USD direction.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 12065,
+   "completion_tokens": 6959,
+   "total_tokens": 19024,
+   "prompt_tokens_details": {
+    "cached_tokens": 12032
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 5292
+   },
+   "prompt_cache_hit_tokens": 12032,
+   "prompt_cache_miss_tokens": 33
+  }
+ }
+}

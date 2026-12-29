@@ -1,0 +1,1603 @@
+{
+ "meta": {
+  "date": "2026-09-14",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "since Friday's 19:00",
+  "sessions": "Friday close -> weekend -> Asia reopen",
+  "weekend_bridged": true,
+  "hours": 72.0,
+  "start_utc": "2026-09-11T17:00:00+00:00",
+  "end_utc": "2026-09-14T17:00:00+00:00",
+  "start_local": "2026-09-11T19:00:00+02:00",
+  "end_local": "2026-09-14T19:00:00+02:00",
+  "fwd_start_utc": "2026-09-14T17:00:00+00:00",
+  "fwd_end_utc": "2026-09-15T17:00:00+00:00",
+  "generated_utc": "2026-09-14T20:53:56.278945+00:00",
+  "partial": false,
+  "coverage_min": 4320,
+  "instruments_loaded": 36,
+  "instruments_failed": [],
+  "fx_coverage": 0.333,
+  "m5_loaded": 36,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 75
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "since Friday's 19:00",
+   "sessions": "Friday close -> weekend -> Asia reopen",
+   "from_local": "2026-09-11 19:00 CEST",
+   "to_local": "2026-09-14 19:00 CEST"
+  },
+  "currency_strength_pct": [
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.361
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.285
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.134
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": -0.039
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.105
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.166
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.176
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.289
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.15601,
+    "chg_pips": -39.5,
+    "chg_pct": -0.341,
+    "range_pips": 77.4,
+    "close_in_range": 0.48,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.35053,
+    "chg_pips": -17.8,
+    "chg_pct": -0.132,
+    "range_pips": 64.5,
+    "close_in_range": 0.64,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.71467,
+    "chg_pips": -28.8,
+    "chg_pct": -0.401,
+    "range_pips": 68.7,
+    "close_in_range": 0.56,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.57872,
+    "chg_pips": -29.2,
+    "chg_pct": -0.502,
+    "range_pips": 62.4,
+    "close_in_range": 0.48,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 154.319,
+    "chg_pips": 60.8,
+    "chg_pct": 0.396,
+    "range_pips": 164.5,
+    "close_in_range": 0.59,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.81552,
+    "chg_pips": -5.5,
+    "chg_pct": -0.067,
+    "range_pips": 41.5,
+    "close_in_range": 0.05,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.39028,
+    "chg_pips": 39.3,
+    "chg_pct": 0.283,
+    "range_pips": 68.6,
+    "close_in_range": 0.61,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.94275,
+    "chg_pips": -38.4,
+    "chg_pct": -0.406,
+    "range_pips": 50.1,
+    "close_in_range": 0.07,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 189.219,
+    "chg_pips": 87.2,
+    "chg_pct": 0.463,
+    "range_pips": 175.3,
+    "close_in_range": 0.89,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.23481,
+    "chg_pips": 12.5,
+    "chg_pct": 0.101,
+    "range_pips": 70.7,
+    "close_in_range": 0.76,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.85595,
+    "chg_pips": -17.8,
+    "chg_pct": -0.208,
+    "range_pips": 24.6,
+    "close_in_range": 0.22,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.58281,
+    "chg_pips": -27.5,
+    "chg_pct": -0.47,
+    "range_pips": 44.7,
+    "close_in_range": 0.3,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.47196,
+    "chg_pips": -26.8,
+    "chg_pct": -0.565,
+    "range_pips": 43.5,
+    "close_in_range": 0.24,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 9.73068,
+    "chg_pips": 320.5,
+    "chg_pct": 0.33,
+    "range_pips": 2554.0,
+    "close_in_range": 0.73,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.30885,
+    "chg_pips": 251.2,
+    "chg_pct": 0.271,
+    "range_pips": 1197.5,
+    "close_in_range": 0.66,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 16.2212,
+    "chg_pips": 883.3,
+    "chg_pct": 0.548,
+    "range_pips": 2201.1,
+    "close_in_range": 0.45,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 17.11098,
+    "chg_pips": 1367.4,
+    "chg_pct": 0.806,
+    "range_pips": 2379.7,
+    "close_in_range": 0.68,
+    "unit": "pips"
+   },
+   {
+    "instrument": "Brent/USD",
+    "close": 107.632,
+    "chg_pips": 85.8,
+    "chg_pct": 0.804,
+    "range_pips": 718.7,
+    "close_in_range": 0.45,
+    "unit": "pips ($0.01)"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 99.083,
+    "chg_pips": 28.2,
+    "chg_pct": 0.285,
+    "range_pips": 65.7,
+    "close_in_range": 0.47,
+    "unit": "points"
+   },
+   {
+    "instrument": "SPX/USD",
+    "close": 7642.7,
+    "chg_pips": -27.4,
+    "chg_pct": -0.357,
+    "range_pips": 85.1,
+    "close_in_range": 0.6,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 18.44682,
+    "chg_pips": 11.2,
+    "chg_pct": 0.61,
+    "range_pips": 113.3,
+    "close_in_range": 0.2,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -71.7,
+    "ret_pct": -0.618,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 35.0,
+    "ret_pct": 0.304,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+6.5 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 6.5,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -33.1,
+    "ret_pct": -0.215,
+    "minutes": 3135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "23:15",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 154.2,
+    "ret_pct": 1.005,
+    "minutes": 990,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Revised Industrial Production m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -59.7,
+    "ret_pct": -0.385,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (-20.2 in 15 min, 34% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": -20.2,
+      "share_of_leg": 0.34
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -51.9,
+    "ret_pct": -0.384,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monthly Treasury Statement: Receipts and Outlays of the U…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 37.7,
+    "ret_pct": 0.28,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+8.6 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 8.6,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "20:30",
+    "dir": "up",
+    "pips": 7.6,
+    "ret_pct": 0.093,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monthly Treasury Statement: Receipts and Outlays of the U…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "20:30",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -11.9,
+    "ret_pct": -0.146,
+    "minutes": 3030,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: The $5,000 dividend will happen because the people…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:00",
+    "to": "10:15",
+    "dir": "up",
+    "pips": 36.6,
+    "ret_pct": 0.449,
+    "minutes": 675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Saudi Arabia submitted amendments to the Omani-Iranian pr…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "10:15",
+    "to": "12:00",
+    "dir": "down",
+    "pips": -26.2,
+    "ret_pct": -0.32,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran's Persian Gulf Strait Authority: Vessels will face r…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "12:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 22.1,
+    "ret_pct": 0.271,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada Consumer Price Index, August 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -34.7,
+    "ret_pct": -0.424,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Ukraine has agreed not to hit Russian energy targe…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -60.3,
+    "ret_pct": -0.841,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 34.2,
+    "ret_pct": 0.481,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+8.0 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 8.0,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 60.5,
+    "ret_pct": 0.436,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -22.2,
+    "ret_pct": -0.159,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Ukraine has agreed not to hit Russian energy targe…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "16:15",
+    "dir": "down",
+    "pips": -55.5,
+    "ret_pct": -0.954,
+    "minutes": 4155,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 27.3,
+    "ret_pct": 0.474,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+8.9 in 15 min, 33% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 8.9,
+      "share_of_leg": 0.33
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "04:30",
+    "dir": "up",
+    "pips": 7.3,
+    "ret_pct": 0.077,
+    "minutes": 3450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "04:30",
+    "to": "12:00",
+    "dir": "down",
+    "pips": -46.5,
+    "ret_pct": -0.491,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Industrial Production for July, 2026 (Re…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "12:00",
+    "to": "16:15",
+    "dir": "up",
+    "pips": 16.3,
+    "ret_pct": 0.173,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Schnabel: Recent Energy Price Developments Are Quit… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -14.6,
+    "ret_pct": -0.155,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Ukraine has agreed not to hit Russian energy targe…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -62.2,
+    "ret_pct": -0.33,
+    "minutes": 3135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monthly Treasury Statement: Receipts and Outlays of the U…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "23:15",
+    "to": "12:00",
+    "dir": "up",
+    "pips": 168.8,
+    "ret_pct": 0.899,
+    "minutes": 765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Services Landscape, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "12:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -16.2,
+    "ret_pct": -0.086,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (-12.9 in 15 min, 80% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": -12.9,
+      "share_of_leg": 0.8
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -26.8,
+    "ret_pct": -0.217,
+    "minutes": 3120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: The $5,000 dividend will happen because the people…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:00",
+    "to": "00:00",
+    "dir": "up",
+    "pips": 23.9,
+    "ret_pct": 0.194,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Saudi Arabia submitted amendments to the Omani-Iranian pr…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "00:00",
+    "to": "01:30",
+    "dir": "down",
+    "pips": -25.7,
+    "ret_pct": -0.208,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Services Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "01:30",
+    "to": "05:00",
+    "dir": "up",
+    "pips": 60.0,
+    "ret_pct": 0.488,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Assist Gov Hunter Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "05:00",
+    "to": "08:30",
+    "dir": "down",
+    "pips": -20.4,
+    "ret_pct": -0.165,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Industrial Production for July, 2026 (Re… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "08:30",
+    "to": "10:00",
+    "dir": "up",
+    "pips": 17.4,
+    "ret_pct": 0.141,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Swiss Producer and Import Price Index rose by 0.7% in Aug… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "10:00",
+    "to": "13:15",
+    "dir": "down",
+    "pips": -18.1,
+    "ret_pct": -0.146,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Iran's Persian Gulf Strait Authority: Vessels will face r…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "13:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 4.7,
+    "ret_pct": 0.038,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada Consumer Price Index, August 2026 moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "14:30",
+    "dir": "down",
+    "pips": -22.0,
+    "ret_pct": -0.256,
+    "minutes": 4050,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "14:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 3.8,
+    "ret_pct": 0.044,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (+1.4 in 15 min, 37% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": 1.4,
+      "share_of_leg": 0.37
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "03:30",
+    "dir": "down",
+    "pips": -16.7,
+    "ret_pct": -0.285,
+    "minutes": 3390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "03:30",
+    "to": "06:15",
+    "dir": "up",
+    "pips": 13.4,
+    "ret_pct": 0.23,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Assist Gov Hunter Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "06:15",
+    "to": "15:00",
+    "dir": "down",
+    "pips": -35.0,
+    "ret_pct": -0.598,
+    "minutes": 525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Industrial Production for July, 2026 (Re…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 12.2,
+    "ret_pct": 0.21,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+2.8 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 2.8,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -11.7,
+    "ret_pct": -0.247,
+    "minutes": 3165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 17.0,
+    "ret_pct": 0.359,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BusinessNZ Services Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "01:00",
+    "to": "15:00",
+    "dir": "down",
+    "pips": -41.3,
+    "ret_pct": -0.869,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Early warning issued in Khamis Mushait to signal possible…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 9.4,
+    "ret_pct": 0.2,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (+4.2 in 15 min, 45% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": 4.2,
+      "share_of_leg": 0.45
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -1524.6,
+    "ret_pct": -1.571,
+    "minutes": 3120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monthly Treasury Statement: Receipts and Outlays of the U…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1806.3,
+    "ret_pct": 1.891,
+    "minutes": 1185,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Saudi Arabia submitted amendments to the Omani-Iranian pr…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -453.7,
+    "ret_pct": -0.488,
+    "minutes": 3120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Monthly Treasury Statement: Receipts and Outlays of the U…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:00",
+    "to": "15:30",
+    "dir": "up",
+    "pips": 981.1,
+    "ret_pct": 1.061,
+    "minutes": 990,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Saudi Arabia submitted amendments to the Omani-Iranian pr…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -342.4,
+    "ret_pct": -0.366,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-56.8 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -56.8,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 1918.0,
+    "ret_pct": 1.189,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -1050.0,
+    "ret_pct": -0.643,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (-315.7 in 15 min, 30% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": -315.7,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 2043.4,
+    "ret_pct": 1.204,
+    "minutes": 4125,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Canada Consumer Price Index, August 2026 pushed it along (+309.0 in 15 min, 15% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Canada Consumer Price Index, August 2026",
+      "ccy": null,
+      "pips": 309.0,
+      "share_of_leg": 0.15
+     },
+     {
+      "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks for repair",
+      "ccy": null,
+      "pips": 309.0,
+      "share_of_leg": 0.15
+     },
+     {
+      "title": "CPI m/m +5 more",
+      "ccy": "CAD",
+      "pips": 309.0,
+      "share_of_leg": 0.15
+     }
+    ]
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -674.9,
+    "ret_pct": -0.393,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (-109.7 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": -109.7,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "22:45",
+    "dir": "down",
+    "pips": -176.8,
+    "ret_pct": -1.666,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Federal Budget Balance, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "22:45",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 684.2,
+    "ret_pct": 6.555,
+    "minutes": 3900,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB President Lagarde Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -359.0,
+    "ret_pct": -3.228,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump: Iran wants to make a deal, quickly and badly. I will… pushed it along (-114.5 in 15 min, 32% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage",
+      "ccy": null,
+      "pips": -114.5,
+      "share_of_leg": 0.32
+     }
+    ]
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "CPI m/m +3 more",
+    "actual": "-0.1%",
+    "forecast": "-0.1%",
+    "previous": "0.5%",
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.008%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.008,
+    "top_movers": [
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.063,
+      "pips": 8.8,
+      "unit": "pips",
+      "sigma": 4.46
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": 0.091,
+      "pips": 155.5,
+      "unit": "pips",
+      "sigma": 3.38
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.032,
+      "pips": -3.7,
+      "unit": "pips",
+      "sigma": -1.93
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.067,
+      "pips": 109.7,
+      "unit": "pips",
+      "sigma": 1.85
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.021,
+      "pips": -1.8,
+      "unit": "pips",
+      "sigma": -1.82
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": -0.032,
+      "pips": -4.0,
+      "unit": "pips",
+      "sigma": -1.33
+     }
+    ]
+   },
+   {
+    "time": "17:15",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.008%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.008,
+    "top_movers": [
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.026,
+      "pips": 3.6,
+      "unit": "pips",
+      "sigma": 1.82
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.038,
+      "pips": -65.0,
+      "unit": "pips",
+      "sigma": -1.41
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.038,
+      "pips": 2.2,
+      "unit": "pips",
+      "sigma": 1.33
+     },
+     {
+      "instrument": "EUR/CHF",
+      "pct": 0.018,
+      "pips": 1.7,
+      "unit": "pips",
+      "sigma": 1.09
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.021,
+      "pips": 1.7,
+      "unit": "pips",
+      "sigma": 0.92
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.011,
+      "pips": -0.9,
+      "unit": "pips",
+      "sigma": -0.91
+     }
+    ]
+   },
+   {
+    "time": "10:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.000%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.0,
+    "top_movers": [
+     {
+      "instrument": "EUR/USD",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     },
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.0,
+      "pips": 0.0,
+      "unit": "pips",
+      "sigma": 0.0
+     }
+    ]
+   }
+  ],
+  "headline_count": 28,
+  "top_headlines": [
+   {
+    "time": "14:30",
+    "impact": "high",
+    "title": "Canada Consumer Price Index, August 2026"
+   },
+   {
+    "time": "14:30",
+    "impact": "high",
+    "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks for repair"
+   },
+   {
+    "time": "17:00",
+    "impact": "high",
+    "title": "Trump: Ukraine has agreed not to hit Russian energy targets. Russia has agreed to do, likewise!"
+   },
+   {
+    "time": "17:30",
+    "impact": "medium",
+    "title": "Trump: Iran wants to make a deal, quickly and badly. I will determine whether or not the U.S.A. will choose to engage"
+   },
+   {
+    "time": "19:45",
+    "impact": "low",
+    "title": "Monthly Treasury Statement: Receipts and Outlays of the United States Government"
+   },
+   {
+    "time": "21:00",
+    "impact": "low",
+    "title": "Trump: The $5,000 dividend will happen because the people of our country deserve it"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Iran and the UAE jointly backed a BRICS declaration calling for maximum restraint in the Middle East war, marking a notable diplomatic step"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Interview with Christine Lagarde, President of the ECB"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Saudi Foreign Minister: The security of the Arabian Gulf will not be stable without respecting the sovereignty and independence of its states"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Trump on China: Not concerned Xi will cancel summit, says China has treated US fairly over recent years"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Iran says Hormuz meeting with Gulf states postponed at request of regional countries"
+   },
+   {
+    "time": "23:15",
+    "impact": "low",
+    "title": "Saudi Arabia submitted amendments to the Omani-Iranian proposal regarding Hormuz"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "Claimant Count Change",
+    "forecast": "8.3K",
+    "previous": "-11.0K"
+   },
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "Medium",
+    "event": "Average Earnings Index 3m/y",
+    "forecast": "3.9%",
+    "previous": "4.1%"
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "CHF and USD led the board while SPX fell 0.357% and VIX rose 0.61%, leaving the tape risk-off. Brent gained 0.804% to 107.632 after the Saudi pipeline outage, and USD/MXN rose 1367.4 pips on EM stress. The late Trump comment that Iran wants a deal triggered sharp retracements in EUR/USD, USD/JPY, Brent and EM pairs, but the legs otherwise had no single clear catalyst. Event reactions for Canada CPI and ECB President Lagarde were muted, inside the noise floor.",
+  "themes": [
+   {
+    "theme": "Safe-haven CHF and USD strength",
+    "evidence": "CHF +0.361% and USD +0.285% vs majors; EUR/CHF -38.4 pips, USD/CHF -5.5 pips despite Dollar strength; SPX -0.357%, VIX +0.61%.",
+    "currencies": [
+     "CHF",
+     "USD",
+     "EUR",
+     "JPY"
+    ]
+   },
+   {
+    "theme": "Oil supply shock from Saudi pipeline",
+    "evidence": "Brent +85.8 pips to 107.632; headline: Saudi oil pipeline hit and mostly out of service for weeks; USD/MXN +1367.4 pips, USD/ZAR +883.3 pips.",
+    "currencies": [
+     "USD",
+     "MXN",
+     "ZAR",
+     "CAD"
+    ]
+   },
+   {
+    "theme": "Late Iran de-escalation headline reversal",
+    "evidence": "Trump: Iran wants to make a deal comment at 15:45; EUR/USD +35.0 pips, USD/JPY -59.7 pips, Brent -359.0 pips in the final leg.",
+    "currencies": [
+     "USD",
+     "EUR",
+     "JPY",
+     "CHF"
+    ]
+   }
+  ],
+  "leg_notes": {
+   "EUR/USD": "EUR/USD fell -71.7 pips over most of the window and retraced +35.0 pips on the Iran headline, closing -39.5 pips.",
+   "USD/JPY": "USD/JPY rallied +154.2 pips into 15:45 and gave back -59.7 pips on the Iran comment, still closing +60.8 pips.",
+   "GBP/USD": "GBP/USD dropped -51.9 pips then bounced +37.7 pips late, ending -17.8 pips.",
+   "USD/CHF": "USD/CHF chopped through multiple small legs and closed only -5.5 pips despite an earlier +36.6 pip rally, showing CHF resilience.",
+   "USD/CAD": "USD/CAD rose +60.5 pips through 15:45 and retraced -22.2 pips, still closing +39.3 pips.",
+   "AUD/USD": "AUD/USD fell -60.3 pips then recovered +34.2 pips, net -28.8 pips.",
+   "NZD/USD": "NZD/USD dropped -55.5 pips and retraced +27.3 pips, closing -29.2 pips."
+  },
+  "polarity_reads": [
+   {
+    "event": "Canada CPI m/m (Aug), 14:30",
+    "read": "Actual matched forecast at -0.1%; CAD basket moved only 0.008%, inside the noise floor. This says positioning was balanced and no CAD repricing signal came from the data."
+   },
+   {
+    "event": "ECB President Lagarde Speaks, 17:15",
+    "read": "EUR basket moved -0.008%, inside the noise floor; no new policy signal, so EUR positioning was not challenged."
+   },
+   {
+    "event": "ECB President Lagarde Speaks, 10:00",
+    "read": "EUR basket moved 0.000%; the speech was a non-event for FX and implies no acute EUR sensitivity to Lagarde."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "De-escalation drift / risk recovery extends",
+    "probability": 0.45,
+    "thesis": "The late Trump Iran comment reduces the oil risk premium; last-leg reversals in EUR/USD, USD/JPY, Brent and EM pairs extend as no new escalation appears.",
+    "triggers": [
+     "No new Saudi or Gulf escalation headlines",
+     "Brent holds below 107.632",
+     "Risk sentiment stabilizes after SPX -0.357%"
+    ],
+    "invalidation": "New pipeline or Gulf escalation, or Brent closing back above 107.632",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 35.0,
+      "rationale": "Measured late bounce of +35.0 pips on the Iran headline"
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 59.7,
+      "rationale": "Late USD/JPY giveback was -59.7 pips on the same de-escalation headline"
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 37.7,
+      "rationale": "Cable late bounce was +37.7 pips on risk recovery"
+     }
+    ]
+   },
+   {
+    "name": "Risk-off persistence / CHF and USD strength continue",
+    "probability": 0.35,
+    "thesis": "Despite late Iran comments, safe-haven demand remains intact: CHF and USD lead, high-beta and EM currencies stay offered.",
+    "triggers": [
+     "SPX closes below 7642.7",
+     "VIX above 18.44682",
+     "Oil supply outage headlines continue to dominate"
+    ],
+    "invalidation": "A confirmed Iran deal or sharp Brent reversal below 107.632",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 39.5,
+      "rationale": "Measured net EUR/USD decline of -39.5 pips from USD strength"
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 5.5,
+      "rationale": "USD/CHF closed -5.5 pips, consistent with CHF outperforming even a strong USD"
+     },
+     {
+      "instrument": "USD/MXN",
+      "direction": "up",
+      "magnitude_pips": 1367.4,
+      "rationale": "USD/MXN +1367.4 pips reflects EM stress under risk-off"
+     }
+    ]
+   },
+   {
+    "name": "UK data surprise strengthens GBP",
+    "probability": 0.2,
+    "thesis": "A positive UK Claimant Count or Average Earnings surprise triggers a GBP repricing, with cable extending late bounce and EUR/GBP lower.",
+    "triggers": [
+     "Claimant Count below 8.3K or Average Earnings above 3.9%",
+     "GBP strength vs USD and EUR"
+    ],
+    "invalidation": "In-line data or soft earnings; Claimant Count above forecast",
+    "pair_paths": [
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 37.7,
+      "rationale": "Late GBP/USD bounce of +37.7 pips can extend on strong data"
+     },
+     {
+      "instrument": "EUR/GBP",
+      "direction": "down",
+      "magnitude_pips": 17.8,
+      "rationale": "EUR/GBP net move was -17.8 pips; stronger GBP extends this"
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Saudi pipeline outage keeps oil risk premium alive",
+    "why_it_matters": "Brent +0.804% and headline says pipeline repairs take several weeks; this pressures oil importers and supports USD/CHF and EM FX stress.",
+    "watch": "Brent 107.632 and further Gulf headlines"
+   },
+   {
+    "risk": "Trump Iran diplomacy headline can reverse quickly",
+    "why_it_matters": "The 15:45 comment drove EUR/USD +35.0, USD/JPY -59.7 and Brent -359.0; reversal risk is two-sided.",
+    "watch": "Confirmation or denial of Iran engagement"
+   },
+   {
+    "risk": "Thin weekend/Asia-reopen liquidity amplifies moves",
+    "why_it_matters": "Large ranges such as CHF/JPY 175.3 pips and sharp reversals show headline sensitivity in illiquid conditions.",
+    "watch": "Opening gap risk in Asia and early Europe"
+   },
+   {
+    "risk": "UK labour market data",
+    "why_it_matters": "Claimant Count and Average Earnings at 08:00 are the only high-impact calendar items and can move GBP crosses.",
+    "watch": "Actual vs 8.3K and 3.9%"
+   }
+  ],
+  "calendar_ahead_note": "The only scheduled high-impact releases are UK Claimant Count at 08:00 (forecast 8.3K, previous -11.0K) and Average Earnings 3m/y (forecast 3.9%, previous 4.1%). A surprise there can shift GBP and risk tone; otherwise the tape stays headline-driven on Iran and oil.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 12693,
+   "completion_tokens": 9129,
+   "total_tokens": 21822,
+   "prompt_tokens_details": {
+    "cached_tokens": 12672
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6996
+   },
+   "prompt_cache_hit_tokens": 12672,
+   "prompt_cache_miss_tokens": 21
+  }
+ }
+}

@@ -1,0 +1,2624 @@
+{
+ "meta": {
+  "date": "2026-10-01",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-09-30T17:00:00+00:00",
+  "end_utc": "2026-10-01T17:00:00+00:00",
+  "start_local": "2026-09-30T19:00:00+02:00",
+  "end_local": "2026-10-01T19:00:00+02:00",
+  "fwd_start_utc": "2026-10-01T17:00:00+00:00",
+  "fwd_end_utc": "2026-10-02T17:00:00+00:00",
+  "generated_utc": "2026-10-01T21:46:33.753603+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 80
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-09-30 19:00 CEST",
+   "to_local": "2026-10-01 19:00 CEST"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "CHF",
+    "rank": 1,
+    "strength_pct": 0.759,
+    "intraday_peak": 0.887,
+    "intraday_trough": -0.063,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.06%, recovered 87%",
+    "own_releases": [
+     {
+      "title": "CPI m/m",
+      "impact": "Medium",
+      "actual": "0.0%",
+      "forecast": "0.0%",
+      "polarity": "inline",
+      "note": "printed in line; CHF still went weaker by 0.064%"
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "CHF stronger by 0.078%, but no forecast to score the surprise against"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "ISM Manufacturing PMI +1 more",
+     "instrument": "USD/CHF",
+     "sigma": 3.78
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 2,
+    "strength_pct": 0.392,
+    "intraday_peak": 0.392,
+    "intraday_trough": -0.014,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "ISM Manufacturing PMI +1 more",
+      "impact": "Medium",
+      "actual": "54.5",
+      "forecast": "54.8",
+      "polarity": "inverted",
+      "note": "miss surprise -> USD stronger 0.102%  (opposite to the textbook sign)"
+     },
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.005%, inside the noise floor"
+     },
+     {
+      "title": "President Trump Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "USD stronger by 0.046%, but no forecast to score the surprise against"
+     },
+     {
+      "title": "Unemployment Claims",
+      "impact": "Medium",
+      "actual": "197K",
+      "forecast": "201K",
+      "polarity": "muted",
+      "note": "basket moved -0.008%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "EUR/USD",
+     "sigma": -7.05
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.165,
+    "intraday_peak": 0.165,
+    "intraday_trough": -0.077,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Unemployment Claims",
+     "instrument": "USD/CAD",
+     "sigma": -1.46
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 4,
+    "strength_pct": 0.043,
+    "intraday_peak": 0.108,
+    "intraday_trough": -0.461,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.46%, recovered 89%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ISM Manufacturing PMI +1 more",
+     "instrument": "USD/JPY",
+     "sigma": 3.12
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 5,
+    "strength_pct": -0.191,
+    "intraday_peak": 0.192,
+    "intraday_trough": -0.223,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.19%, gave back 92%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "AUD/USD",
+     "sigma": -5.46
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 6,
+    "strength_pct": -0.207,
+    "intraday_peak": 0.18,
+    "intraday_trough": -0.217,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.18%, gave back 98%",
+    "own_releases": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved -0.013%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "GBP/USD",
+     "sigma": -5.85
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 7,
+    "strength_pct": -0.285,
+    "intraday_peak": 0.09,
+    "intraday_trough": -0.285,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.09%, gave back 100%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "FOMC Member Kashkari Speaks",
+     "instrument": "AUD/NZD",
+     "sigma": 4.48
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 8,
+    "strength_pct": -0.676,
+    "intraday_peak": 0.045,
+    "intraday_trough": -0.676,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved -0.006%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "SNB Chairman Schlegel Speaks",
+     "instrument": "EUR/USD",
+     "sigma": -7.05
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": -1.068,
+    "from_EUR": -0.676,
+    "from_USD": -0.392,
+    "base_share": 0.63
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": -0.599,
+    "from_GBP": -0.207,
+    "from_USD": -0.392,
+    "base_share": 0.35
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": -0.583,
+    "from_AUD": -0.191,
+    "from_USD": -0.392,
+    "base_share": 0.33
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": -0.676,
+    "from_NZD": -0.285,
+    "from_USD": -0.392,
+    "base_share": 0.42
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.348,
+    "from_USD": 0.392,
+    "from_JPY": -0.043,
+    "base_share": 0.9
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": -0.368,
+    "from_USD": 0.392,
+    "from_CHF": -0.759,
+    "base_share": 0.34
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.226,
+    "from_USD": 0.392,
+    "from_CAD": -0.165,
+    "base_share": 0.7
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": -0.469,
+    "from_EUR": -0.676,
+    "from_GBP": 0.207,
+    "base_share": 0.77
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": -0.72,
+    "from_EUR": -0.676,
+    "from_JPY": -0.043,
+    "base_share": 0.94
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": -1.436,
+    "from_EUR": -0.676,
+    "from_CHF": -0.759,
+    "base_share": 0.47
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": -0.485,
+    "from_EUR": -0.676,
+    "from_AUD": 0.191,
+    "base_share": 0.78
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.842,
+    "from_EUR": -0.676,
+    "from_CAD": -0.165,
+    "base_share": 0.8
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": -0.391,
+    "from_EUR": -0.676,
+    "from_NZD": 0.285,
+    "base_share": 0.7
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": -0.251,
+    "from_GBP": -0.207,
+    "from_JPY": -0.043,
+    "base_share": 0.83
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": -0.967,
+    "from_GBP": -0.207,
+    "from_CHF": -0.759,
+    "base_share": 0.21
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": -0.016,
+    "from_GBP": -0.207,
+    "from_AUD": 0.191,
+    "base_share": 0.52
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": -0.373,
+    "from_GBP": -0.207,
+    "from_CAD": -0.165,
+    "base_share": 0.56
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": 0.077,
+    "from_GBP": -0.207,
+    "from_NZD": 0.285,
+    "base_share": 0.42
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": -0.234,
+    "from_AUD": -0.191,
+    "from_JPY": -0.043,
+    "base_share": 0.82
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": -0.951,
+    "from_AUD": -0.191,
+    "from_CHF": -0.759,
+    "base_share": 0.2
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": -0.357,
+    "from_AUD": -0.191,
+    "from_CAD": -0.165,
+    "base_share": 0.54
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": 0.094,
+    "from_AUD": -0.191,
+    "from_NZD": 0.285,
+    "base_share": 0.4
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": -0.328,
+    "from_NZD": -0.285,
+    "from_JPY": -0.043,
+    "base_share": 0.87
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": -1.044,
+    "from_NZD": -0.285,
+    "from_CHF": -0.759,
+    "base_share": 0.27
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": -0.45,
+    "from_NZD": -0.285,
+    "from_CAD": -0.165,
+    "base_share": 0.63
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": 0.122,
+    "from_CAD": 0.165,
+    "from_JPY": -0.043,
+    "base_share": 0.79
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": -0.594,
+    "from_CAD": 0.165,
+    "from_CHF": -0.759,
+    "base_share": 0.18
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": 0.716,
+    "from_CHF": 0.759,
+    "from_JPY": -0.043,
+    "base_share": 0.95
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": 0.872
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.449
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.19
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": 0.05
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.217
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.236
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.324
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.769
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.12186,
+    "chg_pips": -120.2,
+    "chg_pct": -1.06,
+    "range_pips": 124.3,
+    "close_in_range": 0.02,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.31847,
+    "chg_pips": -79.0,
+    "chg_pct": -0.596,
+    "range_pips": 90.1,
+    "close_in_range": 0.03,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.69108,
+    "chg_pips": -40.0,
+    "chg_pct": -0.575,
+    "range_pips": 52.5,
+    "close_in_range": 0.14,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.55963,
+    "chg_pips": -38.1,
+    "chg_pct": -0.676,
+    "range_pips": 43.2,
+    "close_in_range": 0.05,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 157.82,
+    "chg_pips": 54.6,
+    "chg_pct": 0.347,
+    "range_pips": 121.5,
+    "close_in_range": 0.48,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.83206,
+    "chg_pips": -30.6,
+    "chg_pct": -0.366,
+    "range_pips": 89.4,
+    "close_in_range": 0.31,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.42491,
+    "chg_pips": 33.3,
+    "chg_pct": 0.234,
+    "range_pips": 49.0,
+    "close_in_range": 0.73,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.93345,
+    "chg_pips": -134.8,
+    "chg_pct": -1.424,
+    "range_pips": 154.3,
+    "close_in_range": 0.07,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 189.666,
+    "chg_pips": 135.3,
+    "chg_pct": 0.718,
+    "range_pips": 190.5,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.23472,
+    "chg_pips": 11.6,
+    "chg_pct": 0.094,
+    "range_pips": 82.5,
+    "close_in_range": 0.54,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.85085,
+    "chg_pips": -40.1,
+    "chg_pct": -0.469,
+    "range_pips": 42.1,
+    "close_in_range": 0.05,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.57495,
+    "chg_pips": -55.3,
+    "chg_pct": -0.953,
+    "range_pips": 89.1,
+    "close_in_range": 0.18,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.46566,
+    "chg_pips": -48.8,
+    "chg_pct": -1.037,
+    "range_pips": 61.0,
+    "close_in_range": 0.15,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.06404,
+    "chg_pips": 653.5,
+    "chg_pct": 0.654,
+    "range_pips": 875.8,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.63719,
+    "chg_pips": 279.4,
+    "chg_pct": 0.291,
+    "range_pips": 615.4,
+    "close_in_range": 0.66,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 16.68108,
+    "chg_pips": 2617.5,
+    "chg_pct": 1.594,
+    "range_pips": 3426.2,
+    "close_in_range": 0.86,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 18.38847,
+    "chg_pips": 3258.0,
+    "chg_pct": 1.804,
+    "range_pips": 3808.7,
+    "close_in_range": 0.89,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 101.935,
+    "chg_pips": 81.6,
+    "chg_pct": 0.807,
+    "range_pips": 87.0,
+    "close_in_range": 0.98,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 18.335,
+    "chg_pips": 60.0,
+    "chg_pct": 3.383,
+    "range_pips": 93.0,
+    "close_in_range": 0.89,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -70.1,
+    "ret_pct": -0.618,
+    "minutes": 1005,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "11:45",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 34.1,
+    "ret_pct": 0.303,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -85.6,
+    "ret_pct": -0.757,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but SNB Chairman Schlegel Speaks pushed it along (-14.7 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": -14.7,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "09:15",
+    "dir": "up",
+    "pips": 116.8,
+    "ret_pct": 0.743,
+    "minutes": 855,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "09:15",
+    "to": "17:30",
+    "dir": "down",
+    "pips": -97.1,
+    "ret_pct": -0.613,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Yen is surging. No information about intervention or rate c… pushed it along (-31.5 in 15 min, 32% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Yen is surging. No information about intervention or rate checks at this point",
+      "ccy": null,
+      "pips": -31.5,
+      "share_of_leg": 0.32
+     }
+    ]
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "17:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 36.5,
+    "ret_pct": 0.232,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item EU Energy Union Taskforce To Meet Friday To Discuss Poten…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -68.2,
+    "ret_pct": -0.514,
+    "minutes": 1005,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Japan PM Takaichi: Japan's economic policy is not aimed at … pushed it along (-11.8 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Japan PM Takaichi: Japan's economic policy is not aimed at manipulating FX",
+      "ccy": null,
+      "pips": -11.8,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "11:45",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 40.8,
+    "ret_pct": 0.309,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -56.5,
+    "ret_pct": -0.427,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 54.5%; September 2026 ISM Manufactu… pushed it along (-11.2 in 15 min, 20% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -11.2,
+      "share_of_leg": 0.2
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": -12.3,
+      "share_of_leg": 0.22
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 25.4,
+    "ret_pct": 0.304,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but FOMC Member Kashkari Speaks pushed it along (+6.6 in 15 min, 26% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "ccy": "USD",
+      "pips": 6.6,
+      "share_of_leg": 0.26
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "09:00",
+    "to": "09:45",
+    "dir": "down",
+    "pips": -33.3,
+    "ret_pct": -0.398,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US wants the EU to release 120 million barrels of diesel in… pushed it along (-9.5 in 15 min, 29% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US wants the EU to release 120 million barrels of diesel in the next 6 months - One of The Sources",
+      "ccy": null,
+      "pips": -9.5,
+      "share_of_leg": 0.29
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "09:45",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 28.9,
+    "ret_pct": 0.347,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "11:45",
+    "to": "17:00",
+    "dir": "down",
+    "pips": -73.3,
+    "ret_pct": -0.876,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "17:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 24.6,
+    "ret_pct": 0.297,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item SNB Chairman Schlegel Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "04:00",
+    "dir": "down",
+    "pips": -10.0,
+    "ret_pct": -0.144,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "04:00",
+    "to": "05:45",
+    "dir": "up",
+    "pips": 12.5,
+    "ret_pct": 0.18,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "05:45",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -19.8,
+    "ret_pct": -0.285,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOE Gov Bailey Speaks pushed it along (-3.1 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "ccy": "GBP",
+      "pips": -3.1,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "11:45",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 19.1,
+    "ret_pct": 0.275,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -42.2,
+    "ret_pct": -0.607,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 54.5%; September 2026 ISM Manufactu… pushed it along (-11.2 in 15 min, 27% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -11.2,
+      "share_of_leg": 0.27
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": -9.4,
+      "share_of_leg": 0.22
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "07:00",
+    "dir": "up",
+    "pips": 33.0,
+    "ret_pct": 0.232,
+    "minutes": 720,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "07:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -14.6,
+    "ret_pct": -0.102,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK: Annual house price growth halves in September, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 23.4,
+    "ret_pct": 0.164,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOE Gov Bailey Speaks pushed it along (+7.1 in 15 min, 30% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "ccy": "GBP",
+      "pips": 7.1,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "11:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -20.6,
+    "ret_pct": -0.144,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Unemployment Claims pushed it along (-3.9 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Unemployment Claims",
+      "ccy": "USD",
+      "pips": -3.9,
+      "share_of_leg": 0.19
+     },
+     {
+      "title": "US Unemployment Insurance Weekly Claims",
+      "ccy": null,
+      "pips": -3.9,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 12.2,
+    "ret_pct": 0.086,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but SNB Chairman Schlegel Speaks pushed it along (+2.0 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 2.0,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -33.7,
+    "ret_pct": -0.598,
+    "minutes": 1005,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "11:45",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 17.8,
+    "ret_pct": 0.318,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -22.9,
+    "ret_pct": -0.408,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 54.5%; September 2026 ISM Manufactu… pushed it along (-6.4 in 15 min, 28% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -6.4,
+      "share_of_leg": 0.28
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": -4.7,
+      "share_of_leg": 0.21
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 7.6,
+    "ret_pct": 0.08,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but FOMC Member Kashkari Speaks pushed it along (+8.2 in 15 min, 108% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "ccy": "USD",
+      "pips": 8.2,
+      "share_of_leg": 1.08
+     },
+     {
+      "title": "UK: Annual house price growth halves in September",
+      "ccy": null,
+      "pips": 2.2,
+      "share_of_leg": 0.29
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "09:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -140.5,
+    "ret_pct": -1.483,
+    "minutes": 585,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan PM Takaichi: Japan's economic policy is not aimed a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 153.4,
+    "ret_pct": 0.814,
+    "minutes": 885,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Japan PM Takaichi: Japan's economic policy is not aimed at … pushed it along (+28.4 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Japan PM Takaichi: Japan's economic policy is not aimed at manipulating FX",
+      "ccy": null,
+      "pips": 28.4,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "09:45",
+    "to": "15:00",
+    "dir": "down",
+    "pips": -91.1,
+    "ret_pct": -0.48,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOE Gov Bailey Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 68.5,
+    "ret_pct": 0.362,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Manufacturing PMI at 54.5%; September 2026 ISM Manufac…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "23:30",
+    "dir": "down",
+    "pips": -18.6,
+    "ret_pct": -0.151,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed Watchdog Finds No Criminal Violations In Renovation P…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:30",
+    "to": "15:30",
+    "dir": "up",
+    "pips": 68.2,
+    "ret_pct": 0.554,
+    "minutes": 960,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but FOMC Member Kashkari Speaks pushed it along (+13.5 in 15 min, 20% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "ccy": "USD",
+      "pips": 13.5,
+      "share_of_leg": 0.2
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "15:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -37.0,
+    "ret_pct": -0.299,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but SNB Chairman Schlegel Speaks pushed it along (-6.5 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": -6.5,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -13.7,
+    "ret_pct": -0.16,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but President Trump Speaks pushed it along (-3.0 in 15 min, 22% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "President Trump Speaks",
+      "ccy": "USD",
+      "pips": -3.0,
+      "share_of_leg": 0.22
+     },
+     {
+      "title": "UK: Annual house price growth halves in September",
+      "ccy": null,
+      "pips": -2.7,
+      "share_of_leg": 0.2
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:00",
+    "to": "10:45",
+    "dir": "up",
+    "pips": 13.3,
+    "ret_pct": 0.156,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan PM Takaichi: Japan's economic policy is not aimed a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "10:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -37.5,
+    "ret_pct": -0.439,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Yen is surging. No information about intervention or rate c… pushed it along (-7.2 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Yen is surging. No information about intervention or rate checks at this point",
+      "ccy": null,
+      "pips": -7.2,
+      "share_of_leg": 0.19
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "08:30",
+    "dir": "up",
+    "pips": 16.2,
+    "ret_pct": 0.279,
+    "minutes": 810,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but FOMC Member Kashkari Speaks pushed it along (+6.9 in 15 min, 43% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "ccy": "USD",
+      "pips": 6.9,
+      "share_of_leg": 0.43
+     },
+     {
+      "title": "UK: Annual house price growth halves in September",
+      "ccy": null,
+      "pips": 2.9,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "08:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -69.7,
+    "ret_pct": -1.198,
+    "minutes": 615,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan PM Takaichi: Japan's economic policy is not aimed a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "01:45",
+    "dir": "up",
+    "pips": 3.6,
+    "ret_pct": 0.077,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but President Trump Speaks pushed it along (+0.7 in 15 min, 19% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "President Trump Speaks",
+      "ccy": "USD",
+      "pips": 0.7,
+      "share_of_leg": 0.19
+     },
+     {
+      "title": "FOMC Member Kashkari Speaks",
+      "ccy": "USD",
+      "pips": 5.6,
+      "share_of_leg": 1.56
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "01:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -51.4,
+    "ret_pct": -1.092,
+    "minutes": 1020,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan PM Takaichi: Japan's economic policy is not aimed a…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 242.9,
+    "ret_pct": 0.243,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but President Trump Speaks pushed it along (+93.6 in 15 min, 39% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "President Trump Speaks",
+      "ccy": "USD",
+      "pips": 93.6,
+      "share_of_leg": 0.39
+     }
+    ]
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "22:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -236.8,
+    "ret_pct": -0.236,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Iranian leaders: Maybe you blow them up. Blow th… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 614.9,
+    "ret_pct": 0.615,
+    "minutes": 765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Kashkari Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "11:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -413.5,
+    "ret_pct": -0.411,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 493.4,
+    "ret_pct": 0.493,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 54.5%; September 2026 ISM Manufactu… pushed it along (+122.3 in 15 min, 25% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": 122.3,
+      "share_of_leg": 0.25
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 117.2,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 196.9,
+    "ret_pct": 0.205,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but President Trump Speaks pushed it along (+43.1 in 15 min, 22% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "President Trump Speaks",
+      "ccy": "USD",
+      "pips": 43.1,
+      "share_of_leg": 0.22
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "22:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -219.5,
+    "ret_pct": -0.228,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Iranian leaders: Maybe you blow them up. Blow th…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "07:00",
+    "dir": "up",
+    "pips": 428.0,
+    "ret_pct": 0.446,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Kashkari Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "07:00",
+    "to": "08:45",
+    "dir": "down",
+    "pips": -172.6,
+    "ret_pct": -0.179,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK: Annual house price growth halves in September, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "08:45",
+    "to": "10:30",
+    "dir": "up",
+    "pips": 232.3,
+    "ret_pct": 0.241,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOE Gov Bailey Speaks pushed it along (+87.7 in 15 min, 38% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOE Gov Bailey Speaks",
+      "ccy": "GBP",
+      "pips": 87.7,
+      "share_of_leg": 0.38
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "10:30",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -487.0,
+    "ret_pct": -0.505,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 336.3,
+    "ret_pct": 0.35,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but SNB Chairman Schlegel Speaks pushed it along (+80.0 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 80.0,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -278.2,
+    "ret_pct": -0.169,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed Watchdog Finds No Criminal Violations In Renovation P…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "23:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2916.1,
+    "ret_pct": 1.779,
+    "minutes": 1170,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Kashkari Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 2109.6,
+    "ret_pct": 1.168,
+    "minutes": 1005,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "11:45",
+    "to": "14:30",
+    "dir": "down",
+    "pips": -1180.4,
+    "ret_pct": -0.646,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump Administration Has Been Taking Steps To Turn China'…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "14:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2365.8,
+    "ret_pct": 1.303,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 54.5%; September 2026 ISM Manufactu… pushed it along (+523.2 in 15 min, 22% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": 523.2,
+      "share_of_leg": 0.22
+     },
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 717.7,
+      "share_of_leg": 0.3
+     }
+    ]
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "07:15",
+    "dir": "down",
+    "pips": -190.2,
+    "ret_pct": -1.769,
+    "minutes": 735,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item President Trump Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "07:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 471.9,
+    "ret_pct": 4.468,
+    "minutes": 690,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but ECB President Lagarde Speaks pushed it along (+100.6 in 15 min, 21% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "ccy": "EUR",
+      "pips": 100.6,
+      "share_of_leg": 0.21
+     }
+    ]
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "up",
+    "pips": 73.2,
+    "ret_pct": 0.176,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed Watchdog Finds No Criminal Violations In Renovation P…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "23:15",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -170.6,
+    "ret_pct": -0.41,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Kashkari Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "02:15",
+    "to": "08:00",
+    "dir": "up",
+    "pips": 474.7,
+    "ret_pct": 1.146,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan: PMI slips to six-month low in September, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "08:00",
+    "to": "10:30",
+    "dir": "down",
+    "pips": -396.1,
+    "ret_pct": -0.945,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK: Annual house price growth halves in September moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "10:30",
+    "to": "13:45",
+    "dir": "up",
+    "pips": 308.7,
+    "ret_pct": 0.744,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but Trump Administration Has Been Taking Steps To Turn China's … pushed it along (+47.3 in 15 min, 15% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "Trump Administration Has Been Taking Steps To Turn China's Dependence On US Aviation Suppliers Into Leverage For Trade Negotiations RTRS Cites Source",
+      "ccy": null,
+      "pips": 47.3,
+      "share_of_leg": 0.15
+     }
+    ]
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "13:45",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -288.8,
+    "ret_pct": -0.691,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Financial conditions: what's priced in? &#8722; speech by…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 87.4,
+    "ret_pct": 0.21,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but SNB Chairman Schlegel Speaks pushed it along (+30.2 in 15 min, 35% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "SNB Chairman Schlegel Speaks",
+      "ccy": "CHF",
+      "pips": 30.2,
+      "share_of_leg": 0.35
+     }
+    ]
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "08:30",
+    "ccy": "CHF",
+    "impact": "Medium",
+    "event": "CPI m/m",
+    "actual": "0.0%",
+    "forecast": "0.0%",
+    "previous": "0.4%",
+    "polarity": "inline",
+    "polarity_note": "printed in line; CHF still went weaker by 0.064%",
+    "own_ccy_impulse_pct": -0.064,
+    "top_movers": [
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.032,
+      "pips": 3.9,
+      "unit": "pips",
+      "sigma": 1.61
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.047,
+      "pips": -8.9,
+      "unit": "pips",
+      "sigma": -1.15
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.045,
+      "pips": 2.6,
+      "unit": "pips",
+      "sigma": 1.01
+     },
+     {
+      "instrument": "EUR/CHF",
+      "pct": 0.038,
+      "pips": 3.6,
+      "unit": "pips",
+      "sigma": 0.98
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.033,
+      "pips": 32.0,
+      "unit": "pips",
+      "sigma": 0.92
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.029,
+      "pips": -4.6,
+      "unit": "pips",
+      "sigma": -0.91
+     }
+    ]
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "ISM Manufacturing PMI +1 more",
+    "actual": "54.5",
+    "forecast": "54.8",
+    "previous": "54.6",
+    "polarity": "inverted",
+    "polarity_note": "miss surprise -> USD stronger 0.102%  (opposite to the textbook sign)",
+    "own_ccy_impulse_pct": 0.102,
+    "top_movers": [
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.132,
+      "pips": -9.2,
+      "unit": "pips",
+      "sigma": -3.94
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.149,
+      "pips": 12.4,
+      "unit": "pips",
+      "sigma": 3.78
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": -0.262,
+      "pips": -109.2,
+      "unit": "pips ($0.10)",
+      "sigma": -3.65
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.149,
+      "pips": 149.0,
+      "unit": "pips",
+      "sigma": 3.53
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": 0.1,
+      "pips": 15.8,
+      "unit": "pips",
+      "sigma": 3.12
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.177,
+      "pips": 293.5,
+      "unit": "pips",
+      "sigma": 3.03
+     }
+    ]
+   },
+   {
+    "time": "10:00",
+    "ccy": "GBP",
+    "impact": "Medium",
+    "event": "BOE Gov Bailey Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.013%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.013,
+    "top_movers": [
+     {
+      "instrument": "NZD/USD",
+      "pct": 0.082,
+      "pips": 4.6,
+      "unit": "pips",
+      "sigma": 2.39
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.034,
+      "pips": -2.9,
+      "unit": "pips",
+      "sigma": -2.06
+     },
+     {
+      "instrument": "EUR/CHF",
+      "pct": -0.078,
+      "pips": -7.4,
+      "unit": "pips",
+      "sigma": -2.02
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": -0.072,
+      "pips": -6.0,
+      "unit": "pips",
+      "sigma": -1.83
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": -0.036,
+      "pips": -4.4,
+      "unit": "pips",
+      "sigma": -1.82
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.048,
+      "pips": 3.3,
+      "unit": "pips",
+      "sigma": 1.42
+     }
+    ]
+   },
+   {
+    "time": "17:30",
+    "ccy": "CHF",
+    "impact": "Medium",
+    "event": "SNB Chairman Schlegel Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "CHF stronger by 0.078%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": 0.078,
+    "top_movers": [
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.204,
+      "pips": -22.9,
+      "unit": "pips",
+      "sigma": -7.05
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": 0.432,
+      "pips": 791.0,
+      "unit": "pips",
+      "sigma": 6.77
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.165,
+      "pips": -21.8,
+      "unit": "pips",
+      "sigma": -5.85
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.237,
+      "pips": 238.0,
+      "unit": "pips",
+      "sigma": 5.62
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.184,
+      "pips": -12.7,
+      "unit": "pips",
+      "sigma": -5.46
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.181,
+      "pips": 173.8,
+      "unit": "pips",
+      "sigma": 4.98
+     }
+    ]
+   },
+   {
+    "time": "00:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "FOMC Member Kashkari Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.005%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.005,
+    "top_movers": [
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.088,
+      "pips": 10.8,
+      "unit": "pips",
+      "sigma": 4.48
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.109,
+      "pips": 5.1,
+      "unit": "pips",
+      "sigma": 2.8
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.041,
+      "pips": 3.5,
+      "unit": "pips",
+      "sigma": 2.49
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.078,
+      "pips": 75.3,
+      "unit": "pips",
+      "sigma": 2.16
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": 0.093,
+      "pips": 5.4,
+      "unit": "pips",
+      "sigma": 2.11
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.08,
+      "pips": 6.7,
+      "unit": "pips",
+      "sigma": 2.04
+     }
+    ]
+   },
+   {
+    "time": "21:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "President Trump Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "USD stronger by 0.046%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": 0.046,
+    "top_movers": [
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.019,
+      "pips": 2.7,
+      "unit": "pips",
+      "sigma": 1.19
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.012,
+      "pips": -1.0,
+      "unit": "pips",
+      "sigma": -0.71
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": -0.014,
+      "pips": -1.7,
+      "unit": "pips",
+      "sigma": -0.7
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.023,
+      "pips": -1.6,
+      "unit": "pips",
+      "sigma": -0.69
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": 0.039,
+      "pips": 69.6,
+      "unit": "pips",
+      "sigma": 0.6
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.016,
+      "pips": -1.8,
+      "unit": "pips",
+      "sigma": -0.55
+     }
+    ]
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Unemployment Claims",
+    "actual": "197K",
+    "forecast": "201K",
+    "previous": "197K",
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.008%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.008,
+    "top_movers": [
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.156,
+      "pips": -283.2,
+      "unit": "pips",
+      "sigma": -2.44
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": -0.105,
+      "pips": -174.1,
+      "unit": "pips",
+      "sigma": -1.8
+     },
+     {
+      "instrument": "Gold/USD",
+      "pct": 0.111,
+      "pips": 46.4,
+      "unit": "pips ($0.10)",
+      "sigma": 1.54
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": -0.061,
+      "pips": -61.6,
+      "unit": "pips",
+      "sigma": -1.46
+     },
+     {
+      "instrument": "USD/CAD",
+      "pct": -0.023,
+      "pips": -3.3,
+      "unit": "pips",
+      "sigma": -1.46
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": 0.04,
+      "pips": 4.5,
+      "unit": "pips",
+      "sigma": 1.38
+     }
+    ]
+   },
+   {
+    "time": "15:30",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.006%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.006,
+    "top_movers": [
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.152,
+      "pips": -277.4,
+      "unit": "pips",
+      "sigma": -2.39
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": -0.074,
+      "pips": -71.0,
+      "unit": "pips",
+      "sigma": -2.03
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.262,
+      "pips": 28.5,
+      "unit": "pips ($0.01)",
+      "sigma": 1.85
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": 0.055,
+      "pips": 3.8,
+      "unit": "pips",
+      "sigma": 1.63
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": -0.087,
+      "pips": -144.6,
+      "unit": "pips",
+      "sigma": -1.49
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": 0.05,
+      "pips": 2.8,
+      "unit": "pips",
+      "sigma": 1.45
+     }
+    ]
+   }
+  ],
+  "headline_count": 49,
+  "top_headlines": [
+   {
+    "time": "16:30",
+    "impact": "high",
+    "title": "Yen is surging. No information about intervention or rate checks at this point"
+   },
+   {
+    "time": "08:00",
+    "impact": "medium",
+    "title": "UK: Annual house price growth halves in September"
+   },
+   {
+    "time": "09:30",
+    "impact": "medium",
+    "title": "Japan PM Takaichi: Japan's economic policy is not aimed at manipulating FX"
+   },
+   {
+    "time": "09:45",
+    "impact": "medium",
+    "title": "US wants the EU to release 120 million barrels of diesel in the next 6 months - One of The Sources"
+   },
+   {
+    "time": "12:00",
+    "impact": "medium",
+    "title": "Trump Administration Has Been Taking Steps To Turn China's Dependence On US Aviation Suppliers Into Leverage For Trade Negotiations RTRS Cites Source"
+   },
+   {
+    "time": "14:30",
+    "impact": "medium",
+    "title": "US Unemployment Insurance Weekly Claims"
+   },
+   {
+    "time": "16:00",
+    "impact": "medium",
+    "title": "US Manufacturing PMI at 54.5%; September 2026 ISM Manufacturing PMI Report"
+   },
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "Fed Watchdog Finds No Criminal Violations In Renovation Project"
+   },
+   {
+    "time": "19:45",
+    "impact": "low",
+    "title": "Trump on Iran: You will see things happening very soon"
+   },
+   {
+    "time": "21:15",
+    "impact": "low",
+    "title": "Cook: The Dual Mandate in Rural America"
+   },
+   {
+    "time": "21:45",
+    "impact": "low",
+    "title": "Trump: The report just came out on Powell's &quot;renovation&quot; of the Fed Headquarters. Powell should be forced to resign"
+   },
+   {
+    "time": "22:45",
+    "impact": "low",
+    "title": "Trump on Iranian leaders: Maybe you blow them up. Blow them up or make a deal. The time is coming"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "01:30",
+    "ccy": "JPY",
+    "impact": "Medium",
+    "event": "Tokyo Core CPI y/y",
+    "forecast": "2.4%",
+    "previous": "1.8%"
+   },
+   {
+    "time": "11:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "Core CPI Flash Estimate y/y",
+    "forecast": "2.5%",
+    "previous": "2.4%"
+   },
+   {
+    "time": "11:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "CPI Flash Estimate y/y",
+    "forecast": "3.7%",
+    "previous": "3.3%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Average Hourly Earnings m/m",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Non-Farm Employment Change",
+    "forecast": "89K",
+    "previous": "162K"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Unemployment Rate",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The full trading day saw the dollar close at its best, with USD strength_pct +0.392 and DXY +0.807 despite an ISM manufacturing miss that printed 54.5 vs 54.8 forecast. CHF outperformed as the top currency, rising +0.759 strength_pct after SNB Chairman Schlegel spoke, while EUR was weakest at -0.676 strength_pct. The ISM reaction was inverted: the USD strengthened 0.102% on the miss, indicating crowded short-USD positioning. High-beta and European FX were sold, with EUR/USD closing at 1.12186, down 120.2 pips, and VIX up 3.383%.",
+  "themes": [
+   {
+    "theme": "Inverted US data reaction signals crowded USD shorts",
+    "evidence": "ISM Manufacturing PMI missed at 54.5 vs 54.8 forecast, yet USD strengthened 0.102% and DXY closed +0.807%.",
+    "currencies": [
+     "USD",
+     "EUR",
+     "GBP"
+    ]
+   },
+   {
+    "theme": "CHF safe-haven bid dominates on SNB commentary",
+    "evidence": "CHF was top with +0.759 strength_pct and USD/CHF fell 30.6 pips to 0.83206; SNB Schlegel speech produced CHF stronger by 0.078%.",
+    "currencies": [
+     "CHF",
+     "USD",
+     "EUR"
+    ]
+   },
+   {
+    "theme": "High-beta and European FX under pressure into NFP",
+    "evidence": "EUR was weakest at -0.676 strength_pct; AUD, GBP, NZD all closed lower with attempt-rejected shapes against USD.",
+    "currencies": [
+     "EUR",
+     "AUD",
+     "GBP",
+     "NZD"
+    ]
+   }
+  ],
+  "currency_drivers": {
+   "USD": "Strengthened on inverted ISM reaction and closed at its best.",
+   "EUR": "Weakest on the day; Lagarde speech muted and no clear catalyst.",
+   "JPY": "Recovered from early selling; late surge had no clear catalyst.",
+   "GBP": "Bailey speech muted; attempt rejected and closed weaker.",
+   "AUD": "No own releases; attempt rejected and closed weaker.",
+   "CAD": "No own releases; closed at its best with modest strength.",
+   "CHF": "Top currency on SNB Schlegel; inline CPI initially weakened it.",
+   "NZD": "No own releases; attempt rejected and gave back all gains."
+  },
+  "leg_notes": {
+   "EUR/USD": "Three legs: down -70.1 pips, up 34.1 pips, then down -85.6 pips with SNB Schlegel contributing only 17% of the final leg (-14.7 pips), leaving the first two legs without clear catalysts."
+  },
+  "polarity_reads": [
+   {
+    "event": "ISM Manufacturing PMI +1 more",
+    "read": "A miss surprise (54.5 vs 54.8) produced USD strength of 0.102%, opposite the textbook sign; this implies positioning was skewed short USD or long risk, so bad data triggered covering."
+   },
+   {
+    "event": "SNB Chairman Schlegel Speaks",
+    "read": "CHF strengthened 0.078% despite no forecast to score; the broad CHF bid against EUR and USD shows markets leaning CHF-positive regardless of specific policy signal."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "Trend continuation: USD and CHF strength persist",
+    "probability": 0.45,
+    "thesis": "The inverted ISM reaction and close at session best keep USD bid into US labor data; CHF remains supported after Schlegel while EUR stays heavy.",
+    "triggers": [
+     "NFP prints at or above 89K forecast",
+     "Eurozone CPI flash delivers no hawkish surprise",
+     "CHF demand persists without SNB pushback"
+    ],
+    "invalidation": "EUR/USD recovers its 120.2 pip decline or USD/CHF erases its 30.6 pip drop.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 120.2,
+      "rationale": "Repeats today's daily range as USD strength and EUR weakness extend."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 54.6,
+      "rationale": "Follows today's +54.6 pip daily change if USD bid persists without yen intervention headlines."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 30.6,
+      "rationale": "CHF remains top; repeats today's 30.6 pip decline on SNB-driven demand."
+     },
+     {
+      "instrument": "EUR/CHF",
+      "direction": "down",
+      "magnitude_pips": 134.8,
+      "rationale": "EUR weakness plus CHF strength mirrors today's 134.8 pip drop."
+     }
+    ]
+   },
+   {
+    "name": "Rebound: US data disappoints, high-beta short squeeze",
+    "probability": 0.3,
+    "thesis": "Crowded USD longs and short EUR/high-beta positions unwind if NFP misses and risk sentiment improves, causing counter-trend bounces.",
+    "triggers": [
+     "NFP prints below 89K forecast",
+     "Eurozone CPI flash above forecast",
+     "Risk assets reverse higher and VIX drops"
+    ],
+    "invalidation": "EUR/USD closes below 1.12186 or USD/JPY breaks above 157.82.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 34.1,
+      "rationale": "Matches today's midday recovery leg as USD fades from session best."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 40.8,
+      "rationale": "Mirrors today's 40.8 pip bounce leg in GBP/USD."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "up",
+      "magnitude_pips": 19.1,
+      "rationale": "Uses today's AUD/USD +19.1 pip recovery leg as a proxy for a squeeze."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 97.1,
+      "rationale": "Repeats today's 97.1 pip USD/JPY down leg if yen strength resumes."
+     }
+    ]
+   },
+   {
+    "name": "Risk-off / vol expansion",
+    "probability": 0.25,
+    "thesis": "Rising VIX and headline risk trigger safe-haven demand in CHF and JPY; USD mixed but high-beta and EUR sell off sharply.",
+    "triggers": [
+     "Headlines on trade or geopolitical stress",
+     "VIX extends above 18.335",
+     "High-beta pairs break session lows"
+    ],
+    "invalidation": "VIX drops below 18.335 or USD/CHF rallies above 0.83206.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 124.3,
+      "rationale": "Full daily range extends as EUR weakens on risk-off."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 121.5,
+      "rationale": "Repeats today's 121.5 pip range as JPY safe-haven bid drives USD/JPY lower."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 89.4,
+      "rationale": "CHF safe-haven demand takes USD/CHF through today's 89.4 pip range."
+     },
+     {
+      "instrument": "EUR/CHF",
+      "direction": "down",
+      "magnitude_pips": 154.3,
+      "rationale": "EUR weakness and CHF strength combine, exceeding today's 154.3 pip range."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "NFP miss triggers sharp USD unwinding",
+    "why_it_matters": "The inverted ISM reaction shows crowded short USD; a soft NFP could accelerate the unwind.",
+    "watch": "US Non-Farm Employment Change, forecast 89K vs previous 162K, and Average Hourly Earnings m/m."
+   },
+   {
+    "risk": "SNB verbal intervention or CHF strength overextension",
+    "why_it_matters": "CHF top and SNB Schlegel-driven demand may invite pushback or profit-taking.",
+    "watch": "SNB speakers and USD/CHF, EUR/CHF downside momentum."
+   },
+   {
+    "risk": "Yen surge headlines continue without intervention confirmation",
+    "why_it_matters": "Late-day yen surge lacked clear catalyst; headlines could trigger volatile USD/JPY swings.",
+    "watch": "USD/JPY 157.82 close and any BOJ/MOF comments."
+   }
+  ],
+  "calendar_ahead_note": "Tokyo Core CPI y/y (2.4% forecast, 1.8% previous) leads into Eurozone CPI flash estimates and then US Average Hourly Earnings, NFP (89K forecast, 162K previous), and Unemployment Rate. The labor data is the key near-term catalyst for USD positioning after the inverted ISM move.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 21036,
+   "completion_tokens": 9938,
+   "total_tokens": 30974,
+   "prompt_tokens_details": {
+    "cached_tokens": 640
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 7871
+   },
+   "prompt_cache_hit_tokens": 640,
+   "prompt_cache_miss_tokens": 20396
+  }
+ }
+}

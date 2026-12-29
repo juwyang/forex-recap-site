@@ -1,0 +1,1859 @@
+{
+ "meta": {
+  "date": "2026-12-14",
+  "edition": "morning",
+  "edition_title": "Overnight Recap",
+  "window_label": "since Friday's 07:00",
+  "sessions": "Friday close -> weekend -> Asia reopen",
+  "weekend_bridged": true,
+  "hours": 72.0,
+  "start_utc": "2026-12-11T06:00:00+00:00",
+  "end_utc": "2026-12-14T06:00:00+00:00",
+  "start_local": "2026-12-11T07:00:00+01:00",
+  "end_local": "2026-12-14T07:00:00+01:00",
+  "fwd_start_utc": "2026-12-14T06:00:00+00:00",
+  "fwd_end_utc": "2026-12-14T18:00:00+00:00",
+  "generated_utc": "2026-12-22T18:27:16.461801+00:00",
+  "partial": false,
+  "coverage_min": 4320,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 0.333,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 183
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "morning",
+   "covers": "since Friday's 07:00",
+   "sessions": "Friday close -> weekend -> Asia reopen",
+   "from_local": "2026-12-11 07:00 CET",
+   "to_local": "2026-12-14 07:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "NZD",
+    "rank": 1,
+    "strength_pct": 0.273,
+    "intraday_peak": 0.4,
+    "intraday_trough": 0.004,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "FOMC Member Waller Speaks",
+     "instrument": "AUD/NZD",
+     "sigma": -0.48
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 2,
+    "strength_pct": 0.238,
+    "intraday_peak": 0.345,
+    "intraday_trough": -0.007,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "GDP m/m",
+     "instrument": "AUD/USD",
+     "sigma": -0.96
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.022,
+    "intraday_peak": 0.038,
+    "intraday_trough": -0.082,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "GDP m/m",
+     "instrument": "USD/CAD",
+     "sigma": 0.76
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 4,
+    "strength_pct": -0.062,
+    "intraday_peak": 0.378,
+    "intraday_trough": -0.12,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.38%, gave back 88%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "EUR",
+    "rank": 5,
+    "strength_pct": -0.084,
+    "intraday_peak": 0.079,
+    "intraday_trough": -0.174,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.08%, gave back 65%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "GDP m/m",
+     "instrument": "EUR/GBP",
+     "sigma": 2.37
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 6,
+    "strength_pct": -0.103,
+    "intraday_peak": -0.019,
+    "intraday_trough": -0.216,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "polarity": "muted",
+      "note": "basket moved -0.001%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "GDP m/m",
+     "instrument": "EUR/GBP",
+     "sigma": 2.37
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 7,
+    "strength_pct": -0.14,
+    "intraday_peak": -0.005,
+    "intraday_trough": -0.514,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.51%, recovered 73%",
+    "own_releases": [
+     {
+      "title": "FOMC Member Waller Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.014%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "GDP m/m",
+     "instrument": "USD/NOK",
+     "sigma": 1.69
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 8,
+    "strength_pct": -0.144,
+    "intraday_peak": 0.023,
+    "intraday_trough": -0.287,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "FOMC Member Waller Speaks",
+     "instrument": "USD/JPY",
+     "sigma": -0.42
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": 0.056,
+    "from_EUR": -0.084,
+    "from_USD": 0.14,
+    "base_share": 0.38
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": 0.037,
+    "from_GBP": -0.103,
+    "from_USD": 0.14,
+    "base_share": 0.42
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": 0.378,
+    "from_AUD": 0.238,
+    "from_USD": 0.14,
+    "base_share": 0.63
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": 0.413,
+    "from_NZD": 0.273,
+    "from_USD": 0.14,
+    "base_share": 0.66
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.004,
+    "from_USD": -0.14,
+    "from_JPY": 0.144,
+    "base_share": 0.49
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": -0.077,
+    "from_USD": -0.14,
+    "from_CHF": 0.062,
+    "base_share": 0.69
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": -0.162,
+    "from_USD": -0.14,
+    "from_CAD": -0.022,
+    "base_share": 0.87
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": 0.019,
+    "from_EUR": -0.084,
+    "from_GBP": 0.103,
+    "base_share": 0.45
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": 0.06,
+    "from_EUR": -0.084,
+    "from_JPY": 0.144,
+    "base_share": 0.37
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": -0.021,
+    "from_EUR": -0.084,
+    "from_CHF": 0.062,
+    "base_share": 0.57
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": -0.322,
+    "from_EUR": -0.084,
+    "from_AUD": -0.238,
+    "base_share": 0.26
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.106,
+    "from_EUR": -0.084,
+    "from_CAD": -0.022,
+    "base_share": 0.79
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": -0.357,
+    "from_EUR": -0.084,
+    "from_NZD": -0.273,
+    "base_share": 0.24
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": 0.041,
+    "from_GBP": -0.103,
+    "from_JPY": 0.144,
+    "base_share": 0.42
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": -0.04,
+    "from_GBP": -0.103,
+    "from_CHF": 0.062,
+    "base_share": 0.62
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": -0.341,
+    "from_GBP": -0.103,
+    "from_AUD": -0.238,
+    "base_share": 0.3
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": -0.125,
+    "from_GBP": -0.103,
+    "from_CAD": -0.022,
+    "base_share": 0.83
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": -0.376,
+    "from_GBP": -0.103,
+    "from_NZD": -0.273,
+    "base_share": 0.27
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": 0.381,
+    "from_AUD": 0.238,
+    "from_JPY": 0.144,
+    "base_share": 0.62
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.3,
+    "from_AUD": 0.238,
+    "from_CHF": 0.062,
+    "base_share": 0.79
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": 0.216,
+    "from_AUD": 0.238,
+    "from_CAD": -0.022,
+    "base_share": 0.92
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": -0.035,
+    "from_AUD": 0.238,
+    "from_NZD": -0.273,
+    "base_share": 0.47
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": 0.417,
+    "from_NZD": 0.273,
+    "from_JPY": 0.144,
+    "base_share": 0.66
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.336,
+    "from_NZD": 0.273,
+    "from_CHF": 0.062,
+    "base_share": 0.81
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": 0.251,
+    "from_NZD": 0.273,
+    "from_CAD": -0.022,
+    "base_share": 0.93
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": 0.165,
+    "from_CAD": 0.022,
+    "from_JPY": 0.144,
+    "base_share": 0.13
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": 0.084,
+    "from_CAD": 0.022,
+    "from_CHF": 0.062,
+    "base_share": 0.26
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": 0.081,
+    "from_CHF": -0.062,
+    "from_JPY": 0.144,
+    "base_share": 0.3
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.313
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": 0.272
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.025
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.071
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": -0.096
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.117
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": -0.16
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.164
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.07812,
+    "chg_pips": 6.1,
+    "chg_pct": 0.057,
+    "range_pips": 78.4,
+    "close_in_range": 0.13,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.29142,
+    "chg_pips": 4.8,
+    "chg_pct": 0.037,
+    "range_pips": 71.4,
+    "close_in_range": 0.18,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.65141,
+    "chg_pips": 24.5,
+    "chg_pct": 0.378,
+    "range_pips": 52.6,
+    "close_in_range": 0.52,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.53769,
+    "chg_pips": 22.1,
+    "chg_pct": 0.413,
+    "range_pips": 50.4,
+    "close_in_range": 0.46,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 161.575,
+    "chg_pips": 0.6,
+    "chg_pct": 0.004,
+    "range_pips": 62.3,
+    "close_in_range": 0.98,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.86355,
+    "chg_pips": -6.6,
+    "chg_pct": -0.076,
+    "range_pips": 91.6,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.43842,
+    "chg_pips": -23.5,
+    "chg_pct": -0.163,
+    "range_pips": 81.3,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.931,
+    "chg_pips": -2.0,
+    "chg_pct": -0.021,
+    "range_pips": 45.3,
+    "close_in_range": 0.89,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 187.094,
+    "chg_pips": 15.2,
+    "chg_pct": 0.081,
+    "range_pips": 166.8,
+    "close_in_range": 0.21,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.21139,
+    "chg_pips": -4.3,
+    "chg_pct": -0.035,
+    "range_pips": 50.4,
+    "close_in_range": 0.71,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.8348,
+    "chg_pips": 1.5,
+    "chg_pct": 0.018,
+    "range_pips": 26.7,
+    "close_in_range": 0.42,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56251,
+    "chg_pips": 16.9,
+    "chg_pct": 0.301,
+    "range_pips": 54.1,
+    "close_in_range": 0.73,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.46431,
+    "chg_pips": 15.5,
+    "chg_pct": 0.335,
+    "range_pips": 36.6,
+    "close_in_range": 0.74,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.4571,
+    "chg_pips": -227.6,
+    "chg_pct": -0.217,
+    "range_pips": 932.8,
+    "close_in_range": 0.7,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.96815,
+    "chg_pips": 201.7,
+    "chg_pct": 0.203,
+    "range_pips": 1039.0,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.46674,
+    "chg_pips": -1836.9,
+    "chg_pct": -1.041,
+    "range_pips": 2536.9,
+    "close_in_range": 0.23,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.87205,
+    "chg_pips": -1987.5,
+    "chg_pct": -0.99,
+    "range_pips": 2724.0,
+    "close_in_range": 0.23,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 105.18,
+    "chg_pips": -7.4,
+    "chg_pct": -0.07,
+    "range_pips": 68.2,
+    "close_in_range": 0.87,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 22.6545,
+    "chg_pips": -228.5,
+    "chg_pct": -9.16,
+    "range_pips": 365.0,
+    "close_in_range": 0.11,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "07:00",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 64.2,
+    "ret_pct": 0.596,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "11:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -58.0,
+    "ret_pct": -0.535,
+    "minutes": 4065,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "07:00",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -50.2,
+    "ret_pct": -0.311,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "10:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 54.2,
+    "ret_pct": 0.337,
+    "minutes": 4110,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bank of England/Savanta Inflation Attitudes Survey - Nove…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "07:00",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 60.7,
+    "ret_pct": 0.47,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "09:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -65.4,
+    "ret_pct": -0.504,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Inflation Expectations, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "18:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 11.4,
+    "ret_pct": 0.088,
+    "minutes": 3600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "07:00",
+    "to": "10:45",
+    "dir": "down",
+    "pips": -79.6,
+    "ret_pct": -0.921,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "10:45",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 70.2,
+    "ret_pct": 0.82,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian labour market - Q3 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "21:45",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -30.9,
+    "ret_pct": -0.358,
+    "minutes": 3000,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Senate passes stopgap bill to keep government open, se…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "23:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 35.2,
+    "ret_pct": 0.409,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Tankan Outline (December 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "07:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 47.4,
+    "ret_pct": 0.73,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "11:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -29.1,
+    "ret_pct": -0.445,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China Says To Ensure Stable Economy Nexy Year moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "15:45",
+    "to": "17:30",
+    "dir": "up",
+    "pips": 21.9,
+    "ret_pct": 0.337,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "17:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -15.5,
+    "ret_pct": -0.237,
+    "minutes": 3675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "07:00",
+    "to": "11:00",
+    "dir": "down",
+    "pips": -69.3,
+    "ret_pct": -0.481,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "11:00",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 47.5,
+    "ret_pct": 0.331,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian labour market - Q3 2026 moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:45",
+    "to": "17:30",
+    "dir": "down",
+    "pips": -22.2,
+    "ret_pct": -0.154,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "17:30",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 21.8,
+    "ret_pct": 0.152,
+    "minutes": 3675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "07:00",
+    "to": "10:45",
+    "dir": "up",
+    "pips": 43.2,
+    "ret_pct": 0.807,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "10:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -27.0,
+    "ret_pct": -0.5,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian labour market - Q3 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "15:45",
+    "to": "01:15",
+    "dir": "up",
+    "pips": 17.1,
+    "ret_pct": 0.318,
+    "minutes": 3450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "01:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -11.7,
+    "ret_pct": -0.217,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Iran war: We may go offensive, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "07:00",
+    "to": "10:30",
+    "dir": "down",
+    "pips": -33.6,
+    "ret_pct": -0.361,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "10:30",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 25.5,
+    "ret_pct": 0.275,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian Quarterly Unemployment Rate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "15:15",
+    "to": "16:45",
+    "dir": "down",
+    "pips": -18.1,
+    "ret_pct": -0.195,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: The problem area has been inflation, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "16:45",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 22.6,
+    "ret_pct": 0.243,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Putin agreed to a Holiday Ceasefire from December …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "21:45",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -23.8,
+    "ret_pct": -0.256,
+    "minutes": 2970,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Senate passes stopgap bill to keep government open, se…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "23:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 27.3,
+    "ret_pct": 0.294,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Tankan Outline (December 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "07:00",
+    "to": "10:45",
+    "dir": "up",
+    "pips": 136.0,
+    "ret_pct": 0.728,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "10:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -120.5,
+    "ret_pct": -0.64,
+    "minutes": 4080,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian labour market - Q3 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "07:00",
+    "to": "10:30",
+    "dir": "down",
+    "pips": -21.4,
+    "ret_pct": -0.177,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "10:30",
+    "to": "14:00",
+    "dir": "up",
+    "pips": 24.6,
+    "ret_pct": 0.203,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian labour market - Q3 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "14:00",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -11.5,
+    "ret_pct": -0.095,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada building permits, October 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "15:30",
+    "to": "19:30",
+    "dir": "up",
+    "pips": 18.9,
+    "ret_pct": 0.156,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: The problem area has been inflation, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:30",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -28.9,
+    "ret_pct": -0.238,
+    "minutes": 3090,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "23:00",
+    "to": "02:15",
+    "dir": "up",
+    "pips": 25.4,
+    "ret_pct": 0.21,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Senate passes stopgap bill to keep government open, se… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "02:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -10.2,
+    "ret_pct": -0.084,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Indices of Industrial Production for October, 2026 …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "07:00",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 9.6,
+    "ret_pct": 0.115,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:00",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -5.7,
+    "ret_pct": -0.068,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian Industrial Production m/m moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "10:15",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 8.9,
+    "ret_pct": 0.107,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Consumer Inflation Expectations, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "11:00",
+    "to": "16:30",
+    "dir": "down",
+    "pips": -18.7,
+    "ret_pct": -0.224,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian Quarterly Unemployment Rate moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "16:30",
+    "to": "17:45",
+    "dir": "up",
+    "pips": 11.0,
+    "ret_pct": 0.132,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The Conference Board Leading Economic Index (LEI) for Aus… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "17:45",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -10.7,
+    "ret_pct": -0.128,
+    "minutes": 3195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump: Putin agreed to a Holiday Ceasefire from December …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:00",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 6.1,
+    "ret_pct": 0.073,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Rightmove HPI m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "07:00",
+    "to": "09:15",
+    "dir": "down",
+    "pips": -16.9,
+    "ret_pct": -0.301,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "09:15",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 39.7,
+    "ret_pct": 0.71,
+    "minutes": 765,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item IEA: Member countries plan to release a further 50 millio…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "22:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -27.4,
+    "ret_pct": -0.487,
+    "minutes": 2985,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Senate passes stopgap bill to keep government open, se…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:45",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 31.9,
+    "ret_pct": 0.569,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Tankan Outline (December 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "02:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -9.3,
+    "ret_pct": -0.165,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Kuwait's Military Activates Air Defences In Response To '… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "07:00",
+    "to": "08:30",
+    "dir": "up",
+    "pips": 6.7,
+    "ret_pct": 0.145,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "08:30",
+    "to": "09:30",
+    "dir": "down",
+    "pips": -15.0,
+    "ret_pct": -0.324,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item In November 2026, French consumer prices increased by 2.8…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "09:30",
+    "to": "22:00",
+    "dir": "up",
+    "pips": 26.3,
+    "ret_pct": 0.569,
+    "minutes": 750,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item IEA: Member countries plan to release a further 50 millio…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "22:00",
+    "to": "23:45",
+    "dir": "down",
+    "pips": -21.7,
+    "ret_pct": -0.467,
+    "minutes": 2985,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Senate passes stopgap bill to keep government open, se…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:45",
+    "to": "02:00",
+    "dir": "up",
+    "pips": 26.0,
+    "ret_pct": 0.562,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Tankan Outline (December 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "02:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -6.3,
+    "ret_pct": -0.136,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Kuwait's Military Activates Air Defences In Response To '… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "07:00",
+    "to": "11:30",
+    "dir": "down",
+    "pips": -859.3,
+    "ret_pct": -0.82,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "11:30",
+    "to": "18:15",
+    "dir": "up",
+    "pips": 659.0,
+    "ret_pct": 0.634,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China Says To Ensure Stable Economy Nexy Year, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "18:15",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -616.8,
+    "ret_pct": -0.589,
+    "minutes": 3180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "23:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 547.5,
+    "ret_pct": 0.526,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Trump on Iran war: We may go offensive, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "07:00",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -496.1,
+    "ret_pct": -0.498,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "11:45",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 720.5,
+    "ret_pct": 0.727,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China Says To Ensure Stable Economy Nexy Year moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "15:45",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -908.4,
+    "ret_pct": -0.91,
+    "minutes": 3330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 807.6,
+    "ret_pct": 0.817,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Tankan Outline (December 2026), too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "07:00",
+    "to": "12:30",
+    "dir": "down",
+    "pips": -2043.5,
+    "ret_pct": -1.157,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "12:30",
+    "to": "15:45",
+    "dir": "up",
+    "pips": 706.1,
+    "ret_pct": 0.405,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Yemen's Houthis: Saudi arabia's Jeddah port has become a …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "15:45",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -545.2,
+    "ret_pct": -0.311,
+    "minutes": 3780,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "07:00",
+    "to": "13:45",
+    "dir": "down",
+    "pips": -1753.0,
+    "ret_pct": -0.873,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "13:45",
+    "to": "14:30",
+    "dir": "up",
+    "pips": 692.8,
+    "ret_pct": 0.348,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada building permits, October 2026, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "14:30",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -944.3,
+    "ret_pct": -0.473,
+    "minutes": 3855,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item FOMC Member Waller Speaks, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "07:00",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -329.2,
+    "ret_pct": -3.388,
+    "minutes": 525,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "15:45",
+    "to": "06:45",
+    "dir": "up",
+    "pips": 108.1,
+    "ret_pct": 1.151,
+    "minutes": 3780,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "07:00",
+    "to": "12:45",
+    "dir": "up",
+    "pips": 871.1,
+    "ret_pct": 2.387,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item GDP m/m +5 more, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "12:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -488.4,
+    "ret_pct": -1.307,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Yemen's Houthis: Saudi arabia's Jeddah port has become a …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "15:45",
+    "to": "01:00",
+    "dir": "up",
+    "pips": 558.3,
+    "ret_pct": 1.514,
+    "minutes": 3435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Fed's Goolsbee: May warrant more aggressiveness as we go …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "01:00",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -354.4,
+    "ret_pct": -0.947,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Rightmove HPI m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "08:00",
+    "ccy": "GBP",
+    "impact": "High",
+    "event": "GDP m/m",
+    "actual": "0.0%",
+    "forecast": "0.1%",
+    "previous": "0.2%",
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.001%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.001,
+    "top_movers": [
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.038,
+      "pips": 3.2,
+      "unit": "pips",
+      "sigma": 2.37
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.107,
+      "pips": 106.5,
+      "unit": "pips",
+      "sigma": 1.69
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.055,
+      "pips": 97.7,
+      "unit": "pips",
+      "sigma": 1.42
+     },
+     {
+      "instrument": "AUD/USD",
+      "pct": -0.031,
+      "pips": -2.0,
+      "unit": "pips",
+      "sigma": -0.96
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": 0.02,
+      "pips": 2.2,
+      "unit": "pips",
+      "sigma": 0.88
+     },
+     {
+      "instrument": "USD/CAD",
+      "pct": 0.016,
+      "pips": 2.3,
+      "unit": "pips",
+      "sigma": 0.76
+     }
+    ]
+   },
+   {
+    "time": "20:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "FOMC Member Waller Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.014%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.014,
+    "top_movers": [
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.025,
+      "pips": 3.2,
+      "unit": "pips",
+      "sigma": 1.16
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.016,
+      "pips": -1.3,
+      "unit": "pips",
+      "sigma": -0.96
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": -0.021,
+      "pips": -21.8,
+      "unit": "pips",
+      "sigma": -0.52
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": -0.012,
+      "pips": -1.5,
+      "unit": "pips",
+      "sigma": -0.48
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.008,
+      "pips": -1.3,
+      "unit": "pips",
+      "sigma": -0.42
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": 0.057,
+      "pips": 5.4,
+      "unit": "pips ($0.01)",
+      "sigma": 0.41
+     }
+    ]
+   }
+  ],
+  "headline_count": 31,
+  "top_headlines": [
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "Index of Production, UK: October 2026"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "Index of Services, UK: October 2026"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "UK trade: October 2026"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "Construction output in Great Britain: October 2026"
+   },
+   {
+    "time": "08:00",
+    "impact": "low",
+    "title": "GDP monthly estimate, UK: October 2026"
+   },
+   {
+    "time": "08:45",
+    "impact": "low",
+    "title": "In November 2026, French consumer prices increased by 2.8% year-on-year"
+   },
+   {
+    "time": "10:00",
+    "impact": "low",
+    "title": "IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027"
+   },
+   {
+    "time": "10:00",
+    "impact": "low",
+    "title": "Italian industrial production - October 2026"
+   },
+   {
+    "time": "10:30",
+    "impact": "low",
+    "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026"
+   },
+   {
+    "time": "11:00",
+    "impact": "low",
+    "title": "Italian labour market - Q3 2026"
+   },
+   {
+    "time": "11:45",
+    "impact": "low",
+    "title": "China Says To Ensure Stable Economy Nexy Year"
+   },
+   {
+    "time": "11:45",
+    "impact": "low",
+    "title": "Trump Says Eisenkot's Election 'big Turn' For Israel: Axios"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "CPI m/m",
+    "forecast": "-0.4%",
+    "previous": "0.2%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Median CPI y/y",
+    "forecast": "2.1%",
+    "previous": "2.0%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Trimmed CPI y/y",
+    "forecast": "1.9%",
+    "previous": "1.8%"
+   }
+  ]
+ },
+ "analysis": null
+}
